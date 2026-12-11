@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Military Manuals Catalogue</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Military Manuals Catalogue</h1>
+    <div class="search-row">
+      <label for="q" class="visually-hidden">Search</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search title, designation or topic — e.g. “FM 3-0”, “counterinsurgency”">
+      <button id="toggle-filters" type="button" class="toggle-filters" aria-expanded="false" aria-controls="filters">Filters</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="filters" class="filters" aria-label="Filters">
+      <div class="filters-head">
+        <h2>Filters</h2>
+        <button id="clear" type="button" class="link-button">Clear all</button>
+      </div>
+      <div id="facets"></div>
+    </aside>
+
+    <main>
+      <p id="status" class="status" role="status" aria-live="polite">Loading catalogue…</p>
+      <ol id="results" class="results"></ol>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Only documents approved for public release (Distribution A or public domain) are hosted here; everything else links to its original source.
+  </footer>
+</body>
+</html>

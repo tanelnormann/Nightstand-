@@ -1,0 +1,100 @@
+#!/usr/bin/env node
+// Validates catalogue.json. Run: node scripts/validate.mjs [path/to/catalogue.json]
+// Exits non-zero on errors; prints warnings for TO FILL IN placeholders.
+
+import { readFileSync, existsSync } from "node:fs";
+import { dirname, resolve, relative, sep } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const file = resolve(process.argv[2] ?? resolve(root, "catalogue.json"));
+const siteRoot = dirname(file);
+
+// Only these may carry a local_pdf (i.e. be re-hosted on this site).
+const REHOSTABLE = new Set(["A", "public-domain"]);
+const DISTRIBUTION = new Set(["A", "B", "C", "D", "E", "F", "public-domain", "restricted", "unknown"]);
+const PLACEHOLDER = "TO FILL IN";
+
+const errors = [];
+const warnings = [];
+
+let data;
+try {
+  data = JSON.parse(readFileSync(file, "utf8"));
+} catch (e) {
+  console.error(`✗ cannot read/parse ${file}: ${e.message}`);
+  process.exit(1);
+}
+
+if (!Array.isArray(data)) {
+  console.error("✗ catalogue.json must be a JSON array of entries");
+  process.exit(1);
+}
+
+const ids = new Set();
+const isStr = (v) => typeof v === "string" && v.trim() !== "";
+
+data.forEach((m, i) => {
+  const at = `entry #${i}${m && m.id ? ` (${m.id})` : ""}`;
+  const err = (msg) => errors.push(`${at}: ${msg}`);
+  const warn = (msg) => warnings.push(`${at}: ${msg}`);
+
+  if (typeof m !== "object" || m === null || Array.isArray(m)) return err("must be an object");
+
+  // id
+  if (!isStr(m.id)) err("id is required");
+  else if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(m.id)) err(`id "${m.id}" must be lowercase-kebab-case`);
+  else if (ids.has(m.id)) err(`duplicate id "${m.id}"`);
+  else ids.add(m.id);
+
+  // required strings
+  for (const k of ["title", "designation", "country", "branch", "doctrine_level", "language"]) {
+    if (!isStr(m[k])) err(`${k} must be a non-empty string`);
+    else if (m[k] === PLACEHOLDER) warn(`${k} is ${PLACEHOLDER}`);
+  }
+
+  if (isStr(m.language) && m.language !== PLACEHOLDER && !/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/.test(m.language)) {
+    err(`language "${m.language}" should be an ISO 639 code like "en" or "et"`);
+  }
+
+  // topics
+  if (!Array.isArray(m.topics) || m.topics.length === 0) err("topics must be a non-empty array");
+  else if (!m.topics.every(isStr)) err("topics must contain only non-empty strings");
+
+  // year
+  if (m.year !== null && !(Number.isInteger(m.year) && m.year >= 1800 && m.year <= 2100)) {
+    err("year must be an integer (1800–2100) or null");
+  }
+
+  // distribution
+  if (!DISTRIBUTION.has(m.distribution_statement)) {
+    err(`distribution_statement must be one of: ${[...DISTRIBUTION].join(", ")}`);
+  } else if (m.distribution_statement === "unknown") {
+    warn("distribution_statement is unknown");
+  }
+
+  // source_url
+  if (m.source_url === PLACEHOLDER) warn(`source_url is ${PLACEHOLDER}`);
+  else if (!isStr(m.source_url) || !/^https?:\/\//.test(m.source_url)) err("source_url must be an http(s) URL");
+
+  // local_pdf: the re-hosting rule
+  if (m.local_pdf !== undefined && m.local_pdf !== null) {
+    if (!isStr(m.local_pdf)) err("local_pdf must be a path string or null");
+    else if (!REHOSTABLE.has(m.distribution_statement)) {
+      err(`local_pdf is only allowed for distribution ${[...REHOSTABLE].join(" / ")} (got "${m.distribution_statement}")`);
+    } else {
+      const p = resolve(siteRoot, m.local_pdf);
+      const rel = relative(siteRoot, p);
+      if (!rel.startsWith(`pdfs${sep}`) || !rel.toLowerCase().endsWith(".pdf")) {
+        err(`local_pdf must point to a .pdf inside pdfs/ (got "${m.local_pdf}")`);
+      } else if (!existsSync(p)) {
+        err(`local_pdf file not found: ${m.local_pdf}`);
+      }
+    }
+  }
+});
+
+for (const w of warnings) console.warn(`! ${w}`);
+for (const e of errors) console.error(`✗ ${e}`);
+console.log(`\n${data.length} entries, ${errors.length} error(s), ${warnings.length} warning(s)`);
+process.exit(errors.length ? 1 : 0);
