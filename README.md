@@ -3,7 +3,7 @@
 A searchable, filterable catalogue of military manuals and doctrine publications. It's a static site (plain HTML, CSS and JavaScript, with no build step or backend) and is hosted on GitHub Pages.
 
 - **Search**: fuzzy search over title, designation and topics, powered by [Fuse.js](https://fusejs.io) (bundled in `vendor/`). It tolerates typos, and `fm30` finds `FM 3-0`.
-- **Filters**: country, branch, topic and language. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
+- **Filters**: country, branch, topic, language, doctrine level and status. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
 - **Shareable URLs**: the current search and filters are kept in the address bar, e.g. `?q=infantry&country=United+States`.
 - **Hosting rule**: a PDF is only hosted on this site if the document is Distribution A or public domain. Everything else links to its original source. Both `scripts/validate.mjs` and the UI enforce this.
 
@@ -46,7 +46,8 @@ Add an object to `catalogue.json`:
 | `topics` | Non-empty array of lowercase strings. |
 | `language` | ISO 639 code (`en`, `et`, `de`, …). The UI shows the language name. |
 | `year` | Integer or `null`. |
-| `distribution_statement` | One of `A` `B` `C` `D` `E` `F` `public-domain` `restricted` `unknown`. |
+| `distribution_statement` | One of `A` `B` `C` `D` `E` `F` `public-domain` `public-release` `restricted` `unknown`. Use `public-release` for documents officially published to the public that aren't public domain, e.g. Crown-copyright UK doctrine. |
+| `status` | Optional: `current` (the default), `superseded` or `withdrawn`. |
 | `source_url` | An `http(s)` URL to the official source, or `"TO FILL IN"` (shown as a warning). |
 | `local_pdf` | `null`, or a path to a `.pdf` inside `pdfs/`. **Only allowed when `distribution_statement` is `A` or `public-domain`.** |
 
@@ -64,6 +65,32 @@ Errors make it exit non-zero, and the deploy workflow refuses to publish until t
 - Non-US documents (NATO, UK, Estonia, …) use their own markings and licences. Crown-copyright UK doctrine, for example, is published under the Open Government Licence, which is not the same as public domain. Until you've checked what a document's marking allows, set it to `unknown` and link to the source.
 - Never add classified, CUI or FOUO material to this catalogue, not even as metadata if the metadata itself is sensitive.
 
+## Importers
+
+Most entries come from official sources through scripts in `scripts/importers/` (Python 3, standard library only). Each script inserts or updates entries by `id` and never deletes entries it didn't create, so hand-written entries survive a re-run. Downloaded pages are cached in `.cache/`; delete that folder to refresh.
+
+| Script | Source | What it imports |
+|---|---|---|
+| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active ADP, FM and ATP, with the distribution code from each publication's record. |
+| `govuk.py` | [GOV.UK](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp) content API | UK JDPs and JDNs, and the UK editions of NATO AJPs. |
+| `curated.py` | Web search, by hand | US Marine Corps, Ukrainian and Ukraine-related publications. marines.mil and jcs.mil block automated requests, so these are maintained by hand, with notes on the evidence for each entry. |
+
+```bash
+python3 scripts/importers/armypubs.py   # takes ~5 min the first time (one request per publication)
+python3 scripts/importers/govuk.py
+python3 scripts/importers/curated.py
+node scripts/validate.mjs
+```
+
+Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in `common.py`), so expect some misses. Correct them in the rules, not by hand in the JSON, or a re-import will undo the fix.
+
+### Known gaps
+
+- **US Joint Publications (JPs)**: current JPs are distributed through JEL+, which requires a CAC (military ID card), and jcs.mil blocks automated access. Only one placeholder entry exists.
+- **USMC**: only the 15 publications that web search surfaced. The full Marine Corps library (MCPEL) has several hundred.
+- **Ukraine**: Ukrainian doctrine is published in Ukrainian, and some of it is classified. Only one official Ukrainian manual in English was found (VP 3-00(116)120). Two official English publications *about* Ukrainian combat lessons, from NATO and the US Army, are tagged `Russia-Ukraine war`.
+- **UK years** are the year the current edition was posted on GOV.UK, taken from the page's change history. They can differ from the date printed on the document.
+
 ## Deploying to GitHub Pages
 
 1. Push this repository to GitHub.
@@ -79,13 +106,13 @@ js/app.js                search, filters, rendering, URL state
 catalogue.json           the data
 pdfs/                    re-hosted PDFs (Distribution A / public domain only)
 scripts/validate.mjs     data validator (Node 18+, no dependencies)
-vendor/fuse/             Fuse.js 7.5.0 (Apache-2.0)
+vendor/fuse/             Fuse.js 7.5.0, full build (Apache-2.0)
 .github/workflows/       validate and deploy
 ```
 
-## Status of the seed data
+## Status of the data
 
-The 9 entries in `catalogue.json` are **examples entered from memory and not yet verified**. Before publishing, check each designation, year and distribution statement against the official source, and replace every `TO FILL IN` source URL.
+Entries from the importers carry official source links and metadata. Two original seed entries, entered from memory, remain: FM 21-76 (superseded in 2002) and JP 3-0. Their `source_url` is still `TO FILL IN` until someone checks them.
 
 ## Possible next steps
 

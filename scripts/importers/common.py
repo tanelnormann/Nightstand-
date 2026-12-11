@@ -1,0 +1,166 @@
+"""Shared helpers for the catalogue importers (stdlib only)."""
+
+import json
+import os
+import re
+import time
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CATALOGUE = ROOT / "catalogue.json"
+CACHE = ROOT / ".cache"
+USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) catalogue-research"
+
+SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "into", "of", "on", "or", "the", "to", "with", "within", "vs"}
+ACRONYMS = {
+    "ABCT", "ADA", "AMD", "AO", "ARNG", "ARSOF", "BCT", "C2", "CA", "CASEVAC", "CBRN", "CEMA", "CI", "COIN", "CSS",
+    "DOD", "DSCA", "EOD", "EW", "FA", "GEOINT", "HQ", "HUMINT", "IBCT", "IED", "IO", "ISR", "JTF", "LNO", "MASINT",
+    "MEDEVAC", "MDMP", "MISO", "MP", "NATO", "NCO", "OPSEC", "OSINT", "PSYOP", "SBCT", "SFAB", "SIGINT", "SOF",
+    "SOP", "STB", "TTP", "UAS", "UK", "US", "U.S.", "UXO", "WMD", "NBC", "POL", "AI", "PNT", "SHORAD", "UGS",
+    "C-UAS", "IAMD", "BMD", "MCRP", "MCWP", "MCTP", "MCDP", "NTTP", "AFTTP", "CGTTP", "TTP", "JP", "FM", "ATP",
+    "ADP", "TC", "AR", "DA", "NF", "S//NF", "U", "FOO", "PA", "MTTP", "JTAC", "CAS", "SOP", "IPB", "AO", "JFLCC", "MI", "DCGS-A", "ROE", "CMO", "FHP", "HN", "MOS", "GPS", "IW", "MP", "RF",
+}
+
+
+def fetch(url, cache_name=None, delay=0.7):
+    """GET a URL, caching the body under .cache/ so reruns don't hit the server again."""
+    if cache_name:
+        path = CACHE / cache_name
+        if path.exists():
+            return path.read_text(encoding="utf-8", errors="replace")
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                body = r.read().decode("utf-8", errors="replace")
+            break
+        except Exception:
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+    if cache_name:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(body, encoding="utf-8")
+    time.sleep(delay)  # be polite to the server
+    return body
+
+
+def title_case(s):
+    """'INFANTRY PLATOON AND SQUAD' -> 'Infantry Platoon and Squad', keeping known acronyms."""
+    out = []
+    for i, word in enumerate(s.split()):
+        core = word.strip("(),:;")
+        upper = core.upper()
+        single_paren = word.startswith("(") and word.rstrip(".,;:").endswith(")")
+        if upper in ACRONYMS or "/" in core or (single_paren and len(core) <= 8) or re.fullmatch(r"[A-Z]?\d[\w.\-]*", core):
+            new = upper
+        elif i > 0 and core.lower() in SMALL_WORDS:
+            new = core.lower()
+        else:
+            new = "-".join(p[:1].upper() + p[1:].lower() for p in core.split("-"))
+        out.append(word.replace(core, new, 1) if core else word)
+    return " ".join(out)
+
+
+# Keyword -> topic. Matched case-insensitively against the title.
+TOPIC_RULES = [
+    (r"russian|chinese|north korea|iranian|opposing force|threat|adversary", "threat and adversary"),
+    (r"munitions|field feeding|class i\b|water support", "sustainment"),
+    (r"field sanitation", "medical"),
+    (r"law of (land )?(war|armed conflict)", "personnel and support"),
+    (r"security cooperation", "joint and multinational"),
+    (r"risk management|knowledge management|design methodology|report and message formats|regional support group", "command and control"),
+    (r"operational terms", "doctrine and terminology"),
+    (r"^tactics$", "small unit tactics"),
+    (r"\bhospital|role 3|veterinar", "medical"),
+    (r"motor transport|convoy|watercraft|container|deployment|redeployment|pre-positioned|reconstitution|base camp|mortuary|field services|aerial delivery|rail", "sustainment"),
+    (r"\bpatriot|sentinel|an/tpy|\bthaad\b|avenger|stinger|counter-rocket", "air defense"),
+    (r"\bpaladin|battlefield coordination|\bhimars|\bmlrs|fire direction|forward observer", "fires"),
+    (r"banking|internal controls|ordering officer|emergency response program|pay agent|military history|write for release|band operations", "personnel and support"),
+    (r"crowd control|working dog|protective services|site exploitation|biometric", "protection and military police"),
+    (r"foot march", "small unit tactics"),
+    (r"subterranean", "urban operations"),
+    (r"obscuration|smoke", "CBRN"),
+    (r"deep operations|tactical enabling|passage of lines|relief in place", "operations"),
+    (r"military government|transitional governance|civil knowledge|civil reconnaissance", "stability and irregular warfare"),
+    (r"fixed-wing|rotary-wing|aeromedical", "aviation"),
+    (r"source validation|preparation of the environment|biometric|exploitation", "intelligence"),
+    (r"brevity codes|tactical radio|satellite communications", "communications and cyber"),
+    (r"diving|port opening|harbor", "maritime and amphibious"),
+    (r"environmental considerations|geospatial engineering|survey", "engineering"),
+    (r"multi-service", "joint and multinational"),
+    (r"\binfantry\b", "infantry"),
+    (r"\barmor|armored|tank\b", "armor"),
+    (r"\bstryker\b", "stryker"),
+    (r"\bcavalry|reconnaissance|scout", "reconnaissance"),
+    (r"\bsecurity operations|security force", "security operations"),
+    (r"\baviation|aircraft|helicopter|air assault|airfield|airspace", "aviation"),
+    (r"\bunmanned|uas\b|drone|counter-uas|c-uas", "unmanned systems"),
+    (r"\bair (and missile )?defense|\bamd\b|missile defense|shorad", "air defense"),
+    (r"\bfield artillery|fire support|\bfires\b|targeting|mortar|artillery", "fires"),
+    (r"\bengineer|mobility|countermobility|survivability|breach|obstacle|explosive hazard|bridging|construction", "engineering"),
+    (r"\bexplosive ordnance|\beod\b|\bied\b|unexploded", "explosive ordnance"),
+    (r"\bcbrn|chemical|biological|radiological|nuclear|\bwmd\b|weapons of mass|decontamination", "CBRN"),
+    (r"\bintelligence|\bisr\b|humint|sigint|geoint|osint|counterintelligence|collection|interrogation|ipb\b|preparation of the battlefield", "intelligence"),
+    (r"\bsustainment|logistic|supply|maintenance|ammunition|petroleum|fuel|transportation|distribution|contracting|financial|property|movement", "sustainment"),
+    (r"\bmedical|health|casualty|medevac|casevac|surgical|dental|veterinary|combat and operational stress|behavioral|preventive medicine", "medical"),
+    (r"\bsignal|communications|network|spectrum|electromagnetic|electronic warfare|\bcyber|cyberspace", "communications and cyber"),
+    (r"\binformation\b|psychological|\bmiso\b|public affairs|deception|influence", "information"),
+    (r"\bspecial operations|special forces|\bsof\b|ranger|unconventional|foreign internal defense|civil affairs|security force assistance", "special operations"),
+    (r"\bstability|counterinsurgency|insurgenc|peace operations|civil-military|civil affairs|humanitarian|irregular", "stability and irregular warfare"),
+    (r"\burban\b", "urban operations"),
+    (r"\bsniper|marksman|small arms|\bweapons\b(?! of mass)|machine gun|mortar|rifle", "weapons and marksmanship"),
+    (r"\bmilitary police|detention|police operations|law enforcement|corrections|criminal|protection\b|antiterrorism|physical security", "protection and military police"),
+    (r"\bmountain|cold region|cold weather|desert|jungle|arctic|northern", "special environments"),
+    (r"\bairborne|parachute|sling load|rigging", "airborne"),
+    (r"\bdivision|corps\b|brigade|battalion|theater|army service component|echelon", "echelons and formations"),
+    (r"\bplatoon|squad|company|team\b|crew", "small unit tactics"),
+    (r"\bcommand and control|mission command|command post|planning|orders|operations process|staff|military decision", "command and control"),
+    (r"\bleader|leadership|counseling|profession|ethic|mentorship|talent", "leadership"),
+    (r"\btraining|instructor|physical readiness|drill|education", "training"),
+    (r"\bpersonnel|human resources|legal|religious|chaplain|band|finance|postal|casualty operations|equal opportunity|sexual", "personnel and support"),
+    (r"\boffense|offensive|attack|raid|ambush", "offensive operations"),
+    (r"\bdefense\b(?! support)|defensive|retrograde", "defensive operations"),
+    (r"\bjoint\b|multinational|unified action|interorganizational|allied", "joint and multinational"),
+    (r"^operations$|multidomain|large-scale combat", "operations"),
+    (r"\bmaritime|naval|amphibious|littoral|expeditionary", "maritime and amphibious"),
+    (r"\bspace\b|satellite", "space"),
+    (r"\bair power|air operations|\bair\b", "air operations"),
+    (r"\bland power|land operations", "land operations"),
+    (r"terminology|symbols|primer|doctrine development|^(uk |allied |army )?(joint |defence )?(operations )?doctrine$", "doctrine and terminology"),
+    (r"\bdetainee|enemy prisoner|captured", "detainee operations"),
+    (r"\bsurvival|evasion|recovery|personnel recovery|resist", "survival and personnel recovery"),
+    (r"\bnavigation|map reading|terrain|geospatial|weather", "terrain and navigation"),
+    (r"\bresilience|homeland|defence support|civil authorities|disaster", "homeland and resilience"),
+    (r"\bdeterrence|strategy|strategic|campaign", "strategy and campaigning"),
+]
+
+
+def topics_for(*texts):
+    blob = " ".join(texts).lower()
+    found = []
+    for pattern, topic in TOPIC_RULES:
+        if re.search(pattern, blob) and topic not in found:
+            found.append(topic)
+    return found or ["general"]
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def upsert(entries, drop_ids=()):
+    """Insert or replace entries by id in catalogue.json; never deletes others (except drop_ids)."""
+    data = json.loads(CATALOGUE.read_text(encoding="utf-8"))
+    by_id = {e["id"]: e for e in data if e["id"] not in set(drop_ids)}
+    added = updated = 0
+    for e in entries:
+        if e["id"] in by_id:
+            updated += 1
+        else:
+            added += 1
+        by_id[e["id"]] = e
+    out = sorted(by_id.values(), key=lambda e: (e["country"], e["branch"], e["id"]))
+    CATALOGUE.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"catalogue.json: {added} added, {updated} updated, {len(out)} total", flush=True)

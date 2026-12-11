@@ -12,7 +12,8 @@ const siteRoot = dirname(file);
 
 // Only these may carry a local_pdf (i.e. be re-hosted on this site).
 const REHOSTABLE = new Set(["A", "public-domain"]);
-const DISTRIBUTION = new Set(["A", "B", "C", "D", "E", "F", "public-domain", "restricted", "unknown"]);
+const DISTRIBUTION = new Set(["A", "B", "C", "D", "E", "F", "public-domain", "public-release", "restricted", "unknown"]);
+const STATUS = new Set(["current", "superseded", "withdrawn"]);
 const PLACEHOLDER = "TO FILL IN";
 
 const errors = [];
@@ -72,6 +73,9 @@ data.forEach((m, i) => {
   } else if (m.distribution_statement === "unknown") {
     warn("distribution_statement is unknown");
   }
+
+  // status (optional; absent means current)
+  if (m.status !== undefined && !STATUS.has(m.status)) err(`status must be one of: ${[...STATUS].join(", ")}`);
 
   // source_url
   if (m.source_url === PLACEHOLDER) warn(`source_url is ${PLACEHOLDER}`);
