@@ -2,8 +2,12 @@
 
 A searchable, filterable catalogue of military manuals and doctrine publications. It's a static site (plain HTML, CSS and JavaScript, with no build step or backend) and is hosted on GitHub Pages.
 
-- **Search**: fuzzy search over title, designation and topics, powered by [Fuse.js](https://fusejs.io) (bundled in `vendor/`). It tolerates typos, and `fm30` finds `FM 3-0`.
-- **Filters**: country, branch, topic, language, doctrine level and status. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
+- **Search**:
+  - Typing a publication number finds it exactly: `ATP 3-21.8`, `fm30`, or just `3-21.8`. Other-service numbers work too, e.g. `MCRP 3-31.3`.
+  - Other searches match each word separately, in any order, with typo tolerance, powered by [Fuse.js](https://fusejs.io) (bundled in `vendor/`).
+  - Common words map to doctrine wording, e.g. "drone" finds "unmanned aircraft".
+  - Press `/` to jump to the search box and Escape to clear it.
+- **Filters and sorting**: country, branch, level, topic and status; sort by number or year. Results load 50 at a time. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
 - **Shareable URLs**: the current search and filters are kept in the address bar, e.g. `?q=infantry&country=United+States`.
 - **Hosting rule**: a PDF is only hosted on this site if the document is Distribution A or public domain. Everything else links to its original source. Both `scripts/validate.mjs` and the UI enforce this.
 
@@ -47,6 +51,7 @@ Add an object to `catalogue.json`:
 | `language` | ISO 639 code (`en`, `et`, `de`, …). The UI shows the language name. |
 | `year` | Integer or `null`. |
 | `distribution_statement` | One of `A` `B` `C` `D` `E` `F` `public-domain` `public-release` `restricted` `unknown`. Use `public-release` for documents officially published to the public that aren't public domain, e.g. Crown-copyright UK doctrine. |
+| `also_published_as` | Optional list of the same publication's designations in other services, e.g. `["MCRP 3-31.3", "NTTP 3-01.42"]`. Searchable. |
 | `status` | Optional: `current` (the default), `superseded` or `withdrawn`. |
 | `source_url` | An `http(s)` URL to the official source, or `"TO FILL IN"` (shown as a warning). |
 | `local_pdf` | `null`, or a path to a `.pdf` inside `pdfs/`. **Only allowed when `distribution_statement` is `A` or `public-domain`.** |
@@ -71,7 +76,7 @@ Most entries come from official sources through scripts in `scripts/importers/` 
 
 | Script | Source | What it imports |
 |---|---|---|
-| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active ADP, FM and ATP, with the distribution code from each publication's record. |
+| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active, unclassified ADP, FM and ATP, with the distribution code from each publication's record. Classified publications (CONFIDENTIAL and above) are always skipped. Add `--public-only` to also skip everything that isn't Distribution A. |
 | `govuk.py` | [GOV.UK](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp) content API | UK JDPs and JDNs, and the UK editions of NATO AJPs. |
 | `curated.py` | Web search, by hand | US Marine Corps, Ukrainian and Ukraine-related publications. marines.mil and jcs.mil block automated requests, so these are maintained by hand, with notes on the evidence for each entry. |
 
@@ -107,6 +112,7 @@ catalogue.json           the data
 pdfs/                    re-hosted PDFs (Distribution A / public domain only)
 scripts/validate.mjs     data validator (Node 18+, no dependencies)
 vendor/fuse/             Fuse.js 7.5.0, full build (Apache-2.0)
+vendor/fonts/            Archivo variable font, Latin subset (SIL Open Font License)
 .github/workflows/       validate and deploy
 ```
 

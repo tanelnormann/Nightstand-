@@ -4,42 +4,48 @@ import Fuse from "../vendor/fuse/fuse.min.mjs";
 const FACETS = [
   ["country", "Country"],
   ["branch", "Branch"],
-  ["topics", "Topic"],
-  ["language", "Language"],
   ["doctrine_level", "Level"],
+  ["topics", "Topic"],
   ["status", "Status"],
 ];
 const FACET_PREVIEW = 8; // values shown per facet before "Show all"
-const expanded = new Set(); // facets the user expanded
+const PAGE = 50; // results rendered per page
+
+const OPEN = new Set(["A", "public-domain", "public-release"]);
 const REHOSTABLE = new Set(["A", "public-domain"]);
 const RESTRICTED = new Set(["B", "C", "D", "E", "F", "restricted"]);
+const LEVEL_LABEL = { "tactics/techniques": "tactics and techniques" };
 
 // Everyday words -> the wording doctrine titles actually use.
 const SYNONYMS = {
   drone: "unmanned", drones: "unmanned", uav: "unmanned", uavs: "unmanned", uas: "unmanned",
+  "counter-drone": "counter-unmanned",
   coin: "counterinsurgency", ied: "explosive", ieds: "explosive", nbc: "cbrn",
   logistics: "sustainment", medic: "medical", tank: "armor", tanks: "armor", armour: "armor",
   defence: "defense", manoeuvre: "maneuver",
 };
 
 const $ = (sel) => document.querySelector(sel);
-const langNames = (() => {
-  try { return new Intl.DisplayNames(["en"], { type: "language" }); } catch { return null; }
-})();
-const langLabel = (code) => {
-  try { return langNames?.of(code) ?? code; } catch { return code; }
-};
-const compact = (s) => s.toLowerCase().replace(/[\s.\-\/_]/g, "");
+const compact = (s) => s.toLowerCase().replace(/[\s.\-\/_()]/g, "");
+const strict = (s) => s.toLowerCase().replace(/\s+/g, "");
 const isHttp = (u) => typeof u === "string" && /^https?:\/\//.test(u);
+const plural = (n, word) => `${n.toLocaleString("en")} ${word}${n === 1 ? "" : "s"}`;
+const label = (field, v) => (field === "doctrine_level" ? LEVEL_LABEL[v] ?? v : field === "status" ? cap(v) : v);
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const valuesOf = (entry, field) => {
   const v = field === "status" ? entry.status ?? "current" : entry[field];
   return Array.isArray(v) ? v : v == null || v === "" ? [] : [v];
 };
+const markOf = (dist) => (OPEN.has(dist) ? "open" : RESTRICTED.has(dist) ? "restricted" : "unknown");
+const byNumber = (a, b) => a.designation.localeCompare(b.designation, "en", { numeric: true });
 
 const state = {
   q: "",
+  sort: "relevance",
+  shown: PAGE,
   selected: Object.fromEntries(FACETS.map(([f]) => [f, new Set()])),
 };
+const expanded = new Set(); // facets the user expanded past FACET_PREVIEW
 
 let entries = [];
 let fuse;
@@ -48,39 +54,61 @@ let fuse;
 function readUrl() {
   const p = new URLSearchParams(location.search);
   state.q = p.get("q") ?? "";
+  state.sort = ["relevance", "number", "newest", "oldest"].includes(p.get("sort")) ? p.get("sort") : "relevance";
   for (const [f] of FACETS) state.selected[f] = new Set(p.getAll(f));
 }
 function writeUrl() {
   const p = new URLSearchParams();
   if (state.q) p.set("q", state.q);
+  if (state.sort !== "relevance") p.set("sort", state.sort);
   for (const [f] of FACETS) for (const v of state.selected[f]) p.append(f, v);
   const qs = p.toString();
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
 }
 
-// ---------- filtering ----------
+// ---------- search ----------
 function searchHits() {
   const q = state.q.trim();
-  if (!q) {
-    return [...entries].sort(
-      (a, b) =>
-        a.country.localeCompare(b.country) ||
-        a.designation.localeCompare(b.designation, undefined, { numeric: true })
-    );
-  }
-  // Designation-like queries ("atp 3-21.8", "fm30", "JDN 1/23") match designations by prefix, exactly.
+  if (!q) return [...entries].sort(byNumber);
+
+  // Designation-like queries match the number exactly:
+  //   with letters ("atp 3-21.8", "fm30", "JDN 1/23", "mcrp 3-31.3") by prefix,
+  //   numbers only ("3-21.8") anywhere in the designation.
+  // Punctuation is compared first ("3-21.8" must not match "3-2.18"); a punctuation-free match
+  // is only the fallback, so "fm30" still finds FM 3-0.
   const cq = compact(q);
-  if (/[a-z]/.test(cq) && /\d/.test(cq)) {
-    const exact = entries
-      .filter((e) => e._designation_compact.startsWith(cq))
-      .sort((a, b) => a._designation_compact.length - b._designation_compact.length);
-    if (exact.length) return exact;
+  if (/\d/.test(cq) && /^[a-z]{0,8}\d[\d.a-z]*$/.test(cq)) {
+    const lettered = /^[a-z]/.test(cq);
+    const sq = strict(q);
+    for (const [form, query] of [["_strict", sq], ["_codes", cq]]) {
+      const hit = (code) => (lettered ? code.startsWith(query) : code.replace(/^[a-z]+/, "").startsWith(query));
+      const exact = entries
+        .filter((e) => e[form].some(hit))
+        .sort((a, b) => a._designation_compact.length - b._designation_compact.length || byNumber(a, b));
+      if (exact.length) return exact;
+    }
   }
-  // Otherwise: every word must fuzzy-match somewhere (title, designation or topics), in any order.
-  // Characters with special meaning in Fuse's extended syntax are stripped.
-  const words = q.toLowerCase().replace(/["'^!=$|]/g, " ").split(/\s+/).filter(Boolean).map((w) => SYNONYMS[w] ?? w);
+
+  // Otherwise every word must fuzzy-match somewhere, in any order. Characters with special
+  // meaning in Fuse's extended syntax are stripped.
+  const words = q
+    .toLowerCase()
+    .replace(/["'^!=$|]/g, " ")
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => SYNONYMS[w] ?? w);
   if (!words.length) return [];
   return fuse.search(words.join(" ")).map((r) => r.item);
+}
+
+function sorted(list) {
+  const year = (e) => e.year ?? -Infinity;
+  if (state.sort === "number") return [...list].sort(byNumber);
+  if (state.sort === "newest") return [...list].sort((a, b) => year(b) - year(a) || byNumber(a, b));
+  if (state.sort === "oldest") {
+    return [...list].sort((a, b) => (a.year ?? Infinity) - (b.year ?? Infinity) || byNumber(a, b));
+  }
+  return list; // relevance: search order (number order when there's no query)
 }
 
 // OR within a facet, AND across facets. `skip` lets facet counts ignore their own selection.
@@ -107,128 +135,180 @@ function el(tag, props = {}, ...children) {
 }
 
 function renderFacets(hits) {
+  // Rebuilding the checkboxes would drop keyboard focus, so remember which one had it.
+  const focused = document.activeElement?.closest?.("#facets [data-field]");
+  const refocus = focused && { field: focused.dataset.field, value: focused.dataset.value };
+
   const root = $("#facets");
   root.replaceChildren();
-  for (const [field, label] of FACETS) {
+  for (const [field, legend] of FACETS) {
     const all = new Map();
     for (const e of entries) for (const v of valuesOf(e, field)) all.set(v, 0);
     for (const e of hits) if (passes(e, field)) for (const v of valuesOf(e, field)) all.set(v, all.get(v) + 1);
     for (const v of state.selected[field]) if (!all.has(v)) all.set(v, 0); // keep stale URL selections visible
+    if (all.size < 2 && !state.selected[field].size) continue; // a filter with one value filters nothing
 
     const values = [...all.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])));
-    const fs = el("fieldset", { class: "facet" }, el("legend", {}, label));
-    // Selected values always stay visible, even when the facet is collapsed.
     const shown = expanded.has(field)
       ? values
       : values.filter(([v], i) => i < FACET_PREVIEW || state.selected[field].has(v));
+    const fs = el("fieldset", { class: "facet" }, el("legend", {}, legend));
     for (const [value, count] of shown) {
-      const checked = state.selected[field].has(value);
       const input = el("input", {
         type: "checkbox",
+        dataset: { field, value },
         onchange: (ev) => {
           ev.target.checked ? state.selected[field].add(value) : state.selected[field].delete(value);
+          state.shown = PAGE;
           update();
         },
       });
-      input.checked = checked;
+      input.checked = state.selected[field].has(value);
       fs.append(
-        el(
-          "label",
-          { class: count === 0 && !checked ? "empty" : "" },
+        el("label", { class: count === 0 && !input.checked ? "empty" : "" },
           input,
-          el("span", {}, field === "language" ? langLabel(value) : value),
-          el("span", { class: "count" }, String(count))
-        )
+          el("span", {}, label(field, value)),
+          el("span", { class: "count" }, count.toLocaleString("en")))
       );
     }
     if (values.length > FACET_PREVIEW) {
       const open = expanded.has(field);
       fs.append(el("button", {
-        type: "button", class: "link-button more", "aria-expanded": String(open),
+        type: "button", class: "text-button", "aria-expanded": String(open), dataset: { field, value: "__more" },
         onclick: () => { open ? expanded.delete(field) : expanded.add(field); renderFacets(hits); },
       }, open ? "Show fewer" : `Show all ${values.length}`));
     }
     root.append(fs);
   }
+
+  if (refocus) {
+    const sel = `#facets [data-field="${CSS.escape(refocus.field)}"][data-value="${CSS.escape(refocus.value)}"]`;
+    root.querySelector(sel)?.focus();
+  }
 }
 
-function badge(dist) {
-  if (REHOSTABLE.has(dist)) {
-    return el("span", { class: "badge open" }, dist === "A" ? "Distribution A" : "Public domain");
-  }
-  if (dist === "public-release") {
-    return el("span", { class: "badge open", title: "Officially published for the public; not public domain" }, "Public release");
-  }
-  if (RESTRICTED.has(dist)) {
-    return el("span", { class: "badge restricted" }, dist === "restricted" ? "Restricted" : `Distribution ${dist}`);
-  }
-  return el("span", { class: "badge unknown" }, "Distribution unknown");
+function marking(dist) {
+  if (dist === "A") return "Distribution A";
+  if (dist === "public-domain") return "Public domain";
+  if (dist === "public-release") return "Public release";
+  if (dist === "restricted") return "Restricted";
+  if (RESTRICTED.has(dist)) return `Distribution ${dist}, restricted`;
+  return "Distribution not confirmed";
 }
 
-function renderResult(m) {
-  const meta = el(
-    "p",
-    { class: "meta" },
-    el("span", {}, m.country),
-    el("span", {}, m.branch),
-    el("span", {}, m.doctrine_level),
-    m.year != null && el("span", {}, String(m.year)),
-    el("span", {}, langLabel(m.language))
-  );
+function shelfmark(designation) {
+  // "AJP-3.2 Edition B" -> "AJP-3.2" with the edition set small underneath.
+  const m = designation.match(/^(.*?)\s+(Edition\s+\S+)$/);
+  return m ? [m[1], el("small", {}, m[2])] : [designation];
+}
 
-  const tags = el("ul", { class: "tags", "aria-label": "Topics" });
+function host(url) {
+  try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; }
+}
+
+function renderEntry(m) {
+  const meta = [
+    m.branch !== "Joint" ? `${m.country} ${m.branch}` : ["NATO", "Ukraine"].includes(m.country) ? m.country : `${m.country} joint`,
+    label("doctrine_level", m.doctrine_level),
+    m.year ?? null,
+  ].filter((x) => x != null).join(", ");
+
+  const topics = el("ul", { class: "topics", "aria-label": "Topics" });
   for (const t of m.topics) {
-    tags.append(
-      el("li", {}, el("button", {
-        type: "button",
-        title: `Filter by topic: ${t}`,
-        onclick: () => { state.selected.topics.add(t); update(); },
-      }, t))
-    );
+    topics.append(el("li", {}, el("button", {
+      type: "button",
+      "aria-label": `Show only ${t}`,
+      onclick: () => { state.selected.topics.add(t); state.shown = PAGE; update(); },
+    }, t)));
   }
 
-  const actions = el("div", { class: "actions" }, badge(m.distribution_statement));
-  if (m.status && m.status !== "current") {
-    actions.append(el("span", { class: "badge restricted" }, m.status[0].toUpperCase() + m.status.slice(1)));
-  }
+  const access = el("div", { class: "access" }, el("span", { class: "marking" }, marking(m.distribution_statement)));
+  if (m.status && m.status !== "current") access.append(el("span", { class: "lifecycle" }, cap(m.status)));
   if (isHttp(m.source_url)) {
-    actions.append(el("a", { href: m.source_url, target: "_blank", rel: "noopener noreferrer" }, "Source ↗"));
+    access.append(el("a", {
+      href: m.source_url, target: "_blank", rel: "noopener noreferrer",
+      "aria-label": `${m.designation} on ${host(m.source_url)} (opens in a new tab)`,
+    }, host(m.source_url)));
   } else {
-    actions.append(el("span", { class: "missing" }, "Source link not yet added"));
+    access.append(el("span", { class: "missing" }, "No source link yet"));
   }
-  // Re-hosted copies are only ever linked for public-release documents, even if the data says otherwise.
+  // Re-hosted copies are only linked for public-release documents, whatever the data says.
   if (m.local_pdf && REHOSTABLE.has(m.distribution_statement)) {
-    actions.append(el("a", { href: m.local_pdf }, "PDF"));
+    access.append(el("a", { href: m.local_pdf }, "Download PDF"));
   }
 
-  return el(
-    "li",
-    { class: "result", id: m.id },
-    el("div", { class: "result-head" },
-      el("span", { class: "designation" }, m.designation),
-      el("h3", {}, m.title)
-    ),
-    meta,
-    tags,
-    actions
+  return el("li", { class: "entry", id: m.id, tabindex: "-1", dataset: { mark: markOf(m.distribution_statement) } },
+    el("div", { class: "shelfmark" }, ...shelfmark(m.designation)),
+    el("div", { class: "body" },
+      el("h3", {}, m.title),
+      el("p", { class: "meta" }, meta),
+      m.also_published_as?.length && el("p", { class: "aliases" }, `Also published as ${m.also_published_as.join(", ")}`),
+      topics),
+    access);
+}
+
+function renderEmpty() {
+  const box = $("#empty");
+  const q = state.q.trim();
+  const active = FACETS.reduce((n, [f]) => n + state.selected[f].size, 0);
+  box.replaceChildren(
+    el("p", {}, q ? `Nothing matches “${q}”${active ? " with these filters" : ""}.` : "Nothing matches these filters."),
+    el("p", {}, q ? "Check the spelling, search for the number alone (for example 3-21.8), or use fewer words." : "Remove a filter to widen the results."),
+    ...(active ? [el("button", { type: "button", class: "text-button", onclick: clearAll }, "Clear all filters")] : [])
   );
 }
 
 function update() {
   writeUrl();
   const hits = searchHits();
-  const results = hits.filter((e) => passes(e));
+  const results = sorted(hits.filter((e) => passes(e)));
   renderFacets(hits);
-  $("#results").replaceChildren(...results.map(renderResult));
+
+  const page = results.slice(0, state.shown);
+  $("#results").replaceChildren(...page.map(renderEntry));
+  $("#empty").hidden = results.length > 0;
+  if (!results.length) renderEmpty();
+
+  const more = $("#more");
+  const left = results.length - page.length;
+  more.hidden = left <= 0;
+  more.textContent = `Show ${Math.min(left, PAGE)} more (${left.toLocaleString("en")} left)`;
 
   const active = FACETS.reduce((n, [f]) => n + state.selected[f].size, 0);
-  $("#status").textContent =
-    results.length === 0
-      ? "No manuals match. Try a shorter search or clear some filters."
-      : `${results.length} of ${entries.length} manual${entries.length === 1 ? "" : "s"}` +
-        (state.q.trim() ? ` matching “${state.q.trim()}”` : "") +
-        (active ? ` · ${active} filter${active === 1 ? "" : "s"} active` : "");
-  $("#clear").hidden = active === 0 && !state.q;
+  const q = state.q.trim();
+  const status = $("#status");
+  status.replaceChildren();
+  if (results.length) {
+    status.append(
+      el("strong", {}, plural(results.length, "publication")),
+      q ? ` matching “${q}”` : "",
+      active ? `, ${plural(active, "filter")} on` : "",
+      results.length === entries.length ? "" : ` (of ${entries.length.toLocaleString("en")})`
+    );
+  } else {
+    status.textContent = "No matches";
+  }
+  $("#clear").hidden = active === 0 && !q;
+  $("#sort").value = state.sort;
+}
+
+function clearAll() {
+  state.q = "";
+  $("#q").value = "";
+  for (const [f] of FACETS) state.selected[f].clear();
+  state.shown = PAGE;
+  update();
+  $("#q").focus();
+}
+
+function describeHoldings() {
+  const countries = [...new Set(entries.map((e) => e.country))];
+  const order = ["United States", "United Kingdom", "NATO", "Ukraine"];
+  countries.sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+  const named = countries.map((c) => (c === "NATO" ? c : `the ${c}`).replace("the Ukraine", "Ukraine"));
+  const list = named.length > 1 ? `${named.slice(0, -1).join(", ")} and ${named.at(-1)}` : named[0];
+  $("#holdings").textContent =
+    `${plural(entries.length, "doctrine publication")} from ${list}, each linked to its official source.`;
 }
 
 // ---------- boot ----------
@@ -240,15 +320,20 @@ async function init() {
     entries = await res.json();
   } catch (err) {
     $("#status").textContent =
-      `Could not load catalogue.json (${err.message}). If you opened index.html directly from disk, serve the folder over HTTP instead — see README.`;
+      `The catalogue didn't load (${err.message}). If you opened index.html from disk, serve the folder over HTTP instead; see the README.`;
     return;
   }
 
-  for (const e of entries) e._designation_compact = compact(e.designation);
+  for (const e of entries) {
+    e._designation_compact = compact(e.designation);
+    e._codes = [e.designation, ...(e.also_published_as ?? [])].map(compact);
+    e._strict = [e.designation, ...(e.also_published_as ?? [])].map(strict);
+  }
   fuse = new Fuse(entries, {
     keys: [
       { name: "designation", weight: 3 },
       { name: "_designation_compact", weight: 3 },
+      { name: "also_published_as", weight: 2 },
       { name: "title", weight: 2 },
       { name: "topics", weight: 1 },
     ],
@@ -257,27 +342,42 @@ async function init() {
     ignoreLocation: true,
     minMatchCharLength: 2,
   });
+  describeHoldings();
 
   const q = $("#q");
   q.value = state.q;
   let t;
   q.addEventListener("input", () => {
     clearTimeout(t);
-    t = setTimeout(() => { state.q = q.value; update(); }, 120);
+    t = setTimeout(() => { state.q = q.value; state.shown = PAGE; update(); }, 120);
+  });
+  q.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape" && q.value) { q.value = ""; state.q = ""; update(); }
+    if (ev.key === "Enter") $("#results").focus();
+  });
+  // "/" jumps to the search box from anywhere that isn't a text field.
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key !== "/" || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    if (ev.target.closest("input, select, textarea, [contenteditable]")) return;
+    ev.preventDefault();
+    q.focus();
+    q.select();
   });
 
-  $("#clear").addEventListener("click", () => {
-    state.q = "";
-    q.value = "";
-    for (const [f] of FACETS) state.selected[f].clear();
+  $("#sort").addEventListener("change", (ev) => { state.sort = ev.target.value; state.shown = PAGE; update(); });
+  $("#clear").addEventListener("click", clearAll);
+  $("#more").addEventListener("click", () => {
+    const first = state.shown;
+    state.shown += PAGE;
     update();
-    q.focus();
+    $("#results").children[first]?.focus();
   });
 
   const toggle = $("#toggle-filters");
   toggle.addEventListener("click", () => {
     const open = $("#filters").classList.toggle("open");
     toggle.setAttribute("aria-expanded", String(open));
+    if (open) $("#filters").scrollIntoView({ block: "start" });
   });
 
   update();

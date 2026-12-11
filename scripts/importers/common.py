@@ -20,6 +20,8 @@ ACRONYMS = {
     "SOP", "STB", "TTP", "UAS", "UK", "US", "U.S.", "UXO", "WMD", "NBC", "POL", "AI", "PNT", "SHORAD", "UGS",
     "C-UAS", "IAMD", "BMD", "MCRP", "MCWP", "MCTP", "MCDP", "NTTP", "AFTTP", "CGTTP", "TTP", "JP", "FM", "ATP",
     "ADP", "TC", "AR", "DA", "NF", "S//NF", "U", "FOO", "PA", "MTTP", "JTAC", "CAS", "SOP", "IPB", "AO", "JFLCC", "MI", "DCGS-A", "ROE", "CMO", "FHP", "HN", "MOS", "GPS", "IW", "MP", "RF",
+    "II", "III", "IV", "NTRP", "AFMAN", "USA", "FVEY", "USSOCOM", "CERFP", "HRF", "REL", "TS", "CUI", "FOUO",
+    "SEAD", "J-SEAD", "MAGTF", "MOUT", "OE", "UAV", "MLRS", "HIMARS", "JADC2", "LSCO", "OPFOR",
 }
 
 
@@ -53,8 +55,10 @@ def title_case(s):
         core = word.strip("(),:;")
         upper = core.upper()
         single_paren = word.startswith("(") and word.rstrip(".,;:").endswith(")")
-        if upper in ACRONYMS or "/" in core or (single_paren and len(core) <= 8) or re.fullmatch(r"[A-Z]?\d[\w.\-]*", core):
+        if upper in ACRONYMS or ("/" in core and len(core) <= 10) or (single_paren and len(core) <= 8) or re.fullmatch(r"[A-Z]?\d[\w.\-]*", core):
             new = upper
+        elif "/" in core:  # "(CERFP)/HOMELAND": case each side on its own
+            new = "/".join(title_case(part) for part in core.split("/"))
         elif i > 0 and core.lower() in SMALL_WORDS:
             new = core.lower()
         else:
@@ -150,10 +154,20 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-def upsert(entries, drop_ids=()):
-    """Insert or replace entries by id in catalogue.json; never deletes others (except drop_ids)."""
+def upsert(entries, drop_ids=(), owns=None):
+    """Insert or replace entries by id in catalogue.json.
+
+    Other entries are kept, except ids in drop_ids and, if `owns` is given, entries the importer
+    owns (owns(entry) is true) that it did not produce this time, e.g. publications that left the
+    source or are now filtered out."""
     data = json.loads(CATALOGUE.read_text(encoding="utf-8"))
-    by_id = {e["id"]: e for e in data if e["id"] not in set(drop_ids)}
+    new_ids = {e["id"] for e in entries}
+    removed = [e["id"] for e in data if owns and owns(e) and e["id"] not in new_ids]
+    if removed:
+        print(f"removing {len(removed)} entries no longer produced: {', '.join(removed[:12])}"
+              + (" ..." if len(removed) > 12 else ""), flush=True)
+    drop = set(drop_ids) | set(removed)
+    by_id = {e["id"]: e for e in data if e["id"] not in drop}
     added = updated = 0
     for e in entries:
         if e["id"] in by_id:

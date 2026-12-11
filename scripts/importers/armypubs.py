@@ -4,7 +4,10 @@
 Reads the official list pages, then each publication's detail page for its
 distribution restriction code. Responses are cached in .cache/ (delete it to refresh).
 
-    python3 scripts/importers/armypubs.py [ADP FM ATP]
+    python3 scripts/importers/armypubs.py [--public-only] [ADP FM ATP]
+
+Classified publications (CONFIDENTIAL and above) are always skipped. --public-only also skips
+everything that isn't Distribution A.
 """
 
 import html
@@ -37,15 +40,32 @@ def distribution(code):
     return m.group(1) if m else "unknown"
 
 
-def clean_title(t):
+UNCLASSIFIED = {"UNCLASSIFIED", "CUI", "FOUO"}
+OTHER_SERVICE = re.compile(r"\b(MCRP|MCWP|MCTP|NTTP|NTRP|AFTTP|AFMAN|CGTTP|USSOCOM)\b")
+MARKING = r"(U|C|S|TS|CUI|FOUO)(//?[A-Z ,]+)?"
+
+
+def split_title(t):
+    """Raw APD title -> (clean title, [same publication's designations in other services])."""
     t = html.unescape(t).strip()
-    t = re.sub(r"\s*\((THIS (ITEM|PUB)|INCLUDES?|INCL|W/|WITH CHANGE)[^)]*\)\s*", " ", t, flags=re.I)
+    t = re.sub(r"\s*\((THIS (ITEM|PUB)|INCLUDES?|INCL|W/|WITH CHANGE|PUBLISHED WITH)[^)]*\)\s*", " ", t, flags=re.I)
+    aliases = []
+    for block in re.findall(r"\{([^}]*)\}", t):  # {MCTP 3-34A (MCWP 3-17.4)}
+        aliases += re.split(r"[,;/]\s*|\s*\(|\)", block)
     t = re.sub(r"\s*\{[^}]*\}\s*", " ", t)
-    return title_case(re.sub(r"\s+", " ", t).strip())
+    m = re.search(r"\s*\(((?:[^()]|\([^()]*\))*)\)\s*$", t)  # trailing "(MCRP 3-31.3; NTTP 3-01.42)"
+    if m and OTHER_SERVICE.search(m.group(1)):
+        aliases += re.split(r"\s*[,;/]\s*", m.group(1))
+        t = t[: m.start()]
+    # Portion markings: "(U) TITLE (S//NF)", "(CUI) TITLE"
+    t = re.sub(rf"^\({MARKING}\)\s*|\s*\({MARKING}\)\s*$", "", t.strip())
+    aliases = [re.sub(r"\s+", " ", a.strip(" *.")).upper() for a in aliases]
+    aliases = [a for a in aliases if OTHER_SERVICE.search(a) and a]
+    return title_case(re.sub(r"\s+", " ", t).strip()), aliases
 
 
-def main(series):
-    entries = []
+def main(series, public_only=False):
+    entries, skipped = [], []
     for s in series:
         listing = fetch(f"{BASE}{s}.aspx", f"armypubs/{s}.html")
         rows = ROW.findall(listing)
@@ -56,9 +76,13 @@ def main(series):
                 continue
             detail = fetch(f"{BASE}Details_Printer.aspx?PUB_ID={pub_id}", f"armypubs/detail-{pub_id}.html")
             dist = distribution(field(detail, "Dist Restriction Code"))
+            classification = field(detail, "Security Classification").upper()
+            if classification not in UNCLASSIFIED or (public_only and dist != "A"):
+                skipped.append(f"{number} ({classification or 'unknown'}, {dist})")
+                continue
             m = re.match(r"(\d{2})/(\d{2})/(\d{4})", date.strip())
-            title_clean = clean_title(title)
-            entries.append({
+            title_clean, aliases = split_title(title)
+            entry = {
                 "id": f"us-army-{slug(number)}",
                 "title": title_clean,
                 "designation": number,
@@ -72,7 +96,10 @@ def main(series):
                 "status": "current",
                 "source_url": f"{BASE}Details.aspx?PUB_ID={pub_id}",
                 "local_pdf": None,
-            })
+            }
+            if aliases:
+                entry["also_published_as"] = aliases
+            entries.append(entry)
             if n % 25 == 0:
                 print(f"  {s} {n}/{len(rows)}", flush=True)
     # The hand-written seed entries for these manuals are replaced by verified ones.
@@ -80,8 +107,13 @@ def main(series):
     seeds = {"us-army-fm-3-0-2022": "us-army-fm-3-0", "us-army-adp-6-0-2019": "us-army-adp-6-0",
              "us-army-atp-3-21-8-2016": "us-army-atp-3-21-8", "us-army-fm-3-24-2014": "us-army-fm-3-24"}
     new_ids = {e["id"] for e in entries}
-    upsert(entries, drop_ids=[old for old, new in seeds.items() if new in new_ids])
+    print(f"skipped {len(skipped)}: {', '.join(skipped)}", flush=True)
+    upsert(entries, drop_ids=[old for old, new in seeds.items() if new in new_ids],
+           owns=lambda e: e["source_url"].startswith(BASE) and e["doctrine_level"] in LEVEL.values()
+           and e["designation"].split()[0] in series)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or ["ADP", "FM", "ATP"])
+    args = sys.argv[1:]
+    public_only = "--public-only" in args
+    main([a for a in args if not a.startswith("--")] or ["ADP", "FM", "ATP"], public_only)

@@ -26,7 +26,7 @@ EXTRA_PATHS = {
 OVERRIDES = {
     # The page is titled "Operations" but now holds ADP Land Operations, added 31 Mar 2017, withdrawn 25 May 2022.
     "/government/publications/army-doctrine-publication-operations": {
-        "title": "Land Operations", "designation": "ADP Land Operations", "year": 2017,
+        "title": "Land Operations", "designation": "ADP", "year": 2017,
         "topics": ["land operations", "operations"],
     },
 }

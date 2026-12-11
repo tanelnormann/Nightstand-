@@ -74,6 +74,11 @@ data.forEach((m, i) => {
     warn("distribution_statement is unknown");
   }
 
+  // also_published_as (optional): the same publication's designation in other services
+  if (m.also_published_as !== undefined && !(Array.isArray(m.also_published_as) && m.also_published_as.every(isStr))) {
+    err("also_published_as must be an array of non-empty strings");
+  }
+
   // status (optional; absent means current)
   if (m.status !== undefined && !STATUS.has(m.status)) err(`status must be one of: ${[...STATUS].join(", ")}`);
 

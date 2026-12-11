@@ -4,37 +4,70 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Military Manuals Catalogue</title>
+  <meta name="description" content="A searchable index of military doctrine publications from the United States, the United Kingdom, NATO and Ukraine, with links to each official source.">
+  <link rel="preload" href="vendor/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip" href="#results">Skip to results</a>
+
+  <header class="masthead">
     <h1>Military Manuals Catalogue</h1>
-    <div class="search-row">
-      <label for="q" class="visually-hidden">Search</label>
-      <input id="q" type="search" autocomplete="off" spellcheck="false"
-             placeholder="Search title, designation or topic — e.g. “FM 3-0”, “counterinsurgency”">
-      <button id="toggle-filters" type="button" class="toggle-filters" aria-expanded="false" aria-controls="filters">Filters</button>
-    </div>
+    <p id="holdings" class="holdings">An index of military doctrine publications, each linked to its official source.</p>
   </header>
+
+  <div class="searchbar">
+    <form class="search" role="search" onsubmit="return false">
+      <label for="q" class="visually-hidden">Search publications</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search by number, title or topic: ATP 3-21.8, counter-drone, land power">
+      <kbd class="hint" aria-hidden="true">/</kbd>
+    </form>
+  </div>
 
   <div class="layout">
     <aside id="filters" class="filters" aria-label="Filters">
       <div class="filters-head">
         <h2>Filters</h2>
-        <button id="clear" type="button" class="link-button">Clear all</button>
+        <button id="clear" type="button" class="text-button">Clear all</button>
       </div>
       <div id="facets"></div>
+
+      <section class="legend" aria-labelledby="legend-title">
+        <h2 id="legend-title">Markings</h2>
+        <dl>
+          <div class="mark-open"><dt>Releasable</dt><dd>Distribution A, public domain, or officially published for the public.</dd></div>
+          <div class="mark-restricted"><dt>Restricted</dt><dd>Distribution B to F. The record is public, but the document needs authorized access, usually a CAC.</dd></div>
+          <div class="mark-unknown"><dt>Not confirmed</dt><dd>Release status hasn't been checked yet.</dd></div>
+        </dl>
+      </section>
     </aside>
 
     <main>
-      <p id="status" class="status" role="status" aria-live="polite">Loading catalogue…</p>
-      <ol id="results" class="results"></ol>
+      <div class="toolbar">
+        <p id="status" class="status" role="status" aria-live="polite">Loading the catalogue…</p>
+        <div class="toolbar-controls">
+          <label class="sort">Sort
+            <select id="sort">
+              <option value="relevance">Best match</option>
+              <option value="number">Number</option>
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </label>
+          <button id="toggle-filters" type="button" class="toggle-filters" aria-expanded="false" aria-controls="filters">Filters</button>
+        </div>
+      </div>
+      <ol id="results" class="register" tabindex="-1"></ol>
+      <div id="empty" class="empty" hidden></div>
+      <button id="more" type="button" class="more" hidden></button>
     </main>
   </div>
 
   <footer class="site-footer">
-    Only documents approved for public release (Distribution A or public domain) are hosted here; everything else links to its original source.
+    <p>Only documents approved for public release are ever hosted here. Everything else links to the publisher. Restricted titles are listed for reference only; classified publications are excluded.</p>
+    <p><a href="https://github.com/tanelnormann/Nightstand-">Source and data on GitHub</a></p>
   </footer>
 </body>
 </html>

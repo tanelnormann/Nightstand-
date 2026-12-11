@@ -612,7 +612,7 @@
   {
     "id": "uk-adp",
     "title": "Land Operations",
-    "designation": "ADP Land Operations",
+    "designation": "ADP",
     "country": "United Kingdom",
     "branch": "Army",
     "doctrine_level": "fundamental",
@@ -1315,7 +1315,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030919",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-30B.1 | NTTP 6-02.1 | AFTTP 3-2.5 | STTP 3-9002"
+    ]
   },
   {
     "id": "us-army-atp-1-05-01",
@@ -1560,7 +1563,7 @@
   },
   {
     "id": "us-army-atp-2-19-1-1",
-    "title": "(U) Echelons Above Corps Intelligence Organizations",
+    "title": "Echelons Above Corps Intelligence Organizations",
     "designation": "ATP 2-19.1-1",
     "country": "United States",
     "branch": "Army",
@@ -1574,24 +1577,6 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024509",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-2-19-1-2",
-    "title": "(U) Echelons Above Corps Intelligence Organizations Volume Ii: United States Army Intelligence and Security Command (S//NF)",
-    "designation": "ATP 2-19.1-2",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence",
-      "echelons and formations"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "C",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032132",
     "local_pdf": null
   },
   {
@@ -1633,7 +1618,7 @@
   },
   {
     "id": "us-army-atp-2-22-1-1",
-    "title": "(U) Human Intelligence Techniques, Volume I",
+    "title": "Human Intelligence Techniques, Volume I",
     "designation": "ATP 2-22.1-1",
     "country": "United States",
     "branch": "Army",
@@ -1650,7 +1635,7 @@
   },
   {
     "id": "us-army-atp-2-22-2-1",
-    "title": "Counterintelligence Volume I: Investigations, Analysis and Production, and Technical Services and Support Activities (U)",
+    "title": "Counterintelligence Volume I: Investigations, Analysis and Production, and Technical Services and Support Activities",
     "designation": "ATP 2-22.2-1",
     "country": "United States",
     "branch": "Army",
@@ -1666,59 +1651,8 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-2-22-2-2",
-    "title": "(U) Counter Intelligence Volume Ii: Operations and Collection Activities (S//NF)",
-    "designation": "ATP 2-22.2-2",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence"
-    ],
-    "language": "en",
-    "year": 2016,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001402",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-2-22-31",
-    "title": "(U) Human Intelligence Military Source Operations Techniques (S//NF)",
-    "designation": "ATP 2-22.31",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence"
-    ],
-    "language": "en",
-    "year": 2015,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105142",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-2-22-33",
-    "title": "(U) 2X Operations and Source Validation Techniques (S//NF)",
-    "designation": "ATP 2-22.33",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence"
-    ],
-    "language": "en",
-    "year": 2016,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1000760",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-2-22-34",
-    "title": "(U) Joint Interrogation and Debriefing Center Operations",
+    "title": "Joint Interrogation and Debriefing Center Operations",
     "designation": "ATP 2-22.34",
     "country": "United States",
     "branch": "Army",
@@ -1753,7 +1687,7 @@
   },
   {
     "id": "us-army-atp-2-22-6",
-    "title": "(U) Signals Intelligence",
+    "title": "Signals Intelligence",
     "designation": "ATP 2-22.6",
     "country": "United States",
     "branch": "Army",
@@ -1788,23 +1722,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-2-22-8",
-    "title": "(U) Measurement and Signature Intelligence (S//NF)",
-    "designation": "ATP 2-22.8",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence"
-    ],
-    "language": "en",
-    "year": 2014,
-    "distribution_statement": "B",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104299",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-2-22-85",
     "title": "Multi-Service Tactics, Techniques, and Procedures for Tactical Employment of Biometrics in Support of Operations",
     "designation": "ATP 2-22.85",
@@ -1821,11 +1738,14 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1009072",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10F.1 | NTTP 3-07.16 | AFTTP 3-2.85"
+    ]
   },
   {
     "id": "us-army-atp-2-22-9-1",
-    "title": "(U) Publicly Available Information Research and Open-Source Intelligence",
+    "title": "Publicly Available Information Research and Open-Source Intelligence",
     "designation": "ATP 2-22.9-1",
     "country": "United States",
     "branch": "Army",
@@ -1839,24 +1759,10 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027856",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-2-22-9-2",
-    "title": "(U) Open-Source Intelligence Volume Ii (S)",
-    "designation": "ATP 2-22.9-2",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "B",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007536",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 2-10A.3"
+    ]
   },
   {
     "id": "us-army-atp-2-33-4",
@@ -1894,26 +1800,8 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-2-91-9",
-    "title": "(U) Intelligence Operations in a Cyberspace Electromagnetic Activities Environment (TS)",
-    "designation": "ATP 2-91.9",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence",
-      "communications and cyber"
-    ],
-    "language": "en",
-    "year": 2017,
-    "distribution_statement": "B",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003041",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-3-01-15",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Air and Missile Defense (MCTP 10-10B, NTTP 3-01.8, AFTTP 3-2.31)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Air and Missile Defense",
     "designation": "ATP 3-01.15",
     "country": "United States",
     "branch": "Army",
@@ -1929,7 +1817,12 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026704",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 10-10B",
+      "NTTP 3-01.8",
+      "AFTTP 3-2.31"
+    ]
   },
   {
     "id": "us-army-atp-3-01-16",
@@ -1971,7 +1864,7 @@
   },
   {
     "id": "us-army-atp-3-01-4",
-    "title": "Multi-Service Tactics Techniques and Procedures for Joint Suppression of Enemy Air Defense (J-SEAD) (MCRP 3-31.3; NTTP 3-01.42; AFTTP 3-2.28)",
+    "title": "Multi-Service Tactics Techniques and Procedures for Joint Suppression of Enemy Air Defense (J-SEAD)",
     "designation": "ATP 3-01.4",
     "country": "United States",
     "branch": "Army",
@@ -1987,7 +1880,12 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025101",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-31.3",
+      "NTTP 3-01.42",
+      "AFTTP 3-2.28"
+    ]
   },
   {
     "id": "us-army-atp-3-01-48",
@@ -2282,7 +2180,7 @@
   },
   {
     "id": "us-army-atp-3-04-18",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Air Operations in Maritime Surface Warfare (MCRP 3-20.2, NTTP 3-20.8, AFTTP 3-2.74)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Air Operations in Maritime Surface Warfare",
     "designation": "ATP 3-04.18",
     "country": "United States",
     "branch": "Army",
@@ -2297,7 +2195,12 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028562",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-20.2",
+      "NTTP 3-20.8",
+      "AFTTP 3-2.74"
+    ]
   },
   {
     "id": "us-army-atp-3-04-19",
@@ -2407,7 +2310,7 @@
   },
   {
     "id": "us-army-atp-3-05-1",
-    "title": "Unconventional Warfare at the Combined Joint Special Operations Task Force Level (Published with Basic Including Change 1.)",
+    "title": "Unconventional Warfare at the Combined Joint Special Operations Task Force Level",
     "designation": "ATP 3-05.1",
     "country": "United States",
     "branch": "Army",
@@ -2531,24 +2434,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-05-71",
-    "title": "(U) Army Special Operations Forces Resistance and Escape (C//REL to Usa, Fvey)",
-    "designation": "ATP 3-05.71",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "special operations",
-      "survival and personnel recovery"
-    ],
-    "language": "en",
-    "year": 2021,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024106",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-3-06",
     "title": "Urban Operations",
     "designation": "ATP 3-06",
@@ -2563,11 +2448,14 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025237",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 12-10B"
+    ]
   },
   {
     "id": "us-army-atp-3-06-1",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Aviation Urban Operations (MCRP 3-20.4, NTTP 3-01.04, AFTTP 3-2.29)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Aviation Urban Operations",
     "designation": "ATP 3-06.1",
     "country": "United States",
     "branch": "Army",
@@ -2582,7 +2470,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024524",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-20.4",
+      "NTTP 3-01.04",
+      "AFTTP 3-2.29"
+    ]
   },
   {
     "id": "us-army-atp-3-06-11",
@@ -2605,7 +2498,7 @@
   },
   {
     "id": "us-army-atp-3-07-10",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Advising Foreign Security Forces (MCRP 3-03D.1, NTTP 3-07.5, AFTTP 3-2.76)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Advising Foreign Security Forces",
     "designation": "ATP 3-07.10",
     "country": "United States",
     "branch": "Army",
@@ -2619,7 +2512,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027180",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-03D.1",
+      "NTTP 3-07.5",
+      "AFTTP 3-2.76"
+    ]
   },
   {
     "id": "us-army-atp-3-07-31",
@@ -2636,7 +2534,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034380",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 3-03B"
+    ]
   },
   {
     "id": "us-army-atp-3-07-5",
@@ -2780,7 +2681,7 @@
   },
   {
     "id": "us-army-atp-3-09-32",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Joint Application of Firepower (MCRP 3-31.6, NTTP 3-09.2, AFTTP 3-2.6)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Joint Application of Firepower",
     "designation": "ATP 3-09.32",
     "country": "United States",
     "branch": "Army",
@@ -2793,11 +2694,16 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028028",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-31.6",
+      "NTTP 3-09.2",
+      "AFTTP 3-2.6"
+    ]
   },
   {
     "id": "us-army-atp-3-09-34",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Kill Box Planning and Employment (MCRP 3-31.4, NTTP 3-09.2.1, AFTTP 3-2.59)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Kill Box Planning and Employment",
     "designation": "ATP 3-09.34",
     "country": "United States",
     "branch": "Army",
@@ -2811,7 +2717,12 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025790",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-31.4",
+      "NTTP 3-09.2.1",
+      "AFTTP 3-2.59"
+    ]
   },
   {
     "id": "us-army-atp-3-09-42",
@@ -2919,11 +2830,14 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028274",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10E.11 | NTTP 3-11.27 | AFTTP 3-2.46"
+    ]
   },
   {
     "id": "us-army-atp-3-11-33",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Chemical, Biological, Radiological, and Nuclear Contamination Mitigation (MCRP 10-10E.12, NTTP 3-11.26, AFTTP 3-2.60)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Chemical, Biological, Radiological, and Nuclear Contamination Mitigation",
     "designation": "ATP 3-11.33",
     "country": "United States",
     "branch": "Army",
@@ -2937,7 +2851,12 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028287",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10E.12",
+      "NTTP 3-11.26",
+      "AFTTP 3-2.60"
+    ]
   },
   {
     "id": "us-army-atp-3-11-36",
@@ -2956,7 +2875,10 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030859",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10E.1 | NTTP 3-11.34 | AFTTP 3-2.70"
+    ]
   },
   {
     "id": "us-army-atp-3-11-37",
@@ -2979,7 +2901,7 @@
   },
   {
     "id": "us-army-atp-3-11-37a",
-    "title": "(CUI) Addendum to Multi-Service Tactics, Techniques, and Procedures for Chemical, Biological, Radiological, and Nuclear Reconnaissance and Surveillance",
+    "title": "Addendum to Multi-Service Tactics, Techniques, and Procedures for Chemical, Biological, Radiological, and Nuclear Reconnaissance and Surveillance",
     "designation": "ATP 3-11.37A",
     "country": "United States",
     "branch": "Army",
@@ -2998,7 +2920,7 @@
   },
   {
     "id": "us-army-atp-3-11-42",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Domestic Chemical, Biological, Radiological, and Nuclear Response (MCRP 10-10E.10, NTTP 3-11.38, AFTTP 3-2.84)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Domestic Chemical, Biological, Radiological, and Nuclear Response",
     "designation": "ATP 3-11.42",
     "country": "United States",
     "branch": "Army",
@@ -3012,11 +2934,16 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024248",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10E.10",
+      "NTTP 3-11.38",
+      "AFTTP 3-2.84"
+    ]
   },
   {
     "id": "us-army-atp-3-11-46",
-    "title": "Weapons of Mass Destruction--Civil Support Team Operations (AFTTP 3-2.81)",
+    "title": "Weapons of Mass Destruction--Civil Support Team Operations",
     "designation": "ATP 3-11.46",
     "country": "United States",
     "branch": "Army",
@@ -3030,11 +2957,14 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104210",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "AFTTP 3-2.81"
+    ]
   },
   {
     "id": "us-army-atp-3-11-47",
-    "title": "Chemical, Biological, Radiological, Nuclear, and High-Yield Explosives Enhanced Response Force Package (CERFP)/HOMELAND Response Force (HRF) Operations (AFTTP 3-2.79)",
+    "title": "Chemical, Biological, Radiological, Nuclear, and High-Yield Explosives Enhanced Response Force Package (CERFP)/Homeland Response Force (HRF) Operations",
     "designation": "ATP 3-11.47",
     "country": "United States",
     "branch": "Army",
@@ -3048,7 +2978,10 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103446",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "AFTTP 3-2.79"
+    ]
   },
   {
     "id": "us-army-atp-3-11-50",
@@ -3155,23 +3088,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-13-4",
-    "title": "(U) Army Deception Activities Tactics, Techniques, and Procedures (S)",
-    "designation": "ATP 3-13.4",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "information"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "B",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028667",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-3-13-5",
     "title": "Soldier and Leader Engagement",
     "designation": "ATP 3-13.5",
@@ -3186,23 +3102,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024233",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-14-1",
-    "title": "(U) Army Space Control Operations (S//NF)",
-    "designation": "ATP 3-14.1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "space"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032287",
     "local_pdf": null
   },
   {
@@ -3255,7 +3154,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028444",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-20B.1",
+      "NTTP 3-02.18",
+      "AFTTP 3-2.68"
+    ]
   },
   {
     "id": "us-army-atp-3-18-1",
@@ -3362,57 +3266,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-18-16",
-    "title": "(U) Preparation of the Environment (S//NF)",
-    "designation": "ATP 3-18.16",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence"
-    ],
-    "language": "en",
-    "year": 2018,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004230",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-18-20",
-    "title": "(U) Advanced Special Operations Techniques (S//NF)",
-    "designation": "ATP 3-18.20",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "special operations"
-    ],
-    "language": "en",
-    "year": 2021,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024022",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-18-3",
-    "title": "(U) Special Forces Direct Action Operations (C)",
-    "designation": "ATP 3-18.3",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "special operations"
-    ],
-    "language": "en",
-    "year": 2021,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023382",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-3-18-4",
     "title": "Special Forces Special Reconnaissance",
     "designation": "ATP 3-18.4",
@@ -3428,25 +3281,6 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023902",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-18-72",
-    "title": "(U) Special Forces Personnel Recovery (S//NF)",
-    "designation": "ATP 3-18.72",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "special operations",
-      "personnel and support",
-      "survival and personnel recovery"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029168",
     "local_pdf": null
   },
   {
@@ -3760,7 +3594,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030838",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 10-10A | NTTP 3-26.6 | AFTTP 3-2.45 | CGTTP 3-93.2"
+    ]
   },
   {
     "id": "us-army-atp-3-24-2",
@@ -3815,7 +3652,7 @@
   },
   {
     "id": "us-army-atp-3-28-1",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Defense Support of Civil Authorities (DSCA) (MCRP 3-30.6, NTTP 3-57.2, AFTTP 3-2.67, CGTTP 3-57.1)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Defense Support of Civil Authorities (DSCA)",
     "designation": "ATP 3-28.1",
     "country": "United States",
     "branch": "Army",
@@ -3829,7 +3666,13 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021505",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-30.6",
+      "NTTP 3-57.2",
+      "AFTTP 3-2.67",
+      "CGTTP 3-57.1"
+    ]
   },
   {
     "id": "us-army-atp-3-34-10",
@@ -3864,7 +3707,10 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105987",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10.1C"
+    ]
   },
   {
     "id": "us-army-atp-3-34-22",
@@ -3887,7 +3733,7 @@
   },
   {
     "id": "us-army-atp-3-34-40",
-    "title": "General Engineering (MCTP 3-40d(mcwp 3-17.7))",
+    "title": "General Engineering",
     "designation": "ATP 3-34.40",
     "country": "United States",
     "branch": "Army",
@@ -3900,7 +3746,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026794",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 3-40D(MCWP 3-17.7)"
+    ]
   },
   {
     "id": "us-army-atp-3-34-45",
@@ -3917,11 +3766,14 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028367",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-40D.17"
+    ]
   },
   {
     "id": "us-army-atp-3-34-5",
-    "title": "Environmental Considerations (MCRP 3-40B.2)",
+    "title": "Environmental Considerations",
     "designation": "ATP 3-34.5",
     "country": "United States",
     "branch": "Army",
@@ -3934,7 +3786,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105418",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-40B.2"
+    ]
   },
   {
     "id": "us-army-atp-3-34-80",
@@ -3956,7 +3811,7 @@
   },
   {
     "id": "us-army-atp-3-34-81",
-    "title": "Engineer Reconnaissance (MCWP 3-17.4)",
+    "title": "Engineer Reconnaissance",
     "designation": "ATP 3-34.81",
     "country": "United States",
     "branch": "Army",
@@ -3970,11 +3825,14 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106039",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCWP 3-17.4"
+    ]
   },
   {
     "id": "us-army-atp-3-34-84",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Military Diving Operations (MCRP 3-10.2, NTTP 3-07.7, AFTTP 3-2.75, CGTTP 3-95.17)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Military Diving Operations",
     "designation": "ATP 3-34.84",
     "country": "United States",
     "branch": "Army",
@@ -3988,7 +3846,13 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027179",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-10.2",
+      "NTTP 3-07.7",
+      "AFTTP 3-2.75",
+      "CGTTP 3-95.17"
+    ]
   },
   {
     "id": "us-army-atp-3-35",
@@ -4026,7 +3890,7 @@
   },
   {
     "id": "us-army-atp-3-37-10",
-    "title": "Base Camps (MCRP 3-40D.13)",
+    "title": "Base Camps",
     "designation": "ATP 3-37.10",
     "country": "United States",
     "branch": "Army",
@@ -4039,7 +3903,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001631",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-40D.13"
+    ]
   },
   {
     "id": "us-army-atp-3-37-11",
@@ -4095,7 +3962,7 @@
   },
   {
     "id": "us-army-atp-3-37-34",
-    "title": "Survivability Operations (MCTP 3-34C)",
+    "title": "Survivability Operations",
     "designation": "ATP 3-37.34",
     "country": "United States",
     "branch": "Army",
@@ -4108,7 +3975,10 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004480",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 3-34C"
+    ]
   },
   {
     "id": "us-army-atp-3-39-10",
@@ -4163,7 +4033,7 @@
   },
   {
     "id": "us-army-atp-3-39-12-2",
-    "title": "Law Enforcement Investigations, Volume Ii: Surveillance and Undercover Operations",
+    "title": "Law Enforcement Investigations, Volume II: Surveillance and Undercover Operations",
     "designation": "ATP 3-39.12-2",
     "country": "United States",
     "branch": "Army",
@@ -4211,7 +4081,10 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032897",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10F.5 | NTTP 3-07.8 | AFTTP 3-2.7 | CGTTP 3-93.10"
+    ]
   },
   {
     "id": "us-army-atp-3-39-30",
@@ -4389,7 +4262,7 @@
   },
   {
     "id": "us-army-atp-3-50-3",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Survival, Evasion, and Recovery (MCRP 3-05.1, NTTP 3-50.3, AFTTP 3-2.26)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Survival, Evasion, and Recovery",
     "designation": "ATP 3-50.3",
     "country": "United States",
     "branch": "Army",
@@ -4403,11 +4276,16 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027265",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-05.1",
+      "NTTP 3-50.3",
+      "AFTTP 3-2.26"
+    ]
   },
   {
     "id": "us-army-atp-3-52-1",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Airspace Control (MCRP 3-20F.4, NTTP 3-56.4, AFTTP 3-2.78)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Airspace Control",
     "designation": "ATP 3-52.1",
     "country": "United States",
     "branch": "Army",
@@ -4421,11 +4299,16 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027197",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-20F.4",
+      "NTTP 3-56.4",
+      "AFTTP 3-2.78"
+    ]
   },
   {
     "id": "us-army-atp-3-52-2",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for the Theater Air-Ground System (MCRP 3-20.1, NTTP 3-56.2, AFTTP 3-2.17)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for the Theater Air-Ground System",
     "designation": "ATP 3-52.2",
     "country": "United States",
     "branch": "Army",
@@ -4440,7 +4323,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029597",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-20.1",
+      "NTTP 3-56.2",
+      "AFTTP 3-2.17"
+    ]
   },
   {
     "id": "us-army-atp-3-52-4",
@@ -4458,7 +4346,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029963",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-20F.10 | NTTP 6-02.9 | AFTTP 3-2.8"
+    ]
   },
   {
     "id": "us-army-atp-3-53",
@@ -4495,23 +4386,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-53-5",
-    "title": "(U) Psychological Operations Forces and Military Deception (S//NF)",
-    "designation": "ATP 3-53.5",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "information"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030920",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-3-55-3",
     "title": "Multi-Service Tactics, Techniques, and Procedures for Intelligence, Surveillance, and Reconnaissance Optimization",
     "designation": "ATP 3-55.3",
@@ -4528,7 +4402,10 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029942",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 2-10A.8 | NTTP 2-01.3 | AFTTP 3-2.88 | STTP 2-9001"
+    ]
   },
   {
     "id": "us-army-atp-3-55-4",
@@ -4550,7 +4427,7 @@
   },
   {
     "id": "us-army-atp-3-55-6",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Air-To-Surface Radar System Employment (MCRP 2-10A.4, NTTP 3-55.13, AFTTP 3-2.2)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Air-To-Surface Radar System Employment",
     "designation": "ATP 3-55.6",
     "country": "United States",
     "branch": "Army",
@@ -4564,7 +4441,12 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027669",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 2-10A.4",
+      "NTTP 3-55.13",
+      "AFTTP 3-2.2"
+    ]
   },
   {
     "id": "us-army-atp-3-57-10",
@@ -4601,7 +4483,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=102889",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-33.1C"
+    ]
   },
   {
     "id": "us-army-atp-3-57-30",
@@ -4724,7 +4609,10 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030768",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-31.5 | NTTP 3-60.1 | AFTTP 3-2.3 | STTP 3-9001"
+    ]
   },
   {
     "id": "us-army-atp-3-60-2",
@@ -4742,11 +4630,14 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032676",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-20D.1 | NTTP 3-03.4.3 | AFTTP 3-2.72 | STTP 3-9004"
+    ]
   },
   {
     "id": "us-army-atp-3-72",
-    "title": "Operations in a Nuclear Environment (MCRP 10-10E.9, NTTP 3-72.1, AFTTP 3-2.65)",
+    "title": "Operations in a Nuclear Environment",
     "designation": "ATP 3-72",
     "country": "United States",
     "branch": "Army",
@@ -4759,7 +4650,12 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024544",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10E.9",
+      "NTTP 3-72.1",
+      "AFTTP 3-2.65"
+    ]
   },
   {
     "id": "us-army-atp-3-75",
@@ -4852,7 +4748,7 @@
   },
   {
     "id": "us-army-atp-3-90-4",
-    "title": "(CUI) Combined Arms Mobility",
+    "title": "Combined Arms Mobility",
     "designation": "ATP 3-90.4",
     "country": "United States",
     "branch": "Army",
@@ -4865,7 +4761,11 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025080",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 3-34A",
+      "MCWP 3-17.8"
+    ]
   },
   {
     "id": "us-army-atp-3-90-40",
@@ -4883,7 +4783,10 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027010",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 10-10H | AFTTP 3-2.71"
+    ]
   },
   {
     "id": "us-army-atp-3-90-5",
@@ -4922,7 +4825,7 @@
   },
   {
     "id": "us-army-atp-3-90-8",
-    "title": "Combined Arms Countermobility (MCTP 3-34B)",
+    "title": "Combined Arms Countermobility",
     "designation": "ATP 3-90.8",
     "country": "United States",
     "branch": "Army",
@@ -4935,7 +4838,10 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024154",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 3-34B"
+    ]
   },
   {
     "id": "us-army-atp-3-90-96",
@@ -4953,7 +4859,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030584",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 12-10E"
+    ]
   },
   {
     "id": "us-army-atp-3-90-97",
@@ -4975,7 +4884,7 @@
   },
   {
     "id": "us-army-atp-3-90-98",
-    "title": "Jungle Operations (MCTP 12-10C)",
+    "title": "Jungle Operations",
     "designation": "ATP 3-90.98",
     "country": "United States",
     "branch": "Army",
@@ -4988,7 +4897,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021043",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 12-10C"
+    ]
   },
   {
     "id": "us-army-atp-3-90-99",
@@ -5005,7 +4917,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021932",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 12-10D"
+    ]
   },
   {
     "id": "us-army-atp-3-91",
@@ -5026,7 +4941,7 @@
   },
   {
     "id": "us-army-atp-3-91-1",
-    "title": "The Joint Air Ground Integration Center (AFTTP 3-2.86)",
+    "title": "The Joint Air Ground Integration Center",
     "designation": "ATP 3-91.1",
     "country": "United States",
     "branch": "Army",
@@ -5040,7 +4955,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006756",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "AFTTP 3-2.86"
+    ]
   },
   {
     "id": "us-army-atp-3-92",
@@ -5165,7 +5083,7 @@
   },
   {
     "id": "us-army-atp-4-01-45",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Tactical Convoy Operations (MCRP 3-40F.7, NTTP 4-01.6, AFTTP 3-2.58)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Tactical Convoy Operations",
     "designation": "ATP 4-01.45",
     "country": "United States",
     "branch": "Army",
@@ -5179,7 +5097,12 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033203",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-40F.7",
+      "NTTP 4-01.6",
+      "AFTTP 3-2.58"
+    ]
   },
   {
     "id": "us-army-atp-4-02-1",
@@ -5412,7 +5335,7 @@
   },
   {
     "id": "us-army-atp-4-02-7",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Health Service Support in a Chemical, Biological, Radiological, and Nuclear Environment (MCRP 4-11.1F, NTTP 4-02.7, AFTTP 3-42.3)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Health Service Support in a Chemical, Biological, Radiological, and Nuclear Environment",
     "designation": "ATP 4-02.7",
     "country": "United States",
     "branch": "Army",
@@ -5427,7 +5350,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106112",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 4-11.1F",
+      "NTTP 4-02.7",
+      "AFTTP 3-42.3"
+    ]
   },
   {
     "id": "us-army-atp-4-02-8",
@@ -5449,7 +5377,7 @@
   },
   {
     "id": "us-army-atp-4-02-82",
-    "title": "Occupational and Environmental Health Site Assessment (Ntrp 4-02.9 , AFTTP 3-2.82_IP)",
+    "title": "Occupational and Environmental Health Site Assessment",
     "designation": "ATP 4-02.82",
     "country": "United States",
     "branch": "Army",
@@ -5462,11 +5390,15 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027715",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "NTRP 4-02.9",
+      "AFTTP 3-2.82_IP"
+    ]
   },
   {
     "id": "us-army-atp-4-02-83",
-    "title": "Multiservice Tactics, Techniques, and Procedures for Treatment of Nuclear and Radiological Casualties (MCRP 4-11.1B, Ntrp 4-02.21, Afman 44-161(i))",
+    "title": "Multiservice Tactics, Techniques, and Procedures for Treatment of Nuclear and Radiological Casualties",
     "designation": "ATP 4-02.83",
     "country": "United States",
     "branch": "Army",
@@ -5479,11 +5411,16 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104161",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 4-11.1B",
+      "NTRP 4-02.21",
+      "AFMAN 44-161(I)"
+    ]
   },
   {
     "id": "us-army-atp-4-02-84",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Treatment of Biological Warfare Agent Casualties (MCRP 3-40A.3, Ntrp 4-02.23, Afman 44-156_IP)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Treatment of Biological Warfare Agent Casualties",
     "designation": "ATP 4-02.84",
     "country": "United States",
     "branch": "Army",
@@ -5497,11 +5434,16 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1008190",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-40A.3",
+      "NTRP 4-02.23",
+      "AFMAN 44-156_IP"
+    ]
   },
   {
     "id": "us-army-atp-4-02-85",
-    "title": "Multi-Service Tactics, Techniques and Procedures for Treatment of Chemical Warfare Agent Casulties and Conventional Military Chemical Injuries (MCRP 3-40A.1, *ntrp 4-02.22, *afttp(i) 3-2.69)",
+    "title": "Multi-Service Tactics, Techniques and Procedures for Treatment of Chemical Warfare Agent Casulties and Conventional Military Chemical Injuries",
     "designation": "ATP 4-02.85",
     "country": "United States",
     "branch": "Army",
@@ -5515,7 +5457,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001926",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-40A.1",
+      "NTRP 4-02.22",
+      "AFTTP(I) 3-2.69"
+    ]
   },
   {
     "id": "us-army-atp-4-10",
@@ -5532,7 +5479,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032222",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 4-11H | NTTP 4-09.1 | AFTTP 3-2.41"
+    ]
   },
   {
     "id": "us-army-atp-4-10-1",
@@ -5739,7 +5689,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028471",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10D.1",
+      "NTTP 3-02.4.1",
+      "AFTTP 3-2.12"
+    ]
   },
   {
     "id": "us-army-atp-4-32-3",
@@ -5897,7 +5852,7 @@
   },
   {
     "id": "us-army-atp-4-46",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Mortuary Affairs in Theaters of Operations (MCRP 3-40G.3/NTTP 4-06/AFTTP 3-2.51)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Mortuary Affairs in Theaters of Operations",
     "designation": "ATP 4-46",
     "country": "United States",
     "branch": "Army",
@@ -5912,7 +5867,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025312",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-40G.3",
+      "NTTP 4-06",
+      "AFTTP 3-2.51"
+    ]
   },
   {
     "id": "us-army-atp-4-48",
@@ -6128,7 +6088,7 @@
   },
   {
     "id": "us-army-atp-5-0-2-2",
-    "title": "Staff Reference Guide Volume Ii: Appendix O Distribution D Resources",
+    "title": "Staff Reference Guide Volume II: Appendix O Distribution D Resources",
     "designation": "ATP 5-0.2-2",
     "country": "United States",
     "branch": "Army",
@@ -6146,7 +6106,7 @@
   },
   {
     "id": "us-army-atp-5-0-3",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Operation Assessment (MCRP 5-10.1, NTTP 5-01.3, AFTTP 3-2.87)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Operation Assessment",
     "designation": "ATP 5-0.3",
     "country": "United States",
     "branch": "Army",
@@ -6159,7 +6119,12 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1008615",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 5-10.1",
+      "NTTP 5-01.3",
+      "AFTTP 3-2.87"
+    ]
   },
   {
     "id": "us-army-atp-5-0-6",
@@ -6464,7 +6429,7 @@
   },
   {
     "id": "us-army-atp-6-02-72",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Tactical Radios (MCRP 3-30B.3, NTTP 6-02.2, AFTTP 3-2.18)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Tactical Radios",
     "designation": "ATP 6-02.72",
     "country": "United States",
     "branch": "Army",
@@ -6478,7 +6443,12 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033399",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-30B.3",
+      "NTTP 6-02.2",
+      "AFTTP 3-2.18"
+    ]
   },
   {
     "id": "us-army-atp-6-02-75",
@@ -6744,7 +6714,7 @@
   },
   {
     "id": "us-army-fm-3-01-13",
-    "title": "(U) Air Defense Artillery Operational Planning Data (S/NF)",
+    "title": "Air Defense Artillery Operational Planning Data",
     "designation": "FM 3-01.13",
     "country": "United States",
     "branch": "Army",
@@ -7018,7 +6988,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=83748",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCWP 3-33.5"
+    ]
   },
   {
     "id": "us-army-fm-3-27",
@@ -7456,7 +7429,7 @@
   },
   {
     "id": "us-army-fm-6-05",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Conventional Forces and Special Operations Forces Integration, Interoperability, and Interdependence (MCRP 3-30.4, NTTP 3-05.19, AFTTP 3-2.73, Ussocom Pub 3-33)",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Conventional Forces and Special Operations Forces Integration, Interoperability, and Interdependence",
     "designation": "FM 6-05",
     "country": "United States",
     "branch": "Army",
@@ -7470,7 +7443,13 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024321",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 3-30.4",
+      "NTTP 3-05.19",
+      "AFTTP 3-2.73",
+      "USSOCOM PUB 3-33"
+    ]
   },
   {
     "id": "us-army-fm-6-22",
@@ -7491,7 +7470,7 @@
   },
   {
     "id": "us-army-fm-6-27",
-    "title": "The Commander's Handbook on the Law of Land Warfare (MCTP 11-10C)",
+    "title": "The Commander's Handbook on the Law of Land Warfare",
     "designation": "FM 6-27",
     "country": "United States",
     "branch": "Army",
@@ -7504,7 +7483,10 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007504",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 11-10C"
+    ]
   },
   {
     "id": "us-army-fm-6-99",
