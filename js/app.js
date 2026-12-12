@@ -50,6 +50,13 @@ const SERIES = {
   NTTP: "Navy Tactics, Techniques, and Procedures",
   NTRP: "Navy Tactical Reference Publication",
   CGTTP: "Coast Guard Tactics, Techniques, and Procedures",
+  TC: "Training Circular",
+  JSP: "Joint Service Publication",
+  JCN: "Joint Concept Note",
+  // Publications without a series number are shelved under their publisher.
+  DCDC: "Development, Concepts and Doctrine Centre",
+  CALL: "Center for Army Lessons Learned",
+  USAWC: "US Army War College",
 };
 const seriesOf = (designation) => SERIES[designation.match(/^[A-Z]+/)?.[0]] ?? null;
 
@@ -425,7 +432,7 @@ function describeHoldings() {
   const named = countries.map((c) => (c === "NATO" ? c : `the ${c}`).replace("the Ukraine", "Ukraine"));
   const list = named.length > 1 ? `${named.slice(0, -1).join(", ")} and ${named.at(-1)}` : named[0];
   $("#holdings").textContent =
-    `${plural(entries.length, "doctrine publication")} from ${list}, each linked to its official source.` +
+    `${plural(entries.length, "publication")} from ${list}, each linked to its official source.` +
     (classified.length ? ` Titles of ${classified.length} classified publications from the Army's public index are listed separately.` : "");
 }
 

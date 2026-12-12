@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Import active US Army doctrine (ADP, FM, ATP) from the Army Publishing Directorate.
+"""Import active US Army doctrine (ADP, FM, ATP) and training circulars (TC) from the Army Publishing Directorate.
 
 Reads the official list pages, then each publication's detail page for its
 distribution restriction code. Responses are cached in .cache/ (delete it to refresh).
 
-    python3 scripts/importers/armypubs.py [--public-only] [ADP FM ATP]
+    python3 scripts/importers/armypubs.py [--public-only] [ADP FM ATP TC]
 
 Classified publications (CONFIDENTIAL and above) are kept as title-only records with a
 `classification` field: their records are in the Army's public index, but the documents are not
@@ -20,7 +20,7 @@ import urllib.parse
 from common import fetch, slug, title_case, topics_for, upsert
 
 BASE = "https://armypubs.army.mil/ProductMaps/PubForm/"
-LEVEL = {"ADP": "fundamental", "FM": "doctrine", "ATP": "tactics/techniques"}
+LEVEL = {"ADP": "fundamental", "FM": "doctrine", "ATP": "tactics/techniques", "TC": "training"}
 ROW = re.compile(
     r'href="Details\.aspx\?PUB_ID=(\d+)"[^>]*>([^<]+)</a>\s*</td><td>([^<]*)</td><td>([^<]*)</td><td>([^<]*)</td>'
 )
@@ -74,7 +74,8 @@ def split_title(t):
     t = re.sub(rf"^\({MARKING}\)\s*|\s*\({MARKING}\)\s*$", "", t.strip())
     aliases = [re.sub(r"\s+", " ", a.strip(" *.")).upper() for a in aliases]
     aliases = [a for a in aliases if OTHER_SERVICE.search(a) and a]
-    return title_case(re.sub(r"\s+", " ", t).strip()), aliases
+    t = re.sub(r"\s+\.$", "", re.sub(r"\s+", " ", t).strip())  # "RIFLE AND CARBINE ." -> "RIFLE AND CARBINE"
+    return title_case(t), aliases
 
 
 def main(series, public_only=False):
@@ -134,4 +135,4 @@ def main(series, public_only=False):
 if __name__ == "__main__":
     args = sys.argv[1:]
     public_only = "--public-only" in args
-    main([a for a in args if not a.startswith("--")] or ["ADP", "FM", "ATP"], public_only)
+    main([a for a in args if not a.startswith("--")] or ["ADP", "FM", "ATP", "TC"], public_only)

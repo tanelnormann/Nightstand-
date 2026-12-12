@@ -574,6 +574,7 @@
     "branch": "Joint",
     "doctrine_level": "doctrine",
     "topics": [
+      "planning and analysis",
       "command and control",
       "joint and multinational"
     ],
@@ -663,6 +664,154 @@
     "local_pdf": null
   },
   {
+    "id": "uk-dcdc-defence-experimentation-for-force-development-handbook",
+    "title": "Defence Experimentation for Force Development Handbook",
+    "designation": "DCDC Handbook",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "planning and analysis"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/defence-experimentation-for-force-development-handbook",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/6014030be90e07626914df3c/20210121-DEFD_Handbook_Version_2-O.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-dcdc-influence-wargaming-handbook",
+    "title": "Influence Wargaming Handbook",
+    "designation": "DCDC Handbook",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "planning and analysis",
+      "information"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/influence-wargaming-handbook",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/6494481b9e7a8b00139329d8/Influence_Wargaming_Handbook_web.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-dcdc-red-teaming-handbook",
+    "title": "Red Teaming Handbook",
+    "designation": "DCDC Handbook",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "planning and analysis"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/a-guide-to-red-teaming",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/61702155e90e07197867eb93/20210625-Red_Teaming_Handbook.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-dcdc-wargaming-handbook",
+    "title": "Wargaming Handbook",
+    "designation": "DCDC Handbook",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "planning and analysis"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/defence-wargaming-handbook",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/5a82e90d40f0b6230269d575/doctrine_uk_wargaming_handbook.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-jccn-1-25",
+    "title": "Developing Command and Control: Now and into the Future",
+    "designation": "JCCN 1/25",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "concept",
+    "topics": [
+      "command and control"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/developing-command-and-control-now-and-into-the-future-jccn-125",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/68bad28bcc8356c3c882ab4b/JCCN_1_25_C2_WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-jcn-1-18",
+    "title": "Human-Machine Teaming",
+    "designation": "JCN 1/18",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "concept",
+    "topics": [
+      "intelligence",
+      "joint and multinational"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/human-machine-teaming-jcn-118",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/5b02f398e5274a0d7fa9a7c0/20180517-concepts_uk_human_machine_teaming_jcn_1_18.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-jcn-2-18",
+    "title": "Information Advantage",
+    "designation": "JCN 2/18",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "concept",
+    "topics": [
+      "information"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/information-advantage-jcn-218",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/5f64b0778fa8f5106ff9a687/20200909-JCN_2_18_Information_Advantage_accessible.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-jcn-3-21",
+    "title": "Future Joint Personnel Recovery",
+    "designation": "JCN 3/21",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "concept",
+    "topics": [
+      "personnel and support",
+      "joint and multinational",
+      "survival and personnel recovery"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/joint-concept-note-321-future-joint-personnel-recovery",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/62bee59cd3bf7f5a7772067d/20210701-JCN_3_21_Future_JPR_final_web.pdf",
+    "local_pdf": null
+  },
+  {
     "id": "uk-jdn-1-15",
     "title": "Defence Engagement",
     "designation": "JDN 1/15",
@@ -670,6 +819,7 @@
     "branch": "Joint",
     "doctrine_level": "doctrine note",
     "topics": [
+      "planning and analysis",
       "command and control",
       "joint and multinational"
     ],
@@ -1019,6 +1169,7 @@
     "branch": "Joint",
     "doctrine_level": "doctrine",
     "topics": [
+      "planning and analysis",
       "command and control"
     ],
     "language": "en",
@@ -1064,6 +1215,42 @@
     "status": "current",
     "source_url": "https://www.gov.uk/government/publications/logistics-for-joint-operations",
     "pdf_url": "https://assets.publishing.service.gov.uk/media/5a7f9a4d40f0b62305b8824e/20150721-DCDC_JDP_4_00_Ed_4_Logistics_Secured.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-jsp-381",
+    "title": "Aide Memoire on the Law of Armed Conflict",
+    "designation": "JSP 381",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "law of armed conflict"
+    ],
+    "language": "en",
+    "year": 2010,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/jsp-381-aide-memoire-on-the-law-of-armed-conflict",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/5f1700e7d3bf7f596d94f8de/dcdc_legal_aide_memoire_law_armed_conflict_jsp381.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "uk-jsp-383",
+    "title": "Joint Service Manual of the Law of Armed Conflict",
+    "designation": "JSP 383",
+    "country": "United Kingdom",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "law of armed conflict"
+    ],
+    "language": "en",
+    "year": 2004,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/jsp-383-the-joint-service-manual-of-the-law-of-armed-conflict-2004-edition",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/5a7952bfe5274a2acd18bda5/JSP3832004Edition.pdf",
     "local_pdf": null
   },
   {
@@ -1394,8 +1581,7 @@
     "also_published_as": [
       "MCRP 3-30B.1",
       "NTTP 6-02.1",
-      "AFTTP 3-2.5",
-      "STTP 3-9002"
+      "AFTTP 3-2.5"
     ]
   },
   {
@@ -1570,6 +1756,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "ceremonial and drill",
       "personnel and support"
     ],
     "language": "en",
@@ -3040,6 +3227,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "planning and analysis",
       "joint and multinational",
       "command and control"
     ],
@@ -3209,6 +3397,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "planning and analysis",
       "joint and multinational",
       "CBRN",
       "command and control"
@@ -4768,6 +4957,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "planning and analysis",
       "command and control",
       "survival and personnel recovery"
     ],
@@ -4996,8 +5186,7 @@
     "also_published_as": [
       "MCRP 2-10A.8",
       "NTTP 2-01.3",
-      "AFTTP 3-2.88",
-      "STTP 2-9001"
+      "AFTTP 3-2.88"
     ],
     "classification": "CUI"
   },
@@ -5149,6 +5338,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "planning and analysis",
       "special operations",
       "stability and irregular warfare",
       "command and control"
@@ -5225,8 +5415,7 @@
     "also_published_as": [
       "MCRP 3-31.5",
       "NTTP 3-60.1",
-      "AFTTP 3-2.3",
-      "STTP 3-9001"
+      "AFTTP 3-2.3"
     ],
     "classification": "CUI"
   },
@@ -5251,8 +5440,7 @@
     "also_published_as": [
       "MCRP 3-20D.1",
       "NTTP 3-03.4.3",
-      "AFTTP 3-2.72",
-      "STTP 3-9004"
+      "AFTTP 3-2.72"
     ]
   },
   {
@@ -5974,6 +6162,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "planning and analysis",
       "medical",
       "command and control"
     ],
@@ -6942,6 +7131,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "planning and analysis",
       "communications and cyber",
       "information",
       "command and control",
@@ -7266,6 +7456,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "physical fitness",
       "medical"
     ],
     "language": "en",
@@ -7284,6 +7475,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "physical fitness",
       "medical",
       "training"
     ],
@@ -7293,6 +7485,45 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020967",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45013-ATP_7-22.02-001-WEB-4.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-call-24-862",
+    "title": "Ukrainian Territorial Defense Forces Command Post Survivability",
+    "designation": "CALL 24-862",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "analysis",
+    "topics": [
+      "Russia-Ukraine war",
+      "command and control",
+      "protection and military police"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.army.mil/article/273510",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-call-how-russia-fights-2025",
+    "title": "How Russia Fights: A Compendium of Troika Observations on Russia's Special Military Operations",
+    "designation": "CALL",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "analysis",
+    "topics": [
+      "Russia-Ukraine war",
+      "threat and adversary"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.army.mil/article/286922/how_russia_fights",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -7476,6 +7707,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
+      "planning and analysis",
       "air defense",
       "fires",
       "command and control",
@@ -8178,6 +8410,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
+      "planning and analysis",
       "command and control"
     ],
     "language": "en",
@@ -8276,6 +8509,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
+      "law of armed conflict",
       "personnel and support"
     ],
     "language": "en",
@@ -8333,6 +8567,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
+      "physical fitness",
       "medical"
     ],
     "language": "en",
@@ -8359,6 +8594,4091 @@
     "distribution_statement": "unknown",
     "status": "current",
     "source_url": "https://oe.t2com.army.mil/product/ukrainian-unmanned-aerial-system-tactics/",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-1-19-10",
+    "title": "Army Ceremonial Music Performance",
+    "designation": "TC 1-19.10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "ceremonial and drill"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030074",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42403-TC_1-19.10-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-1-19-30",
+    "title": "Percussion Techniques",
+    "designation": "TC 1-19.30",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "ceremonial and drill"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031834",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44868-TC_1-19.30-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-1-19-50",
+    "title": "The Army Drum Major",
+    "designation": "TC 1-19.50",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "ceremonial and drill"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027655",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN39330-TC_1-19.50-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-1-19-51",
+    "title": "The Army Ceremonial Conductor",
+    "designation": "TC 1-19.51",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "ceremonial and drill"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025554",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN36245-TC_1-19.51-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-1-19-52",
+    "title": "Army Bands Leader Development",
+    "designation": "TC 1-19.52",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "ceremonial and drill",
+      "leadership",
+      "personnel and support"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022210",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN32486-TC_1-19.52-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-12-02j",
+    "title": "Section Leader`s Handbook, Clarinet",
+    "designation": "TC 12-02J",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "leadership"
+    ],
+    "language": "en",
+    "year": 1978,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=34380",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-12-41",
+    "title": "Basic Music",
+    "designation": "TC 12-41",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "ceremonial and drill"
+    ],
+    "language": "en",
+    "year": 1986,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=34988",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-01-1",
+    "title": "Unconventional Warfare Mission Planning Guide for the Special Forces Operational Detachment-Alpha Level",
+    "designation": "TC 18-01.1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "planning and analysis",
+      "special operations",
+      "command and control"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025577",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-01-2",
+    "title": "Unconventional Warfare Mission Planning Guide for the Special Forces Operational Detachment—bravo Level",
+    "designation": "TC 18-01.2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "planning and analysis",
+      "special operations",
+      "command and control"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026789",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-01-3",
+    "title": "Unconventional Warfare Mission Planning Guide for the Special Forces Operational Detachment–charlie Level",
+    "designation": "TC 18-01.3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "planning and analysis",
+      "special operations",
+      "command and control"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027525",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-02",
+    "title": "Special Forces Advisor Guide",
+    "designation": "TC 18-02",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024697",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-05",
+    "title": "Special Forces Foreign Internal Defense and Support to Counterinsurgency",
+    "designation": "TC 18-05",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special operations",
+      "stability and irregular warfare",
+      "defensive operations"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021441",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-08",
+    "title": "Resistance Advisor Guide",
+    "designation": "TC 18-08",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "survival and personnel recovery"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022592",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-tc-18-09",
+    "title": "Special Forces Medical Support to Resistance",
+    "designation": "TC 18-09",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "medical",
+      "special operations",
+      "survival and personnel recovery"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028129",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-11",
+    "title": "Special Forces Double-Bag Static Line Operations",
+    "designation": "TC 18-11",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030141",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-20",
+    "title": "Special Forces Site Exploitation",
+    "designation": "TC 18-20",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "protection and military police",
+      "intelligence",
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007545",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-18-32",
+    "title": "Special Forces Sniper Training and Employment",
+    "designation": "TC 18-32",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special operations",
+      "weapons and marksmanship",
+      "training"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027909",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-tc-18-35",
+    "title": "Special Forces Tracking and Countertracking",
+    "designation": "TC 18-35",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026964",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-19-210",
+    "title": "Access Control Handbook",
+    "designation": "TC 19-210",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026498",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-19-220",
+    "title": "Law Enforcement Weapons Training and Qualifications",
+    "designation": "TC 19-220",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship",
+      "protection and military police",
+      "training"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006398",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-2-19-01",
+    "title": "Military Intelligence (MI) Company and Platoon Reference Guide",
+    "designation": "TC 2-19.01",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence",
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021734",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN31806-TC_2-19.01-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-2-19-100",
+    "title": "Military Intelligence Training Strategy for the Military Intelligence Brigade (THEATER)",
+    "designation": "TC 2-19.100",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence",
+      "echelons and formations",
+      "training",
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030463",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-2-19-300",
+    "title": "Military Intelligence Training Standards for the Army Technical Control and Analysis Element",
+    "designation": "TC 2-19.300",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence",
+      "training"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027288",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-tc-2-19-403",
+    "title": "Military Intelligence Training Strategy for the Brigade Combat Team Tier 3",
+    "designation": "TC 2-19.403",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence",
+      "echelons and formations",
+      "small unit tactics",
+      "training",
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1008607",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-2-19-406",
+    "title": "Military Intelligence Training Standards for Certification",
+    "designation": "TC 2-19.406",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence",
+      "training"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028755",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-tc-2-19-500",
+    "title": "Military Intelligence Training Strategy for Operational Human Intelligence",
+    "designation": "TC 2-19.500",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence",
+      "training",
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026988",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-tc-2-91-5",
+    "title": "Intelligence Support to Countering Improvised Explosive Devices Volume I: Techniques",
+    "designation": "TC 2-91.5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105985",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "FOUO"
+  },
+  {
+    "id": "us-army-tc-2-91-5a",
+    "title": "Intelligence Support to Countering Improvised Explosive Devices Vol II: Historical Examples",
+    "designation": "TC 2-91.5A",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105884",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-tc-20-32-3",
+    "title": "Foreign Mine Handbook (Balkan States)",
+    "designation": "TC 20-32-3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 1997,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=75689",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-20-32-4",
+    "title": "Foreign Mine Handbook (ASIA)",
+    "designation": "TC 20-32-4",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 1997,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=75688",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-20-32-5",
+    "title": "Commander`s Reference Guide for Land Mine and Explosive Hazards (IRAQ)",
+    "designation": "TC 20-32-5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering"
+    ],
+    "language": "en",
+    "year": 2003,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=80591",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-24",
+    "title": "Tower and Aircraft Rappelling",
+    "designation": "TC 21-24",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030583",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43088-TC_21-24-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-3",
+    "title": "Soldier`s Handbook for Individual Operations and Survival in Cold-Weather Areas",
+    "designation": "TC 21-3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "survival and personnel recovery",
+      "terrain and navigation"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032109",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45217-TC_21-3-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305",
+    "title": "Training Program for Wheeled Vehicle Accident Avoidance",
+    "designation": "TC 21-305",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 1996,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=46580",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/NOCASE-TC_21-305-001-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305-1",
+    "title": "Training Program for the Heavy Expanded Mobility Tactical Truck (HEMTT), Palletized Load System (PLS), and Load Handling System (LHS) Family of Vehicles",
+    "designation": "TC 21-305-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering",
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030504",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305-2",
+    "title": "Training Program for Night Vision Device Driving Operations",
+    "designation": "TC 21-305-2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2014,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=45161",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305-20",
+    "title": "Manual for the Wheeled Vehicle Operator",
+    "designation": "TC 21-305-20",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85563",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc21_305_20.pdf",
+    "local_pdf": null,
+    "also_published_as": [
+      "AFMAN 24-306"
+    ]
+  },
+  {
+    "id": "us-army-tc-21-305-3",
+    "title": "Training Program for the High Mobility Multipurpose Wheeled Vehicle (HMMWV) Family of Vehicles",
+    "designation": "TC 21-305-3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering",
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030358",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305-4",
+    "title": "Training Program for the Tractor and Semitrailer (M915A3, M915A5, M916A2, and M1088A1P2) Family of Vehicles (FOV)",
+    "designation": "TC 21-305-4",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030489",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305-5",
+    "title": "Training Program for the Heavy Equipment Transporter (HET)",
+    "designation": "TC 21-305-5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1008166",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305-6",
+    "title": "Training Program for the Family of Medium Tactical Vehicles (FMTV)",
+    "designation": "TC 21-305-6",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030755",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-305-7",
+    "title": "Training Program for the Joint Light Tactical Vehicle (JLTV) Family of Vehicles",
+    "designation": "TC 21-305-7",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training",
+      "joint and multinational"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030359",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-306",
+    "title": "Tracked Combat Vehicle Driver Training",
+    "designation": "TC 21-306",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030907",
+    "pdf_url": "https://armypubs.army.mil/pub/eforms/DR_a/ARN43542-DA_FORM_7932-100-EFILE-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-21-7",
+    "title": "Personal Financial Readiness and Deployability Handbook",
+    "designation": "TC 21-7",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2003,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=54021",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc21_7.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-25-1",
+    "title": "Training Land",
+    "designation": "TC 25-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020452",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-25-6",
+    "title": "Force-On-Force Collective Training Using the Tactical Engagement Simulation Training System",
+    "designation": "TC 25-6",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 1995,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=51762",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-25-6-10",
+    "title": "Tactical Engagement Simulation Instructor`s Training Guide for Aviation Miles Systems",
+    "designation": "TC 25-6-10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "language": "en",
+    "year": 1992,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=70178",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-25-6-7",
+    "title": "Tactical Engagement Simulation Instructor`s Training Guide for Exercise Observer-Controllers",
+    "designation": "TC 25-6-7",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 1992,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=70114",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-25-6-8",
+    "title": "Tactical Engagement Simulation Instructors` Training Guide for Light Infantry Miles Systems",
+    "designation": "TC 25-6-8",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "infantry",
+      "training"
+    ],
+    "language": "en",
+    "year": 1992,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=70116",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-25-6-9",
+    "title": "Tactical Engagement Simulation Instructors` Training Guide for Armored/Mechanized Miles Systems",
+    "designation": "TC 25-6-9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "armor",
+      "training"
+    ],
+    "language": "en",
+    "year": 1992,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=70115",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-25-8",
+    "title": "Training Ranges",
+    "designation": "TC 25-8",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024076",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-01-18",
+    "title": "Stinger Team Gunnery Program",
+    "designation": "TC 3-01.18",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003412",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-01-28",
+    "title": "Maneuver Short-Range Air Defense (M-SHORAD) Gunnery Program",
+    "designation": "TC 3-01.28",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "defensive operations",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031183",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-tc-3-01-50",
+    "title": "Air Defense Airspace Management/Brigade Aviation Element (ADAM/BAE) Gunnery Program",
+    "designation": "TC 3-01.50",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "air defense",
+      "echelons and formations",
+      "defensive operations",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022177",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-01-60",
+    "title": "Indirect Fire Protection Capability (IFPC) Gunnery Program",
+    "designation": "TC 3-01.60",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "protection and military police"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006026",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-01-63",
+    "title": "Avenger Gunnery Program-",
+    "designation": "TC 3-01.63",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002078",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-01-80",
+    "title": "Visual Aircraft Recognition",
+    "designation": "TC 3-01.80",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002246",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN3274_TC%203-01x80%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-01-81",
+    "title": "Counter-Small Unmanned Aerial System (C-SUAS) Gunnery Program",
+    "designation": "TC 3-01.81",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "unmanned systems"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034528",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-tc-3-01-86",
+    "title": "Air Defense Artillery Patriot Gunnery Program",
+    "designation": "TC 3-01.86",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "fires",
+      "defensive operations",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1009240",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-01-92",
+    "title": "Thaad Battery Gunnery Program",
+    "designation": "TC 3-01.92",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004427",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-1-2",
+    "title": "Small Unmanned Aircraft System Operator Training Program",
+    "designation": "TC 3-04.1-2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "unmanned systems",
+      "training"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033163",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-1-4",
+    "title": "Fundamentals of Flight",
+    "designation": "TC 3-04.1-4",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032705",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46145-TC_3-04.1-4-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-1-6",
+    "title": "Aeromedical Training for Flight Personnel",
+    "designation": "TC 3-04.1-6",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "training",
+      "personnel and support"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033547",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47213-TC_3-04.1-6-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-10",
+    "title": "Aviation Life Support Maintenance",
+    "designation": "TC 3-04.10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006113",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN14626_TC%203-04x10%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-11",
+    "title": "Commander's Aviation Training and Standardization Program",
+    "designation": "TC 3-04.11",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024699",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN35119-TC_3-04.11-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-12",
+    "title": "Aviation Mission Planning Forms",
+    "designation": "TC 3-04.12",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "planning and analysis",
+      "aviation",
+      "command and control"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026164",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN37063-TC_3-04.12-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-15",
+    "title": "Air Traffic Control Facility Operations, Training, Maintenance, and Standardization",
+    "designation": "TC 3-04.15",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "training",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007896",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19335_TC%203-04x15%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-2",
+    "title": "Aviation Combat Tactics and Survivability",
+    "designation": "TC 3-04.2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "engineering"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "E",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1008306",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-tc-3-04-3",
+    "title": "Aviation Gunnery",
+    "designation": "TC 3-04.3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027223",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-5",
+    "title": "Instrument Flight for Army Aviators",
+    "designation": "TC 3-04.5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030212",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42594-TC_3-04.5-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-71",
+    "title": "Commander's Aviation Maintenance Training Program",
+    "designation": "TC 3-04.71",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "sustainment",
+      "training"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028680",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40589-TC_3-04.71-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-04-9",
+    "title": "Commander`s Aviation Mission Survivability Program",
+    "designation": "TC 3-04.9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "aviation",
+      "engineering"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027430",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-05-3",
+    "title": "Security Force Assistance Deployment Handbook",
+    "designation": "TC 3-05.3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "security operations",
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105264",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-09-8",
+    "title": "Fire Support and Field Artillery Certification and Qualification",
+    "designation": "TC 3-09.8",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "fires"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1008963",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN30053-TC_3-09.8-001-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-09-81",
+    "title": "Field Artillery Manual Cannon Gunnery",
+    "designation": "TC 3-09.81",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "fires"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106014",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc3_09x81.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-11-20",
+    "title": "Chemical, Biological, Radiological, Nuclear, and Explosives Command Chemical, Biological, Radiological, and Nuclear Training Strategies",
+    "designation": "TC 3-11.20",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "CBRN",
+      "training"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029432",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN41534-TC_3-11.20-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-11-55",
+    "title": "Joint-Services Lightweight Integrated-Suit Technology (JSLIST)",
+    "designation": "TC 3-11-55",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "joint and multinational"
+    ],
+    "language": "en",
+    "year": 2001,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=79136",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-12-2-4-1",
+    "title": "Analytic Support to Defensive Cyberspace Operations",
+    "designation": "TC 3-12.2.4.1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber",
+      "defensive operations"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028242",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44503-TC_3-12.2.4.1-001-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-12-2-90",
+    "title": "Mission Thread Defense",
+    "designation": "TC 3-12.2.90",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "defensive operations"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028344",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44499-TC_3-12.2.90-001-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-12-2-98",
+    "title": "Hunt Operations",
+    "designation": "TC 3-12.2.98",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028345",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44500-TC_3-12.2.98-001-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-15",
+    "title": "Nuclear Accident and Incident Response and Assistance (NAIRA)",
+    "designation": "TC 3-15",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "CBRN"
+    ],
+    "language": "en",
+    "year": 1988,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=65127",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-19-5",
+    "title": "Nonlethal Weapons Training",
+    "designation": "TC 3-19.5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship",
+      "training"
+    ],
+    "language": "en",
+    "year": 2014,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85848",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-0",
+    "title": "Integrated Weapons Training Strategy (IWTS)",
+    "designation": "TC 3-20.0",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship",
+      "training",
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007143",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN17507-TC_3-20.0-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-11",
+    "title": "Training to Proficiency Maneuver Company and Troop",
+    "designation": "TC 3-20.11",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022067",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN32247-TC_3-20.11-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-20",
+    "title": "Training: Maneuver Platoon",
+    "designation": "TC 3-20.20",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030917",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43563-TC_3-20.20-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31",
+    "title": "Training and Qualification, Crew",
+    "designation": "TC 3-20.31",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105074",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-040",
+    "title": "Direct Fire Kill Chain",
+    "designation": "TC 3-20.31-040",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031297",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44092-TC_3-20.31-040-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-043",
+    "title": "Conduct of Fire",
+    "designation": "TC 3-20.31-043",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029919",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42191-TC_3-20.31-043-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-044",
+    "title": "Mastery: Firing Tables",
+    "designation": "TC 3-20.31-044",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032332",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45574-TC_3-20.31-044-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-1",
+    "title": "Gunnery Skills Test",
+    "designation": "TC 3-20.31-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105364",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-10",
+    "title": "Commander’s Armor Maintenance Skills Test Program",
+    "designation": "TC 3-20.31-10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "armor",
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032708",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46148-TC_3-20.31-10-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-105",
+    "title": "Gunnery: Medium Tank",
+    "designation": "TC 3-20.31-105",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "armor"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030790",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43383-TC_3-20.31-105-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-120",
+    "title": "Gunnery: Heavy Tank",
+    "designation": "TC 3-20.31-120",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "armor"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031486",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44389-TC_3-20.31-120-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-242",
+    "title": "Mastery: Gun Theory, M242",
+    "designation": "TC 3-20.31-242",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031337",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-25",
+    "title": "Gunnery: Bradley Fighting Vehicle, 25MM",
+    "designation": "TC 3-20.31-25",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031483",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44385-TC_3-20.31-25-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-256",
+    "title": "Mastery: Gun Tube Technology M256 Cannon",
+    "designation": "TC 3-20.31-256",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031250",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-31-9",
+    "title": "Armor Platoon Services",
+    "designation": "TC 3-20.31-9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "armor",
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029219",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN41253-TC_3-20.31-9-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-32-111",
+    "title": "Training: Suas Operator, Group 1 and 2",
+    "designation": "TC 3-20.32-111",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "unmanned systems",
+      "training"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033162",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-32-113",
+    "title": "Gunnery: Suas Crew",
+    "designation": "TC 3-20.32-113",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "unmanned systems",
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033161",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-33",
+    "title": "Training Qualification and Mortars",
+    "designation": "TC 3-20.33",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "fires",
+      "weapons and marksmanship",
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031256",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-20-40",
+    "title": "Training and Qualification - Individual Weapons",
+    "designation": "TC 3-20.40",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship",
+      "training"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007342",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19574_TC_3-20.40-Incl_C1_FINAL_WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-21-220",
+    "title": "Static Line Parachuting Techniques and Training (TC 3-21.220/Navair As-400tc-Trn-010)",
+    "designation": "TC 3-21.220",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033149",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46656-TC_3-21.220-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-21-5",
+    "title": "Drill and Ceremonies",
+    "designation": "TC 3-21.5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "ceremonial and drill",
+      "training"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022111",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN32297-TC_3-21.5-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-21-60",
+    "title": "Visual Signals",
+    "designation": "TC 3-21.60",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001865",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN2747_TC%203-21x60%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-21-75",
+    "title": "The Warrior Ethos and Soldier Combat Skills",
+    "designation": "TC 3-21.75",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2013,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103242",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc3_21x75.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-21-76",
+    "title": "Ranger Handbook",
+    "designation": "TC 3-21.76",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032023",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45113-TC_3-21.76-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-21-98",
+    "title": "Jungle Handbook",
+    "designation": "TC 3-21.98",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special environments"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033670",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47371-TC_3-21.98-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22",
+    "title": "Security Force Assistance Mission Handbook",
+    "designation": "TC 3-22",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "security operations",
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030434",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42871-TC_3-22-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-10",
+    "title": "Sniper",
+    "designation": "TC 3-22.10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003637",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-12",
+    "title": "M26 Modular Accessory Shotgun System",
+    "designation": "TC 3-22.12",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2014,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104709",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN41560-TC_3-22.12-000-WEB-0.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-19",
+    "title": "Grenade Machine Gun Mk 19 Mod 3",
+    "designation": "TC 3-22.19",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002223",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19837_TC%203-22x19%20C1%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-23",
+    "title": "M18A1 Claymore Munition",
+    "designation": "TC 3-22.23",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2013,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103541",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc3_22x23.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-240",
+    "title": "Medium Machine Gun",
+    "designation": "TC 3-22.240",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002179",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN3182-TC_3-22.240-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-249",
+    "title": "Light Machine Gun M249 Series",
+    "designation": "TC 3-22.249",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002224",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN3242-TC_3-22.249-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-32",
+    "title": "M41 Improved Target Acquisition System (ITAS) and Tube-Launched, Optically-Tracked, Wire-Guided/Wireless (TOW) Missile",
+    "designation": "TC 3-22.32",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105668",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-37",
+    "title": "Javelin-Close Combat Missile System, Medium",
+    "designation": "TC 3-22.37",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2013,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103241",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc3_22x37.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-50",
+    "title": "Heavy Machine Gun M2 Series",
+    "designation": "TC 3-22.50",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002225",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN5846_TC%203-22x50%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-6",
+    "title": "Guard Duty",
+    "designation": "TC 3-22.6",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001545",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN20188_TC%203-22x6%20C1%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-69",
+    "title": "Advanced Situational Awareness",
+    "designation": "TC 3-22.69",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021901",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN34875-TC_3-22.69-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-84",
+    "title": "M3 Multi-Role, Anti-Armor, Anti-Personnel Weapon System",
+    "designation": "TC 3-22.84",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "armor",
+      "personnel and support"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007382",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN18072_TC%203-22x84%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-9",
+    "title": "Rifle and Carbine",
+    "designation": "TC 3-22.9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106419",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-90",
+    "title": "Mortars",
+    "designation": "TC 3-22.90",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "fires",
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001850",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN36911-TC_3-22.90-001-WEB-3.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-22-91",
+    "title": "Mortar Fire Direction Procedures",
+    "designation": "TC 3-22.91",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "fires",
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031807",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46232-TC_3-22.91-001-WEB-3.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-23-30",
+    "title": "Grenades and Pyrotechnic Signals",
+    "designation": "TC 3-23.30",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022591",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN37340-TC_3-23.30-001-WEB-3.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-23-35",
+    "title": "Pistol",
+    "designation": "TC 3-23.35",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002426",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN20599_TC_3-23x35_Incl_C2_FINAL_WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-25-150",
+    "title": "Combatives",
+    "designation": "TC 3-25.150",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002122",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN3118_TC%203-25x150%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-25-26",
+    "title": "Map Reading and Land Navigation",
+    "designation": "TC 3-25.26",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "terrain and navigation"
+    ],
+    "language": "en",
+    "year": 2013,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103749",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-27-9",
+    "title": "Ground-Based Midcourse Defense (GMD) Gunnery Program",
+    "designation": "TC 3-27.9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "defensive operations"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031938",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-tc-3-34-14",
+    "title": "AN/PSS-14 Training Program",
+    "designation": "TC 3-34.14",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2011,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85525",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-34-150",
+    "title": "Engineer Qualification Tables",
+    "designation": "TC 3-34.150",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007842",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-34-200",
+    "title": "Bridge Crewmember Qualification Tables",
+    "designation": "TC 3-34.200",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021963",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN32112-TC_3-34.200-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-34-500",
+    "title": "Construction Qualification Tables",
+    "designation": "TC 3-34.500",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020750",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN30422-TC_3-34.500-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-34-530",
+    "title": "Inland Petroleum Distribution System Engineer Construction Support",
+    "designation": "TC 3-34.530",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering",
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025059",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN35603-TC_3-34.530-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-34-80",
+    "title": "Army Geospatial Guide for Commanders and Planners",
+    "designation": "TC 3-34.80",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "terrain and navigation"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007848",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/ARN19295_TC%203-34x80%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-34-85",
+    "title": "Sapper Leader Course Handbook",
+    "designation": "TC 3-34.85",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "leadership"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026300",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-37-51",
+    "title": "Urban Search and Rescue",
+    "designation": "TC 3-37.51",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "urban operations"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020564",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN30224-TC_3-37.51-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-90-10",
+    "title": "Brigade Combat Team Cover, Concealment, and Camouflage",
+    "designation": "TC 3-90.10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "echelons and formations",
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033298",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46874-TC_3-90.10-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-90-37",
+    "title": "Counter Improvised Explosive Device Training",
+    "designation": "TC 3-90.37",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025929",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-91-1",
+    "title": "Training the Joint Air Ground Integration Center",
+    "designation": "TC 3-91.1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training",
+      "joint and multinational",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "D",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020851",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-3-97-61",
+    "title": "Military Mountaineering",
+    "designation": "TC 3-97.61",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "special environments"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032223",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45366-TC_3-97.61-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-38-3",
+    "title": "Guide for Basic Military Preservation and Packing",
+    "designation": "TC 38-3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 1999,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=76831",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc38_3.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-4-02-3",
+    "title": "Field Hygiene and Sanitation",
+    "designation": "TC 4-02.3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105251",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc4_02x3.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-4-11-46",
+    "title": "Convoy Protection Platform (CPP) Collective Live Fire Exercises",
+    "designation": "TC 4-11.46",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "protection and military police"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034263",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47924-TC_4-11.46-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-4-11-47",
+    "title": "The Senior Gunner Program for Sustainment Units",
+    "designation": "TC 4-11.47",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021220",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-4-13-17",
+    "title": "Cargo Specialist’s Handbook",
+    "designation": "TC 4-13.17",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2011,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100275",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc4_13x17.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-4-15-51",
+    "title": "Marine Crewman's Handbook",
+    "designation": "TC 4-15.51",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1005785",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN13742_TC%204-15x51%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-4-15-52",
+    "title": "Sea-Based Gunnery Training",
+    "designation": "TC 4-15.52",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024898",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-43-35",
+    "title": "Recovery Training",
+    "designation": "TC 43-35",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training",
+      "survival and personnel recovery"
+    ],
+    "language": "en",
+    "year": 1995,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=65124",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-117-11",
+    "title": "Stinger Team Crew Training",
+    "designation": "TC 44-117-11",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2009,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85734",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-117-21",
+    "title": "Avenger Team Crew Training",
+    "designation": "TC 44-117-21",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2008,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85127",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-635-11",
+    "title": "Patriot Electric Power Plant III and Antenna Mast Group Crew Training",
+    "designation": "TC 44-635-11",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2009,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=84357",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-635-12",
+    "title": "Patriot Information Coordination Central with Electric Power Unit, Communications Relay Group, and Tactical Command System Crew Training",
+    "designation": "TC 44-635-12",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "communications and cyber",
+      "information",
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2010,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1005570",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-635-13",
+    "title": "Patriot Engagement Control Station, Radar Set, and Battery Command Post Crew Training",
+    "designation": "TC 44-635-13",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "command and control",
+      "training"
+    ],
+    "language": "en",
+    "year": 2010,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=84178",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-635-14",
+    "title": "Patriot Pac-2/Pac-3 Launching Station and Missile Reload Crew Training",
+    "designation": "TC 44-635-14",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2010,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=84359",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-635-15",
+    "title": "Patriot Pac-2/Pac-3 Launching Station Forklift Missile Reload Crew Training",
+    "designation": "TC 44-635-15",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2010,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=84471",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-646-15",
+    "title": "Sentinel and Command and Control Subsystems Crew Training",
+    "designation": "TC 44-646-15",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "command and control",
+      "training"
+    ],
+    "language": "en",
+    "year": 2007,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=84175",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-677-17",
+    "title": "Counter-Rockets, Artillery, and Mortar (C-RAM) Command and Control (C2) Intercept Crew Training",
+    "designation": "TC 44-677-17",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "fires",
+      "weapons and marksmanship",
+      "small unit tactics",
+      "command and control",
+      "training"
+    ],
+    "language": "en",
+    "year": 2008,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85224",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-693-10",
+    "title": "Terminal High Altitude Area Defense (THAAD) Radar Crew Training",
+    "designation": "TC 44-693-10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "training",
+      "defensive operations"
+    ],
+    "language": "en",
+    "year": 2013,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103797",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-693-11",
+    "title": "Terminal High Altitude Area Defense (THAAD) Launcher Crew Training",
+    "designation": "TC 44-693-11",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "small unit tactics",
+      "training",
+      "defensive operations"
+    ],
+    "language": "en",
+    "year": 2013,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103830",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-44-693-12",
+    "title": "Terminal High Altitude Area Defense (THAAD) Fire Control and Communications (TFCC) Crew Training",
+    "designation": "TC 44-693-12",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air defense",
+      "communications and cyber",
+      "small unit tactics",
+      "training",
+      "defensive operations"
+    ],
+    "language": "en",
+    "year": 2013,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103831",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-5-117",
+    "title": "Combat Engineer Vehicle Operations",
+    "designation": "TC 5-117",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering"
+    ],
+    "language": "en",
+    "year": 1988,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=64798",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-5-210",
+    "title": "Military Float Bridging Equipment",
+    "designation": "TC 5-210",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering"
+    ],
+    "language": "en",
+    "year": 1988,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=31893",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN36573-TC_5-210-000-WEB-0.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-5-340",
+    "title": "Air Base Damage Repair (Pavement Repair)",
+    "designation": "TC 5-340",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "air operations"
+    ],
+    "language": "en",
+    "year": 1988,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=65108",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc5_340.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-53-03-1",
+    "title": "Tactical Psychological Operations Detachments and Teams Guide",
+    "designation": "TC 53-03.1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "information"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028387",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40230-TC_53-03.1-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-53-03-2",
+    "title": "Influence-Focused Targeting",
+    "designation": "TC 53-03.2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "fires",
+      "information"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007172",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-tc-55-509",
+    "title": "Marine Engineman`s Handbook",
+    "designation": "TC 55-509",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2009,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85539",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc55_509.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-55-509-1",
+    "title": "Marine Electricity",
+    "designation": "TC 55-509-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2008,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85157",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-55-60-17",
+    "title": "Training Program for the 50,000-Pound Rough-Terrain Container Handler",
+    "designation": "TC 55-60-17",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "training",
+      "terrain and navigation"
+    ],
+    "language": "en",
+    "year": 2000,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=78607",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc55_60_17.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-55-60-18",
+    "title": "Training Program for the Kalmar 53,000-Pound Rough Terrain Container Handler (RTCH)",
+    "designation": "TC 55-60-18",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "training",
+      "terrain and navigation"
+    ],
+    "language": "en",
+    "year": 2008,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85148",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc55_60_18.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-55-88-1",
+    "title": "Rail Handbook for Air Brake and Train Handling Rules",
+    "designation": "TC 55-88-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2008,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=84714",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc55_88_1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-55-heat",
+    "title": "Training Program for the High Mobility Multipurpose Wheeled Vehicle (HMMWV) Egress Assistance Trainer (HEAT)",
+    "designation": "TC 55-HEAT",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "engineering",
+      "training"
+    ],
+    "language": "en",
+    "year": 2007,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=84120",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "FOUO"
+  },
+  {
+    "id": "us-army-tc-6-0",
+    "title": "Training the Command and Control Warfighting Function",
+    "designation": "TC 6-0",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "command and control",
+      "training"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021708",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN31776-TC_6-0-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-0-2",
+    "title": "Training the Command and Control Warfighting Function for Battalions and Brigades",
+    "designation": "TC 6-0.2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "echelons and formations",
+      "command and control",
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031542",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44461-TC_6-0.2-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-0-4",
+    "title": "Training the Mission Command Warfighting Function for Divisions and Corps",
+    "designation": "TC 6-0.4",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "echelons and formations",
+      "command and control",
+      "training"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006694",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN16489_TC%206-0x4%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-02-1",
+    "title": "The United States Army Signal Corps 2019 Training Strategy",
+    "designation": "TC 6-02.1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber",
+      "echelons and formations",
+      "training",
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007290",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN17840_TC%206-02.1%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-02-20",
+    "title": "Cable and Wire Systems Handbook",
+    "designation": "TC 6-02.20",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003986",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN7130_TC%206-02x20%20FINAL%20WEB%201.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-02-46",
+    "title": "Training and Certification Standards for Expeditionary Signal Companies",
+    "designation": "TC 6-02.46",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber",
+      "training",
+      "maritime and amphibious"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033595",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47267-TC_6-02.46-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-02-6",
+    "title": "Grounding Techniques for Tactical Equipment and Systems",
+    "designation": "TC 6-02.6",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003608",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN6312_TC%206-02x6%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-22-6",
+    "title": "Employee Engagement",
+    "designation": "TC 6-22.6",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002256",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN3288_TC%206-22x6%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-6-6",
+    "title": "Training the Mission Command Warfighting Function: Transitioning to a Joint Headquarters",
+    "designation": "TC 6-6",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "command and control",
+      "training",
+      "joint and multinational"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003952",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN7062_TC%206-6%20FINAL%20WEB.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-0-1",
+    "title": "After Action Reviews",
+    "designation": "TC 7-0.1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030481",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42934-TC_7-0.1-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-0-2",
+    "title": "Training Meetings",
+    "designation": "TC 7-0.2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031192",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43926-TC_7-0.2-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-0-3",
+    "title": "Plan an Event",
+    "designation": "TC 7-0.3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032032",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45123-TC_7-0.3-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-0-4",
+    "title": "Training and Evaluation Outlines",
+    "designation": "TC 7-0.4",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031758",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44763-TC_7-0.4-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-100-4",
+    "title": "Hybrid Threat Force Structure Organizational Guide",
+    "designation": "TC 7-100.4",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "threat and adversary"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105277",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc7_100x4.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-101",
+    "title": "Exercise Design",
+    "designation": "TC 7-101",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2010,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100558",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc7_101.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-102",
+    "title": "Operational Environment and Army Learning",
+    "designation": "TC 7-102",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2014,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104832",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc7_102.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-21-10",
+    "title": "Infantry and Weapons Company Guide to Training Aids, Devices, Simulators, and Simulations",
+    "designation": "TC 7-21.10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "infantry",
+      "weapons and marksmanship",
+      "small unit tactics",
+      "training"
+    ],
+    "language": "en",
+    "year": 2009,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85678",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc7_21x10.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-21-13",
+    "title": "The Soldier's Guide",
+    "designation": "TC 7-21.13",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031937",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45021-TC_7-21.13-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-22-7",
+    "title": "The Noncommissioned Officer Guide",
+    "designation": "TC 7-22.7",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031676",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44634-TC_7-22.7-000-WEB-2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-31",
+    "title": "Mine Resistant Ambush Protected (MRAP) Family of Vehicles Driver Training",
+    "designation": "TC 7-31",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training",
+      "offensive operations",
+      "survival and personnel recovery"
+    ],
+    "language": "en",
+    "year": 2011,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=100739",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-9",
+    "title": "Infantry Live-Fire Training",
+    "designation": "TC 7-9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "infantry",
+      "training"
+    ],
+    "language": "en",
+    "year": 1993,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=13649",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc7_9.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-7-98-1",
+    "title": "Stability and Support Operations Training Support Package",
+    "designation": "TC 7-98-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "stability and irregular warfare",
+      "training"
+    ],
+    "language": "en",
+    "year": 1997,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=75404",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc7_98_1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-13",
+    "title": "Tactical Hospital Infrastructure",
+    "designation": "TC 8-13",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "medical"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021644",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN31687-TC_8-13-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-18",
+    "title": "Occupational Therapy Assistant",
+    "designation": "TC 8-18",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007279",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-20-1",
+    "title": "Dental Specialist",
+    "designation": "TC 8-20-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "medical"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002294",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-250",
+    "title": "Behavioral Science Support for Detainee Operations and Intelligence Interrogations",
+    "designation": "TC 8-250",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "intelligence",
+      "medical",
+      "detainee operations"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026639",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN37721-TC_8-250-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-260",
+    "title": "Pharmacy Specialist",
+    "designation": "TC 8-260",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030831",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43437-TC_8-260-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-270",
+    "title": "Brigade Medical Supply Office",
+    "designation": "TC 8-270",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "medical",
+      "echelons and formations"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021138",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-280",
+    "title": "Brigade Physical Therapy Section",
+    "designation": "TC 8-280",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "echelons and formations"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002730",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-38",
+    "title": "Sterile Processing Department",
+    "designation": "TC 8-38",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028291",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-502",
+    "title": "Nutrition Care Operations",
+    "designation": "TC 8-502",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001595",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-8-800",
+    "title": "Combat Medic Training, Certification, and Qualification",
+    "designation": "TC 8-800",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034483",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN48176-TC_8-800-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-10",
+    "title": "Ammunition Support Activity Handbook",
+    "designation": "TC 9-10",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030482",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42935-TC_9-10-000-WEB-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-21-01",
+    "title": "Soldiers Improvised Explosive Device (IED) Awareness Guide Iraq & Afghanistan Theaters of Operation",
+    "designation": "TC 9-21-01",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "explosive ordnance",
+      "echelons and formations"
+    ],
+    "language": "en",
+    "year": 2004,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=81531",
+    "pdf_url": null,
+    "local_pdf": null,
+    "classification": "FOUO"
+  },
+  {
+    "id": "us-army-tc-9-237",
+    "title": "Operator`s Circular Welding Theory and Application",
+    "designation": "TC 9-237",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 1993,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=71226",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc9_237.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-515",
+    "title": "Shop Mathematics",
+    "designation": "TC 9-515",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 1990,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=45931",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-524",
+    "title": "Fundamentals of Machine Tools",
+    "designation": "TC 9-524",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 1996,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=67434",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc9_524.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-60",
+    "title": "Communications-Electronics Fundamentals, Basic Principles of Alternating Current and Direct Current",
+    "designation": "TC 9-60",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2004,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=81809",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc9_60.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-62",
+    "title": "Communications-Electronics Fundamentals: Solid State Devices and Solid State Power Supplies and Amplifiers",
+    "designation": "TC 9-62",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2005,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=82536",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc9_62.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-64",
+    "title": "Communications-Electronics Fundamentals: Wave Propagation, Transmission Lines, and Antennas",
+    "designation": "TC 9-64",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2004,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=81636",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc9_64.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-72",
+    "title": "Communication-Electronics Fundamentals: Digital Computers",
+    "designation": "TC 9-72",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2005,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=82689",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc9_72.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-8",
+    "title": "Combined Arms Training Strategy (CATS) for Missile Maintenance and Munitions Units",
+    "designation": "TC 9-8",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "sustainment",
+      "training",
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 1994,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=72125",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-9-9",
+    "title": "Ordnance Materiel Handbook",
+    "designation": "TC 9-9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 1993,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=71592",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-90-1",
+    "title": "Training for Urban Operations",
+    "designation": "TC 90-1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "urban operations",
+      "training"
+    ],
+    "language": "en",
+    "year": 2008,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=60024",
+    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc90_1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-tc-90-5",
+    "title": "Training for Reconnaissance Troop and Below in Urban Operations",
+    "designation": "TC 90-5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "training",
+    "topics": [
+      "reconnaissance",
+      "urban operations",
+      "training"
+    ],
+    "language": "en",
+    "year": 2010,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=86109",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "us-army-usawc-long-hard-year-2023",
+    "title": "A Long Hard Year: Russia–Ukraine War Lessons Learned 2023",
+    "designation": "USAWC Press",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "analysis",
+    "topics": [
+      "Russia-Ukraine war",
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://publications.armywarcollege.edu/News/Display/Article/3890256/a-long-hard-year-russia-ukraine-war-lessons-learned-2023/",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -8418,6 +12738,24 @@
     "local_pdf": null
   },
   {
+    "id": "usmc-mcdp-1-1",
+    "title": "Strategy",
+    "designation": "MCDP 1-1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "fundamental",
+    "topics": [
+      "strategy and campaigning"
+    ],
+    "language": "en",
+    "year": 1997,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/898677/mcdp-1-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mcdp-1-2",
     "title": "Campaigning",
     "designation": "MCDP 1-2",
@@ -8428,10 +12766,10 @@
       "strategy and campaigning"
     ],
     "language": "en",
-    "year": null,
+    "year": 1997,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/portals/1/Publications/MCDP%201-2.pdf",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899834/mcdp-1-2/",
     "pdf_url": "https://www.marines.mil/portals/1/Publications/MCDP%201-2.pdf",
     "local_pdf": null
   },
@@ -8447,10 +12785,10 @@
       "small unit tactics"
     ],
     "language": "en",
-    "year": null,
+    "year": 1997,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.trngcmd.marines.mil/Portals/207/Docs/TBS/MCDP%201-3%20Tactics.pdf",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899836/mcdp-1-3/",
     "pdf_url": "https://www.trngcmd.marines.mil/Portals/207/Docs/TBS/MCDP%201-3%20Tactics.pdf",
     "local_pdf": null
   },
@@ -8512,6 +12850,43 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899839/mcdp-3/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcdp-4",
+    "title": "Logistics",
+    "designation": "MCDP 4",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "fundamental",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899840/mcdp-4/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcdp-5",
+    "title": "Planning",
+    "designation": "MCDP 5",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "fundamental",
+    "topics": [
+      "planning and analysis",
+      "command and control"
+    ],
+    "language": "en",
+    "year": 1997,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899841/mcdp-5/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -8583,6 +12958,62 @@
     ]
   },
   {
+    "id": "usmc-mcrp-1-10-1",
+    "title": "Organization of the United States Marine Corps",
+    "designation": "MCRP 1-10.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "echelons and formations"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900696/mcrp-1-101-formerly-mcrp-5-12d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-12-10a-1",
+    "title": "Small Unit Leader's Guide to Mountain Warfare Operations",
+    "designation": "MCRP 12-10A.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "special environments",
+      "leadership"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900592/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-12-10a-2",
+    "title": "Mountain Leader's Guide to Winter Operations",
+    "designation": "MCRP 12-10A.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "special environments",
+      "leadership"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900593/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mcrp-12-10b-1",
     "title": "Military Operations on Urbanized Terrain (MOUT)",
     "designation": "MCRP 12-10B.1",
@@ -8601,6 +13032,43 @@
     "local_pdf": null
   },
   {
+    "id": "usmc-mcrp-2-10a-1",
+    "title": "Signals Intelligence",
+    "designation": "MCRP 2-10A.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "intelligence",
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899776/mcrp-2-10a1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10b-1",
+    "title": "Intelligence Preparation of the Battlespace",
+    "designation": "MCRP 2-10B.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1654393/mcrp-2-10b1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mcrp-3-10a-2",
     "title": "Infantry Company Operations",
     "designation": "MCRP 3-10A.2",
@@ -8612,10 +13080,102 @@
       "small unit tactics"
     ],
     "language": "en",
-    "year": null,
+    "year": 2024,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1780135/mcrp-3-10a2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-10a-4",
+    "title": "Marine Rifle Squad",
+    "designation": "MCRP 3-10A.4",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship",
+      "small unit tactics"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2472229/mcrp-3-10a4/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-20f-2",
+    "title": "Marine Air Command and Control System Handbook",
+    "designation": "MCRP 3-20F.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "command and control",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900531/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-32d-1",
+    "title": "Electronic Warfare",
+    "designation": "MCRP 3-32D.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899562/mcrp-3-32d1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-8-10b-2",
+    "title": "Rifle Marksmanship",
+    "designation": "MCRP 8-10B.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2012,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1114495/mcrp-8-10b2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-8-10b-3",
+    "title": "Pistol Marksmanship",
+    "designation": "MCRP 8-10B.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2003,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1130746/mcrp-8-10b3/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -8630,11 +13190,505 @@
       "special environments"
     ],
     "language": "en",
-    "year": null,
+    "year": 2024,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900702/mctp-12-10a-formerly-mcwp-3-351/",
     "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-13-10c",
+    "title": "Unit Embarkation Handbook",
+    "designation": "MCTP 13-10C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899523/mctp-13-10c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-13-10d",
+    "title": "Maritime Prepositioning Force Operations",
+    "designation": "MCTP 13-10D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "maritime and amphibious"
+    ],
+    "language": "en",
+    "year": 2007,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899551/mctp-13-10d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-2-10a",
+    "title": "MAGTF Intelligence Collection",
+    "designation": "MCTP 2-10A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2004,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899570/mctp-2-10a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-2-10b",
+    "title": "MAGTF Intelligence Production and Analysis",
+    "designation": "MCTP 2-10B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899571/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-2-10c",
+    "title": "MAGTF Intelligence Dissemination",
+    "designation": "MCTP 2-10C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1779884/mctp-2-10c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-01a",
+    "title": "Scouting and Patrolling",
+    "designation": "MCTP 3-01A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "reconnaissance"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899780/mctp-3-01a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-01b",
+    "title": "Air Assault Operations",
+    "designation": "MCTP 3-01B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "aviation",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1791144/mctp-3-01b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-01c",
+    "title": "Machine Guns and Machine Gun Gunnery",
+    "designation": "MCTP 3-01C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900523/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-01d",
+    "title": "Tactical Employment of Mortars",
+    "designation": "MCTP 3-01D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "fires",
+      "weapons and marksmanship"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1243741/mctp-3-01d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-03a",
+    "title": "Marine Air-Ground Task Force Civil-Military Operations",
+    "designation": "MCTP 3-03A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "stability and irregular warfare",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3627436/mctp-3-03a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-03c",
+    "title": "MAGTF Interorganizational Coordination",
+    "designation": "MCTP 3-03C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "joint and multinational"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1676185/mctp-3-03c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-10e",
+    "title": "Artillery Operations",
+    "designation": "MCTP 3-10E",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "fires"
+    ],
+    "language": "en",
+    "year": 2007,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899540/mctp-3-10e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-20a",
+    "title": "Aviation Logistics",
+    "designation": "MCTP 3-20A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "aviation",
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2012,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900169/mctp-3-20a-formerly-mcwp-3-212",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-20b",
+    "title": "Aviation Ground Support",
+    "designation": "MCTP 3-20B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "aviation"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1676585/mctp-3-20b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-20c",
+    "title": "Antiair Warfare",
+    "designation": "MCTP 3-20C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3390555/mctp-3-20c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-20e",
+    "title": "Assault Support",
+    "designation": "MCTP 3-20E",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2022,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899546/mctp-3-20e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-20g",
+    "title": "Air Reconnaissance",
+    "designation": "MCTP 3-20G",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "reconnaissance",
+      "air operations"
+    ],
+    "language": "en",
+    "year": 2007,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899549/mctp-3-20g/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-30c",
+    "title": "Rear Area Operations",
+    "designation": "MCTP 3-30C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2026,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4518912/mctp-3-30c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-30e",
+    "title": "Combat and Operational Stress Control",
+    "designation": "MCTP 3-30E",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "medical"
+    ],
+    "language": "en",
+    "year": 2011,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899535/mctp-3-30e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-32b",
+    "title": "Operations Security",
+    "designation": "MCTP 3-32B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610341/mctp-3-32b/",
+    "pdf_url": null,
+    "local_pdf": null,
+    "also_published_as": [
+      "NTTP 3-13.3M"
+    ]
+  },
+  {
+    "id": "usmc-mctp-3-32f",
+    "title": "Deception",
+    "designation": "MCTP 3-32F",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "information"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3815472/mctp-3-32f/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-40a",
+    "title": "Health Service Support Operations",
+    "designation": "MCTP 3-40A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "medical"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4291835/mctp-3-40a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-40b",
+    "title": "Tactical Logistics",
+    "designation": "MCTP 3-40B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899787/mctp-3-40b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-40e",
+    "title": "Maintenance Operations",
+    "designation": "MCTP 3-40E",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2076116/mctp-3-40e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-40h",
+    "title": "MAGTF Supply Operations",
+    "designation": "MCTP 3-40H",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1127793/mctp-3-40h/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-6-10a",
+    "title": "Sustaining the Transformation",
+    "designation": "MCTP 6-10A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899773/mctp-6-10a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-2-10",
+    "title": "Intelligence Operations",
+    "designation": "MCWP 2-10",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899569/mcwp-2-10/",
+    "pdf_url": "https://www.marines.mil/Portals/1/Publications/MCWP%202-10.pdf",
     "local_pdf": null
   },
   {
@@ -8669,11 +13723,104 @@
       "maritime and amphibious"
     ],
     "language": "en",
-    "year": null,
+    "year": 2008,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/portals/1/Publications/MCWP%203-10.pdf?ver=2018-09-20-112713-937",
     "pdf_url": "https://www.marines.mil/portals/1/Publications/MCWP%203-10.pdf?ver=2018-09-20-112713-937",
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-3-20",
+    "title": "Aviation Operations",
+    "designation": "MCWP 3-20",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "topics": [
+      "aviation"
+    ],
+    "language": "en",
+    "year": 2008,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899781/mcwp-3-20/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-3-30",
+    "title": "MAGTF Command and Control",
+    "designation": "MCWP 3-30",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "topics": [
+      "command and control"
+    ],
+    "language": "en",
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3580467/mcwp-3-30/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-5-10",
+    "title": "Marine Corps Planning Process",
+    "designation": "MCWP 5-10",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "topics": [
+      "planning and analysis",
+      "echelons and formations",
+      "command and control"
+    ],
+    "language": "en",
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900553/mcwp-5-10-wch-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-6-10",
+    "title": "Leading Marines",
+    "designation": "MCWP 6-10",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "topics": [
+      "general"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899578/mcwp-6-10/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-8-10",
+    "title": "Information in Marine Corps Operations",
+    "designation": "MCWP 8-10",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "topics": [
+      "information",
+      "echelons and formations"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3712860/mcwp-8-10/",
+    "pdf_url": "https://www.marines.mil/Portals/1/Publications/MCWP%208-10%20(SECURED).pdf?ver=c4OjkntxdXoXZ9RvGMaIIA%3D%3D",
     "local_pdf": null
   }
 ]

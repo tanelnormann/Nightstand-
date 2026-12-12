@@ -80,10 +80,10 @@ Most entries come from official sources through scripts in `scripts/importers/` 
 
 | Script | Source | What it imports |
 |---|---|---|
-| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active ADP, FM and ATP, with the distribution code and security classification from each publication's record. Classified publications are kept as title-only records, because the Army lists their titles in its public index. Distribution A entries link the official PDF; B–F and classified PDFs need a military login, so they get none. Add `--public-only` to keep only Distribution A. |
-| `govuk.py` | [GOV.UK](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp) content API | UK JDPs and JDNs, and the UK editions of NATO AJPs. |
+| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active ADP, FM, ATP and TC (training circular), with the distribution code and security classification from each publication's record. Classified publications are kept as title-only records, because the Army lists their titles in its public index. Distribution A entries link the official PDF; B–F and classified PDFs need a military login, so they get none. Add `--public-only` to keep only Distribution A. |
+| `govuk.py` | [GOV.UK](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp) content API | UK JDPs, JDNs and joint concept notes, the UK editions of NATO AJPs, the law of armed conflict manuals (JSP 383, JSP 381) and the doctrine centre's handbooks (wargaming, red teaming). |
 | `copies.py` | FAS and the Internet Archive, checked by hand | Links to public copies for entries without an open official PDF. Run it last; the other importers keep existing `copies` when they update an entry. |
-| `curated.py` | Web search, by hand | US Marine Corps, Ukrainian and Ukraine-related publications. marines.mil and jcs.mil block automated requests, so these are maintained by hand, with notes on the evidence for each entry. |
+| `curated.py` | Web search, by hand | US Marine Corps (60), Ukrainian and Ukraine-related publications, including official US Army lessons from the war. marines.mil and jcs.mil block automated requests, so these are maintained by hand, with notes on the evidence for each entry. |
 
 ```bash
 python3 scripts/importers/armypubs.py   # takes ~5 min the first time (one request per publication)
@@ -98,8 +98,8 @@ Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in 
 ### Known gaps
 
 - **US Joint Publications (JPs)**: current JPs are distributed through JEL+, which requires a CAC (military ID card), and jcs.mil blocks automated access. Only one placeholder entry exists.
-- **USMC**: only the 15 publications that web search surfaced. The full Marine Corps library (MCPEL) has several hundred.
-- **Ukraine**: Ukrainian doctrine is published in Ukrainian, and some of it is classified. Only one official Ukrainian manual in English was found (VP 3-00(116)120). Two official English publications *about* Ukrainian combat lessons, from NATO and the US Army, are tagged `Russia-Ukraine war`.
+- **USMC**: 60 publications, found by web search because marines.mil blocks automated access (including from a real browser on this build server). The full Marine Corps library (MCPEL) has several hundred. Publications whose exact title couldn't be confirmed are listed in a comment in `curated.py`.
+- **Ukraine**: Ukrainian doctrine is published in Ukrainian, and some of it is classified. Only one official Ukrainian manual in English was found (VP 3-00(116)120). Official English publications *about* the war (NATO DEEP, US Army CALL and T2COM, the Army War College) are tagged `Russia-Ukraine war`.
 - **UK years** are the year the current edition was posted on GOV.UK, taken from the page's change history. They can differ from the date printed on the document.
 
 ## Deploying to GitHub Pages

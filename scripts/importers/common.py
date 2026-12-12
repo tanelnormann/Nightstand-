@@ -69,6 +69,10 @@ def title_case(s):
 
 # Keyword -> topic. Matched case-insensitively against the title.
 TOPIC_RULES = [
+    (r"law of (armed conflict|war)|law of land warfare|humanitarian law", "law of armed conflict"),
+    (r"wargam|red team|experimentation|planning process|\bplanning\b", "planning and analysis"),
+    (r"\bbands?\b|music|percussion|drum major|conductor|ceremon|\bdrill\b", "ceremonial and drill"),
+    (r"physical (fitness|readiness)|holistic health|\bfitness\b", "physical fitness"),
     (r"russian|chinese|north korea|iranian|opposing force|threat|adversary", "threat and adversary"),
     (r"munitions|field feeding|class i\b|water support", "sustainment"),
     (r"field sanitation", "medical"),

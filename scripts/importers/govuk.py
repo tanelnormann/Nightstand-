@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Import UK MOD doctrine from GOV.UK: JDPs, JDNs and the UK editions of NATO AJPs.
+"""Import UK MOD doctrine from GOV.UK: JDPs, JDNs, joint concept notes, the UK editions of NATO
+AJPs, the law of armed conflict manuals (JSP 383, JSP 381) and the doctrine centre's handbooks.
 
 Uses the public GOV.UK Content and Search APIs. Responses are cached in .cache/.
 
@@ -17,10 +18,19 @@ COLLECTIONS = {
     "joint-doctrine-publication-jdp": ("United Kingdom", "JDP"),
     "joint-doctrine-note-jdn": ("United Kingdom", "JDN"),
     "allied-joint-publication-ajp": ("NATO", "AJP"),
+    # Concept notes; pages without a JCN/JCCN number (e.g. Medical Operating Concept) are skipped.
+    "joint-concept-note-jcn": ("United Kingdom", "JCN"),
 }
 # Publications outside the collections, added by hand (GOV.UK base paths).
 EXTRA_PATHS = {
     "/government/publications/army-doctrine-publication-operations": ("United Kingdom", "ADP"),
+    "/government/publications/jsp-383-the-joint-service-manual-of-the-law-of-armed-conflict-2004-edition": ("United Kingdom", "JSP"),
+    "/government/publications/jsp-381-aide-memoire-on-the-law-of-armed-conflict": ("United Kingdom", "JSP"),
+    # Development, Concepts and Doctrine Centre handbooks (no publication number).
+    "/government/publications/a-guide-to-red-teaming": ("United Kingdom", "DCDC"),
+    "/government/publications/defence-wargaming-handbook": ("United Kingdom", "DCDC"),
+    "/government/publications/influence-wargaming-handbook": ("United Kingdom", "DCDC"),
+    "/government/publications/defence-experimentation-for-force-development-handbook": ("United Kingdom", "DCDC"),
 }
 # Hand corrections where the GOV.UK page data is misleading, keyed by base path.
 OVERRIDES = {
@@ -29,6 +39,11 @@ OVERRIDES = {
         "title": "Land Operations", "designation": "ADP", "year": 2017,
         "topics": ["land operations", "operations"],
     },
+    # The page went up in 2011, but the manual is the 2004 edition (amended since).
+    "/government/publications/jsp-383-the-joint-service-manual-of-the-law-of-armed-conflict-2004-edition": {
+        "year": 2004, "topics": ["law of armed conflict"],
+    },
+    "/government/publications/jsp-381-aide-memoire-on-the-law-of-armed-conflict": {"topics": ["law of armed conflict"]},
 }
 EDITION_NOTE = re.compile(r"\badded\b|new (version|edition)|updated version|\bedition\b|first published", re.I)
 NOISE_NOTE = re.compile(r"link|video|audio|minor|transcript|summary|bite-?size|typo|format|accessib", re.I)
@@ -39,7 +54,7 @@ def get_json(path, cache):
 
 
 def designation_of(title):
-    m = re.search(r"\(((?:JDP|JDN|AJP|AAP|ADP|JWP|AJD)[^)]*)\)", title)
+    m = re.search(r"\(((?:JDP|JDN|AJP|AAP|ADP|JWP|AJD|JCCN|JCN|JSP)[^)]*)\)", title)
     return m.group(1).strip() if m else ""
 
 
@@ -82,6 +97,10 @@ def pdf_of(doc):
 def level_of(series, designation):
     if series == "JDN":
         return "doctrine note"
+    if series == "JCN":
+        return "concept"
+    if series in ("JSP", "DCDC"):
+        return "reference"
     if re.match(r"(JDP 0-|AJP-01\b|ADP)", designation):
         return "fundamental"
     return "doctrine"
@@ -99,10 +118,12 @@ def entry(doc, country, series):
     desc = re.sub(r"<[^>]+>", " ", doc.get("description") or "")
     withdrawn = bool(doc.get("withdrawn_notice"))
     prefix = "nato" if country == "NATO" else "uk"
+    if series == "DCDC":  # handbooks have no number: shelve them under the publisher
+        designation = "DCDC Handbook"
     return {
-        "id": f"{prefix}-{slug(designation)}",
+        "id": f"{prefix}-{slug(designation)}" if series != "DCDC" else f"uk-dcdc-{slug(title)}",
         "title": title,
-        "designation": (f"{designation} {title}" if designation == series
+        "designation": (f"{designation} {title}" if designation == series and series != "JCN"
                         else f"{designation} Edition {edition}" if edition else designation),
         "country": country,
         "branch": "Army" if series == "ADP" else "Joint",
@@ -134,6 +155,8 @@ def main():
     for path, (country, series) in sorted(targets.items()):
         doc = get_json(f"/content{path}", "govuk/doc" + path.replace("/", "_") + ".json")
         if doc.get("document_type") == "redirect" or "title" not in doc:
+            continue
+        if series == "JCN" and not designation_of(doc["title"]):
             continue
         e = entry(doc, country, series)
         e.update(OVERRIDES.get(path, {}))
