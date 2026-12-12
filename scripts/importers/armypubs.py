@@ -4,12 +4,16 @@
 Reads the official list pages, then each publication's detail page for its
 distribution restriction code. Responses are cached in .cache/ (delete it to refresh).
 
-    python3 scripts/importers/armypubs.py [--public-only] [ADP FM ATP TC]
+    python3 scripts/importers/armypubs.py [--public-only] [--allow-shrink] [ADP FM ATP TC]
 
 Classified publications (CONFIDENTIAL and above) are kept as title-only records with a
 `classification` field: their records are in the Army's public index, but the documents are not
 publicly available. The site lists them separately. --public-only skips everything that isn't
 Distribution A, which includes all classified publications.
+
+Safety check: if a series comes back with fewer than 80% of the publications the catalogue holds
+for it (a blocked or broken list page looks like that), nothing is written. --allow-shrink
+overrides this after you've checked the drop is real.
 """
 
 import html
@@ -17,7 +21,7 @@ import re
 import sys
 import urllib.parse
 
-from common import fetch, slug, title_case, topics_for, upsert
+from common import fetch, load, slug, title_case, topics_for, upsert
 
 BASE = "https://armypubs.army.mil/ProductMaps/PubForm/"
 LEVEL = {"ADP": "fundamental", "FM": "doctrine", "ATP": "tactics/techniques", "TC": "training"}
@@ -77,12 +81,19 @@ def split_title(t):
     return title_case(t), aliases
 
 
-def main(series, public_only=False):
+def owned(e, series):
+    return (e["source_url"].startswith(BASE) and e["doctrine_level"] in LEVEL.values()
+            and e["designation"].split()[0] in series)
+
+
+def main(series, public_only=False, allow_shrink=False):
     entries, skipped = [], []
     for s in series:
         listing = fetch(f"{BASE}{s}.aspx", f"armypubs/{s}.html")
         rows = ROW.findall(listing)
         print(f"{s}: {len(rows)} publications", flush=True)
+        if not rows:
+            sys.exit(f"{s}: no publications found on the list page; the page may be blocked or its layout changed")
         for n, (pub_id, number, status, date, title) in enumerate(rows, 1):
             number = html.unescape(number).strip()
             if status.strip().upper() != "ACTIVE":
@@ -122,11 +133,18 @@ def main(series, public_only=False):
                 print(f"  {s} {n}/{len(rows)}", flush=True)
     if skipped:
         print(f"skipped {len(skipped)}: {', '.join(skipped)}", flush=True)
-    upsert(entries, owns=lambda e: e["source_url"].startswith(BASE) and e["doctrine_level"] in LEVEL.values()
-           and e["designation"].split()[0] in series)
+    if not allow_shrink and not public_only:
+        before = [e for e in load() if owned(e, series)]
+        for s in series:
+            had = sum(e["designation"].split()[0] == s for e in before)
+            has = sum(e["designation"].split()[0] == s for e in entries)
+            if had and has < 0.8 * had:
+                sys.exit(f"{s}: {has} publications now, {had} in the catalogue. Not writing anything; "
+                         "check the source, then re-run with --allow-shrink if the drop is real.")
+    upsert(entries, owns=lambda e: owned(e, series))
 
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    public_only = "--public-only" in args
-    main([a for a in args if not a.startswith("--")] or ["ADP", "FM", "ATP", "TC"], public_only)
+    main([a for a in args if not a.startswith("--")] or ["ADP", "FM", "ATP", "TC"],
+         public_only="--public-only" in args, allow_shrink="--allow-shrink" in args)

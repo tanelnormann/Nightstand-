@@ -9,6 +9,7 @@ Uses the public GOV.UK Content and Search APIs. Responses are cached in .cache/.
 
 import json
 import re
+import sys
 import urllib.parse
 
 from common import fetch, slug, topics_for, upsert
@@ -149,6 +150,8 @@ def main():
         for r in found["results"]:
             targets[r["link"]] = meta
         print(f"{coll}: {len(ids)} listed, {len(found['results'])} resolved", flush=True)
+        if not ids or len(found["results"]) < 0.8 * len(ids):
+            sys.exit(f"{coll}: only {len(found['results'])} of {len(ids)} documents resolved; not writing anything")
     targets.update(EXTRA_PATHS)
 
     entries, seen = [], set()

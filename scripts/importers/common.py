@@ -1,6 +1,7 @@
 """Shared helpers for the catalogue importers (stdlib only)."""
 
 import json
+import os
 import re
 import time
 import urllib.error
@@ -9,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALOGUE = ROOT / "catalogue.json"
-CACHE = ROOT / ".cache"
+CACHE = Path(os.environ.get("NIGHTSTAND_CACHE") or ROOT / ".cache")
 # Says what it is; no browser impersonation.
 USER_AGENT = "nightstand-catalogue-importer/1.0 (python-urllib)"
 CLASSIFIED = {"CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"}

@@ -1,0 +1,84 @@
+name: Weekly refresh
+
+# Every Monday: re-import from the official sources and open a pull request if anything changed,
+# and check every link in the catalogue. Also runs on demand from the Actions tab.
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # Mondays 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write        # push the refresh/weekly branch
+      pull-requests: write   # open or update its pull request
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      # The importers stop without writing if a source looks blocked or broken (an empty list
+      # page, or far fewer publications than last time), so a bad fetch can't empty the catalogue.
+      - name: Re-import and validate
+        run: scripts/refresh.sh
+
+      - name: Summarise changes
+        id: diff
+        run: |
+          git show HEAD:catalogue.json > "$RUNNER_TEMP/old.json"
+          python3 scripts/diff_catalogue.py "$RUNNER_TEMP/old.json" catalogue.json > "$RUNNER_TEMP/body.md"
+          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet -- catalogue.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open or update the pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "Weekly re-import from the Army Publishing Directorate and GOV.UK. Validation passed."
+            echo
+            cat "$RUNNER_TEMP/body.md"
+            echo
+            echo "Merging deploys the site. Close without merging to skip this week."
+          } > "$RUNNER_TEMP/pr.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c refresh/weekly
+          git add catalogue.json
+          git commit -m "Weekly catalogue refresh $(date -u +%F)"
+          git push --force origin refresh/weekly
+          if [ "$(gh pr view refresh/weekly --json state -q .state 2>/dev/null)" = "OPEN" ]; then
+            gh pr edit refresh/weekly --title "Catalogue refresh $(date -u +%F)" --body-file "$RUNNER_TEMP/pr.md"
+          elif ! gh pr create --base main --head refresh/weekly \
+              --title "Catalogue refresh $(date -u +%F)" --body-file "$RUNNER_TEMP/pr.md"; then
+            # Usually: Settings > Actions > General > "Allow GitHub Actions to create and approve
+            # pull requests" is off. The branch is pushed; open the pull request by hand.
+            url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...refresh/weekly?expand=1"
+            echo "::error::Couldn't open the pull request. Allow Actions to create pull requests in the repository settings, or open it by hand: $url"
+            echo "Open the pull request by hand: $url" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+
+  links:
+    # Fails (and GitHub emails you) when a link is gone or now needs a login.
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check links
+        run: python3 scripts/check_links.py --summary "$GITHUB_STEP_SUMMARY"

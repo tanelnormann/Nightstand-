@@ -77,7 +77,7 @@ Errors make it exit non-zero, and the deploy workflow refuses to publish until t
 
 ## Importers
 
-Most entries come from official sources through scripts in `scripts/importers/` (Python 3, standard library only). Each script inserts or updates entries by `id` and never deletes entries it didn't create. Running them in the order below on an empty catalogue (`[]`) rebuilds `catalogue.json` exactly. The scripts identify themselves as `nightstand-catalogue-importer` and don't imitate a browser. Downloaded pages are cached in `.cache/`; delete that folder to refresh.
+Most entries come from official sources through scripts in `scripts/importers/` (Python 3, standard library only). Each script inserts or updates entries by `id` and never deletes entries it didn't create. Running them in the order below on an empty catalogue (`[]`) rebuilds `catalogue.json` exactly. The scripts identify themselves as `nightstand-catalogue-importer` and don't imitate a browser. Downloaded pages are cached in `.cache/` (or the folder in `$NIGHTSTAND_CACHE`); delete it to fetch fresh copies.
 
 | Script | Source | What it imports |
 |---|---|---|
@@ -87,14 +87,13 @@ Most entries come from official sources through scripts in `scripts/importers/` 
 | `mcpel.py` | [Marine Corps Publications Electronic Library](https://www.marines.mil/News/Publications/MCPEL/), from a saved copy of its listing page | All current MCDP, MCWP, MCTP and MCRP, plus the NAVMC manuals units train and operate by: training and readiness (T&R) manuals, training management, the MOS manual, logistics handbooks and a few others (`NAVMC_SERIES` and `NAVMC_HANDBOOKS` in the script). NAVMC welfare, family, chapel, awards and other administrative publications are left out. marines.mil refuses automated requests, so save https://www.marines.mil/News/Publications/MCPEL/PageSize/5000/ in a browser ("Webpage, HTML only") and pass the file: `python3 scripts/importers/mcpel.py MCPEL.html`. The rows it uses are kept in `scripts/importers/data/mcpel.json`. Multi-service manuals the Army already lists get the Marine Corps number added to the Army entry instead. The listing has no dates, so most years are blank. |
 | `curated.py` | Web search, by hand | Ukrainian and Ukraine-related publications, including official US Army lessons from the war, plus JP 3-0 and the superseded FM 21-76. jcs.mil blocks automated requests and Ukrainian material has no single index, so these are maintained by hand. |
 
+`scripts/refresh.sh` runs them all in the right order and then validates (the Army import takes about 10 minutes without a cache: one request per publication):
+
 ```bash
-python3 scripts/importers/armypubs.py   # takes ~5 min the first time (one request per publication)
-python3 scripts/importers/govuk.py
-python3 scripts/importers/curated.py
-python3 scripts/importers/mcpel.py        # after armypubs.py
-python3 scripts/importers/copies.py
-node scripts/validate.mjs
+scripts/refresh.sh
 ```
+
+If an Army series comes back with fewer than 80% of the publications the catalogue holds for it, or a GOV.UK collection resolves fewer than 80% of its documents, the import stops without writing anything: that's what a blocked or broken source page looks like. If the drop is real, run `python3 scripts/importers/armypubs.py --allow-shrink`.
 
 Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in `common.py`), so expect some misses. Correct them in the rules, not by hand in the JSON, or a re-import will undo the fix.
 
@@ -104,6 +103,15 @@ Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in 
 - **USMC**: every current MCDP, MCWP, MCTP and MCRP in the MCPEL listing (saved 2026-12-12), and 65 of its 113 NAVMC publications (the military ones). Most have no year because the listing shows none, and NAVMC entries link to their MCPEL page rather than a PDF. Marine Corps orders (MCO) and bulletins aren't included.
 - **Ukraine**: Ukrainian doctrine is published in Ukrainian, and some of it is classified. Only one official Ukrainian manual in English was found (VP 3-00(116)120). Official English publications *about* the war (NATO DEEP, US Army CALL and T2COM, the Army War College) are tagged `Russia-Ukraine war`.
 - **UK years** are the year the current edition was posted on GOV.UK, taken from the page's change history. They can differ from the date printed on the document.
+
+## Weekly refresh and link check
+
+`.github/workflows/refresh.yml` runs every Monday at 04:17 UTC, and on demand from the **Actions** tab (**Weekly refresh → Run workflow**). It has two jobs:
+
+- **refresh** re-runs `scripts/refresh.sh` against the live sources. If `catalogue.json` changed, it opens a pull request from the `refresh/weekly` branch, or updates the one already open, with a summary of what changed: added and removed publications, new years (usually a new edition), and other field changes (`scripts/diff_catalogue.py`). Merging deploys the site; closing skips that week. The Marine Corps data isn't refreshed, because marines.mil refuses automated requests: save the listing page again now and then (see `mcpel.py` above).
+- **links** checks every source page, publisher PDF and public copy (`scripts/check_links.py`). It fails, and GitHub emails you, when a link is gone (404/410, or an HTML page where a PDF should be) or now redirects to a login. Answers that usually mean bot blocking or a passing outage (403, 5xx, timeouts) are listed in the run summary without failing it. marines.mil and jcs.mil are skipped.
+
+One-time setup: in **Settings → Actions → General → Workflow permissions**, tick **Allow GitHub Actions to create and approve pull requests**. Without it the job pushes the branch and stops with a link to open the pull request by hand. Pull requests opened by the workflow don't trigger the validation workflow (a GitHub rule), but the refresh job has already validated the catalogue before opening it.
 
 ## Deploying to GitHub Pages
 
@@ -121,9 +129,12 @@ catalogue.json           the data
 pdfs/                    re-hosted PDFs (Distribution A / public domain only)
 scripts/validate.mjs     data validator (Node 18+, no dependencies)
 scripts/importers/       importers that build catalogue.json (Python 3, standard library only)
+scripts/refresh.sh       runs every importer in order, then the validator
+scripts/diff_catalogue.py  summarises changes between two catalogue versions
+scripts/check_links.py   checks every link in the catalogue
 vendor/fuse/             Fuse.js 7.5.0, full build (Apache-2.0)
 vendor/fonts/            Archivo and Big Shoulders Stencil variable fonts, Latin subsets (SIL Open Font License)
-.github/workflows/       validate and deploy
+.github/workflows/       validate and deploy (pages.yml); weekly refresh and link check (refresh.yml)
 ```
 
 ## Status of the data
