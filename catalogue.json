@@ -94,25 +94,6 @@
     "local_pdf": null
   },
   {
-    "id": "nato-ajp-3-1",
-    "title": "Allied Joint Doctrine for Maritime Operations",
-    "designation": "AJP-3.1 Edition B",
-    "country": "NATO",
-    "branch": "Joint",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "joint and multinational",
-      "maritime and amphibious"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-maritime-operations-ajp-31",
-    "pdf_url": "https://assets.publishing.service.gov.uk/media/67f3b07d53505b2ca44efeed/AJP_3_1_Maritime_Ops_EdB.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "nato-ajp-3-13",
     "title": "Allied Joint Doctrine for the Deployment and Redeployment of Forces",
     "designation": "AJP-3.13 Edition A",
@@ -886,24 +867,6 @@
     "local_pdf": null
   },
   {
-    "id": "uk-jdp-0-10",
-    "title": "UK Maritime Power",
-    "designation": "JDP 0-10",
-    "country": "United Kingdom",
-    "branch": "Joint",
-    "doctrine_level": "fundamental",
-    "topics": [
-      "maritime and amphibious"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.gov.uk/government/publications/uk-maritime-power-jdp-0-10",
-    "pdf_url": "https://assets.publishing.service.gov.uk/media/697c9848edc921ef1a24524a/JDP_0_10_UK_Maritime_Power_WEB.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "uk-jdp-0-20",
     "title": "UK Land Power",
     "designation": "JDP 0-20",
@@ -919,24 +882,6 @@
     "status": "current",
     "source_url": "https://www.gov.uk/government/publications/uk-land-power-jdp-0-20",
     "pdf_url": "https://assets.publishing.service.gov.uk/media/6523da4aaea2d000132199d4/20231008-JDP_0_20_UK_Land_Power.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "uk-jdp-0-40",
-    "title": "UK Space Power",
-    "designation": "JDP 0-40",
-    "country": "United Kingdom",
-    "branch": "Joint",
-    "doctrine_level": "fundamental",
-    "topics": [
-      "space"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.gov.uk/government/publications/uk-space-power-jdp-0-40",
-    "pdf_url": "https://assets.publishing.service.gov.uk/media/653a5261e6c968000daa9b8a/JDP_0_40_UK_Space_Power_web.pdf",
     "local_pdf": null
   },
   {
@@ -3328,43 +3273,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-14-1",
-    "title": "Army Space Control Operations",
-    "designation": "ATP 3-14.1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "space"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "F",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032287",
-    "pdf_url": null,
-    "local_pdf": null,
-    "classification": "SECRET"
-  },
-  {
-    "id": "us-army-atp-3-14-3",
-    "title": "Techniques for Army Space Forces",
-    "designation": "ATP 3-14.3",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "space"
-    ],
-    "language": "en",
-    "year": 2018,
-    "distribution_statement": "C",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004166",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-3-16-02",
     "title": "Write for Release",
     "designation": "ATP 3-16.02",
@@ -4151,31 +4059,6 @@
     "also_published_as": [
       "MCWP 3-17.4",
       "MCRP 3-34.3"
-    ]
-  },
-  {
-    "id": "us-army-atp-3-34-84",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Military Diving Operations",
-    "designation": "ATP 3-34.84",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "maritime and amphibious",
-      "joint and multinational"
-    ],
-    "language": "en",
-    "year": 2023,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027179",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN38557-ATP_3-34.84-000-WEB-1.pdf",
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-10.2",
-      "NTTP 3-07.7",
-      "AFTTP 3-2.75",
-      "CGTTP 3-95.17"
     ]
   },
   {
@@ -6701,8 +6584,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "communications and cyber",
-      "space"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2020,
@@ -7332,24 +7214,6 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006341",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN15310-FM_3-13.4-000-WEB-2.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-fm-3-14",
-    "title": "Army Space Operations",
-    "designation": "FM 3-14",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "space"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032626",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46041-FM_3-14-000-WEB-1.pdf",
     "local_pdf": null
   },
   {
@@ -10802,42 +10666,6 @@
     "classification": "SECRET"
   },
   {
-    "id": "us-army-tc-55-509",
-    "title": "Marine Engineman`s Handbook",
-    "designation": "TC 55-509",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "maritime and amphibious"
-    ],
-    "language": "en",
-    "year": 2009,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85539",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc55_509.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-55-509-1",
-    "title": "Marine Electricity",
-    "designation": "TC 55-509-1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "maritime and amphibious"
-    ],
-    "language": "en",
-    "year": 2008,
-    "distribution_statement": "B",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=85157",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "us-army-tc-55-60-17",
     "title": "Training Program for the 50,000-Pound Rough-Terrain Container Handler",
     "designation": "TC 55-60-17",
@@ -12144,24 +11972,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-mcrp-2-10-3",
-    "title": "Naval Amphibious Surf Manual",
-    "designation": "MCRP 2-10.3",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "maritime and amphibious"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3948684/mcrp-2-103/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-mcrp-2-10a-1",
     "title": "Signals Intelligence",
     "designation": "MCRP 2-10A.1",
@@ -13153,24 +12963,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-mctp-11-10b",
-    "title": "The Commander's Handbook on the Law of Naval Operations",
-    "designation": "MCTP 11-10B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "maritime and amphibious"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900555/mctp-11-10b/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-mctp-12-10a",
     "title": "Mountain Warfare",
     "designation": "MCTP 12-10A",
@@ -13221,24 +13013,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899523/mctp-13-10c/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mctp-13-10d",
-    "title": "Maritime Prepositioning Force Operations",
-    "designation": "MCTP 13-10D",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "maritime and amphibious"
-    ],
-    "year": 2007,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899551/mctp-13-10d/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -14770,25 +14544,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4511245/navmc-40003a/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-4000-4b",
-    "title": "Naval Logistics Integration (NLI) Playbook - Edition 5",
-    "designation": "NAVMC 4000.4B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "sustainment",
-      "maritime and amphibious"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3184169/navmc-40004b/",
     "pdf_url": null,
     "local_pdf": null
   },

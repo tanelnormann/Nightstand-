@@ -160,7 +160,6 @@ TOPIC_RULES = [
     (r"\bjoint\b|multinational|unified action|interorganizational|allied", "joint and multinational"),
     (r"^operations$|multidomain|large-scale combat", "operations"),
     (r"\bmaritime|naval|amphibi(ous|an)|littoral|expeditionary (strike|force|advanced base)", "maritime and amphibious"),
-    (r"\bspace\b|satellite", "space"),
     (r"\bland power|land operations", "land operations"),
     (r"terminology|symbols|primer|doctrine development|^(uk |allied |army )?(joint |defence )?(operations )?doctrine$", "doctrine and terminology"),
     (r"\bdetainee|enemy prisoner|captured", "detainee operations"),
