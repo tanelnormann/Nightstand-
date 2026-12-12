@@ -9,6 +9,7 @@ A searchable, filterable catalogue of military manuals and doctrine publications
   - Common words map to doctrine wording, e.g. "drone" finds "unmanned aircraft", "eod" finds "explosive ordnance".
   - Press `/` to jump to the search box and Escape to clear it.
 - **Filters and sorting**: country, branch, level, topic, status and language (a filter only appears when it has more than one value); sort by number or year. Results load 50 at a time. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
+- **Can open** (on by default): only publications you can actually open: an official PDF, a public publisher page (MCPEL, GOV.UK, articles) or a public archive copy. Restricted (Distribution B–F) and classified entries are hidden; the status line says how many and shows them on a click. Off is kept in the URL (`?all=1`).
 - **Year range**: a From/To filter. Publications without a year are left out while a range is set.
 - **Reading list**: "☆ Save" on any publication keeps it in your browser (`localStorage`, nothing is sent anywhere); **★ Saved** in the toolbar shows the list.
 - **Links to one publication**: each publication's number links to it alone (`?id=us-army-atp-3-21-8`), for sharing or bookmarking. Back returns to the search.

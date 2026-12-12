@@ -8,6 +8,14 @@ const all = JSON.parse(readFileSync(new URL("../../catalogue.json", import.meta.
 const main = all.filter((e) => !CLASSIFIED.has(e.classification));
 const classified = all.filter((e) => CLASSIFIED.has(e.classification));
 const count = (pred) => main.filter(pred).length;
+// What the default "Can open" view shows; the same rule as openable() in js/app.js.
+const RESTRICTED = new Set(["B", "C", "D", "E", "F", "restricted"]);
+const isHttp = (u) => typeof u === "string" && /^https?:\/\//.test(u);
+const hasCopy = (e) => (e.copies ?? []).some((c) => isHttp(c.url));
+const canOpen = (e) => hasCopy(e) || !RESTRICTED.has(e.distribution_statement) && (isHttp(e.pdf_url)
+  || (["A", "public-release", "public-domain"].includes(e.distribution_statement) && isHttp(e.source_url)
+      && !/armypubs\.army\.mil\/ProductMaps\//i.test(e.source_url)));
+const openCount = count(canOpen);
 const fmt = (n) => n.toLocaleString("en");
 
 // Every test fails on a JavaScript error or a failed request.
@@ -22,8 +30,10 @@ test.afterEach(async () => {
   expect(test.info().problems, "console errors or failed requests").toEqual([]);
 });
 
-async function open(page, query = "") {
-  await page.goto(query ? `?${query}` : "./");
+// Most tests look at everything (?all=1); the "can open" tests use the default view.
+async function open(page, query = "", { all = true } = {}) {
+  const qs = [all ? "all=1" : "", query].filter(Boolean).join("&");
+  await page.goto(qs ? `?${qs}` : "./");
   await expect(page.locator("#status")).not.toHaveText(/Loading/);
 }
 const status = (page) => page.locator("#status");
@@ -243,7 +253,7 @@ test.describe("reading list, links, years, export", () => {
     expect(new URL(page.url()).searchParams.get("id")).toBe(id);
     await page.goBack();
     await expect(status(page)).toContainText("matching “infantry”");
-    await page.goto(`?id=${id}`);
+    await page.goto(`?all=1&id=${id}`);
     await expect(page.locator("#results > li")).toHaveCount(1);
     await page.getByRole("button", { name: "Show all publications" }).click();
     await expect(status(page)).toContainText(`${fmt(main.length)} publications`);
@@ -279,6 +289,41 @@ test.describe("reading list, links, years, export", () => {
   test("CSV is unavailable when nothing matches", async ({ page }) => {
     await open(page, "q=xyzzyq");
     await expect(page.locator("#export")).toBeDisabled();
+  });
+});
+
+test.describe("can open", () => {
+  // A restricted publication whose number isn't the start of another's ("ATP 2-01" also finds ATP 2-01.3).
+  const restricted = main.find((e) => RESTRICTED.has(e.distribution_statement) && !hasCopy(e)
+    && !all.some((o) => o !== e && [o.designation, ...(o.also_published_as ?? [])].some((d) => d.startsWith(e.designation))));
+
+  test("by default shows only what can be opened, and says how many are hidden", async ({ page }) => {
+    await open(page, "", { all: false });
+    await expect(page.locator("#open-toggle")).toHaveAttribute("aria-pressed", "true");
+    await expect(status(page)).toContainText(`${fmt(openCount)} publications`);
+    await expect(status(page)).toContainText(`${fmt(main.length - openCount + classified.length)} more you can't open`);
+    await expect(page.locator("#classified")).toBeHidden();
+    await expect(page.locator("#results [data-mark='restricted']")).toHaveCount(0);
+  });
+
+  test("the toggle shows everything and the URL keeps it", async ({ page }) => {
+    await open(page, "", { all: false });
+    await page.locator("#open-toggle").click();
+    await expect(page.locator("#open-toggle")).toHaveAttribute("aria-pressed", "false");
+    await expect(status(page)).toContainText(`${fmt(main.length)} publications`);
+    expect(new URL(page.url()).searchParams.get("all")).toBe("1");
+    await page.reload();
+    await expect(page.locator("#open-toggle")).toHaveAttribute("aria-pressed", "false");
+    await page.locator("#open-toggle").click();
+    await expect(status(page)).toContainText(`${fmt(openCount)} publications`);
+    expect(new URL(page.url()).searchParams.get("all")).toBeNull();
+  });
+
+  test("a match you can't open is offered, not silently dropped", async ({ page }) => {
+    await open(page, `q=${encodeURIComponent(restricted.designation)}`, { all: false });
+    await expect(page.locator("#empty")).toContainText("Nothing you can open matches");
+    await page.getByRole("button", { name: "Show them anyway" }).click();
+    expect((await numbers(page))[0]).toBe(restricted.designation);
   });
 });
 

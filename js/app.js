@@ -105,6 +105,7 @@ const state = {
   from: null, // year range; entries without a year are left out while one is set
   to: null,
   savedOnly: false,
+  openOnly: true, // only publications you can open; off with ?all=1
   id: null, // a single entry, from a link to it
 };
 
@@ -137,6 +138,7 @@ function readUrl() {
   state.from = yearParam(p.get("from"));
   state.to = yearParam(p.get("to"));
   state.savedOnly = p.get("saved") === "1";
+  state.openOnly = p.get("all") !== "1";
   state.id = p.get("id");
 }
 function writeUrl() {
@@ -147,6 +149,7 @@ function writeUrl() {
   if (state.from != null) p.set("from", state.from);
   if (state.to != null) p.set("to", state.to);
   if (state.savedOnly) p.set("saved", "1");
+  if (!state.openOnly) p.set("all", "1");
   if (state.id) p.set("id", state.id);
   const qs = p.toString();
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
@@ -208,9 +211,24 @@ function sorted(list) {
   return list; // relevance: search order (number order when there's no query)
 }
 
-// OR within a facet, AND across facets. `skip` lets facet counts ignore their own selection.
-function passes(entry, skip) {
+// Something anyone can open: a public copy, the publisher's PDF, a PDF on this site, or a public
+// publisher page (an MCPEL or GOV.UK page links the PDF; an article is the publication). An Army
+// record page doesn't count: it has a PDF only when pdf_url is set.
+const OPEN_DISTRIBUTION = new Set(["A", "public-release", "public-domain"]);
+function openable(m) {
+  if (CLASSIFIED.has(m.classification)) return false;
+  if ((m.copies ?? []).some((c) => isHttp(c.url))) return true; // a public copy, even of a restricted edition
+  if (gated(m)) return false;
+  return isHttp(m.pdf_url) || localPdf(m) != null
+    || (OPEN_DISTRIBUTION.has(m.distribution_statement) && isHttp(m.source_url)
+        && !/armypubs\.army\.mil\/ProductMaps\//i.test(m.source_url));
+}
+
+// OR within a facet, AND across facets. `skip` lets facet counts ignore their own selection;
+// `anyAccess` ignores the "Can open" toggle, to count what it hides.
+function passes(entry, skip, anyAccess = false) {
   if (state.id && entry.id !== state.id) return false;
+  if (state.openOnly && !anyAccess && !state.id && !openable(entry)) return false;
   if (state.savedOnly && !saved.has(entry.id)) return false;
   if (state.from != null || state.to != null) {
     if (entry.year == null || entry.year < (state.from ?? -Infinity) || entry.year > (state.to ?? Infinity)) return false;
@@ -365,8 +383,8 @@ function renderEntry(m) {
   if (copies) access.append(copies);
   else if (!pdf && RESTRICTED.has(m.distribution_statement)) access.append(el("span", { class: "missing" }, "No public PDF"));
   // Re-hosted copies are only linked for public-release documents, whatever the data says.
-  if (typeof m.local_pdf === "string" && /^pdfs\/[^:]+\.pdf$/i.test(m.local_pdf) && REHOSTABLE.has(m.distribution_statement)) {
-    access.append(el("a", { href: m.local_pdf }, "Download PDF"));
+  if (localPdf(m)) {
+    access.append(el("a", { href: localPdf(m) }, "Download PDF"));
   }
 
   return el("li", { class: "entry", id: m.id, tabindex: "-1", dataset: { mark: markOf(m.distribution_statement) } },
@@ -418,6 +436,9 @@ function saveButton(m) {
   return btn;
 }
 
+function paintOpenToggle() {
+  $("#open-toggle").setAttribute("aria-pressed", String(state.openOnly));
+}
 function paintSavedCount() {
   const n = entries.filter((e) => saved.has(e.id)).length;
   $("#saved-count").textContent = n.toLocaleString("en");
@@ -428,8 +449,14 @@ function paintSavedCount() {
 const activeFilters = () => FACETS.reduce((n, [f]) => n + state.selected[f].size, 0)
   + (state.from != null || state.to != null ? 1 : 0) + (state.savedOnly ? 1 : 0) + (state.id ? 1 : 0);
 
-function renderEmpty(classifiedMatches) {
+function renderEmpty(classifiedMatches, hidden) {
   const box = $("#empty");
+  if (hidden) {
+    box.replaceChildren(
+      el("p", {}, `Nothing you can open matches. ${plural(hidden, "matching publication")} ${hidden === 1 ? "needs" : "need"} a military login or ${hidden === 1 ? "is" : "are"} classified.`),
+      el("button", { type: "button", class: "text-button", onclick: showAllAccess }, "Show them anyway"));
+    return;
+  }
   if (classifiedMatches) {
     box.replaceChildren(el("p", {}, "No unclassified publications match. The classified list below has the match."));
     return;
@@ -452,6 +479,11 @@ function renderEmpty(classifiedMatches) {
 // The publisher's own PDF, linked only when anyone can open it. Restricted and classified files
 // sit behind a military login (armypubs redirects them to Army single sign-on), so they never are,
 // whatever the data says.
+// A PDF kept on this site: only for publications anyone may re-host.
+function localPdf(m) {
+  return typeof m.local_pdf === "string" && /^pdfs\/[^:]+\.pdf$/i.test(m.local_pdf)
+    && REHOSTABLE.has(m.distribution_statement) ? m.local_pdf : null;
+}
 function gated(m) {
   return RESTRICTED.has(m.distribution_statement) || CLASSIFIED.has(m.classification);
 }
@@ -502,13 +534,17 @@ function update() {
   const hits = secret.exact && !main.exact ? [] : main.items;
   const results = sorted(hits.filter((e) => passes(e)));
   lastResults = results;
-  const classifiedShown = secret.items.filter((e) => passes(e));
+  const classifiedMatched = secret.items.filter((e) => passes(e, null, true));
+  const classifiedShown = state.openOnly ? [] : classifiedMatched;
+  // What the "Can open" toggle hides from these results, classified titles included.
+  const hidden = state.openOnly
+    ? hits.filter((e) => !openable(e) && passes(e, null, true)).length + classifiedMatched.length : 0;
   renderFacets(hits);
 
   const page = results.slice(0, state.shown);
   $("#results").replaceChildren(...page.map(renderEntry));
   $("#empty").hidden = results.length > 0;
-  if (!results.length) renderEmpty(classifiedShown.length);
+  if (!results.length) renderEmpty(classifiedShown.length, hidden);
 
   const more = $("#more");
   const left = results.length - page.length;
@@ -529,8 +565,14 @@ function update() {
       el("strong", {}, plural(results.length, "publication")),
       q ? ` matching “${q}”` : "",
       active ? `, ${plural(active, "filter")} on` : "",
-      results.length === entries.length ? "" : ` (of ${entries.length.toLocaleString("en")})`
+      results.length === pool() ? "" : ` (of ${pool().toLocaleString("en")})`
     );
+    if (hidden) {
+      status.append(" · ", el("button", {
+        type: "button", class: "text-button", onclick: showAllAccess,
+        title: "Restricted publications need a military login; classified ones are listed by title only",
+      }, `${hidden.toLocaleString("en")} more you can't open`));
+    }
   } else {
     status.textContent = "No matches";
   }
@@ -540,6 +582,14 @@ function update() {
   $("#year-to").value = state.to ?? "";
   $("#export").disabled = results.length === 0;
   paintSavedCount();
+  paintOpenToggle();
+}
+// What the results are drawn from: everything, or only what can be opened.
+const pool = () => (state.openOnly ? entries.filter(openable).length : entries.length);
+function showAllAccess() {
+  state.openOnly = false;
+  state.shown = PAGE;
+  update();
 }
 
 // ---------- CSV export of the current results ----------
@@ -666,6 +716,11 @@ async function init() {
   $("#saved-toggle").addEventListener("click", () => {
     state.savedOnly = !state.savedOnly;
     state.id = null;
+    state.shown = PAGE;
+    update();
+  });
+  $("#open-toggle").addEventListener("click", () => {
+    state.openOnly = !state.openOnly;
     state.shown = PAGE;
     update();
   });
