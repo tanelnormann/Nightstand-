@@ -14,6 +14,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4673027/mcrp-10-10e7/"
   },
   {
+   "designation": "NAVMC 4700.1",
+   "title": "ADVANCED MANUFACTURING GROUND SUSTAINMENT MANUAL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4668561/navmc-47001/"
+  },
+  {
    "designation": "MCTP 3-03B",
    "title": "PEACE OPERATIONS",
    "status": "Current",
@@ -36,6 +42,12 @@
    "title": "MARINE AIR TRAFFIC CONTROL COMPANY",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899548/mcrp-3-20f7/"
+  },
+  {
+   "designation": "NAVMC 1760.1",
+   "title": "MARINE FOR LIFE NETWORK (M4LN) PROGRAM",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4607016/navmc-17601/"
   },
   {
    "designation": "MCTP 3-30B",
@@ -80,10 +92,34 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4533437/mcrp-5-101/"
   },
   {
+   "designation": "NAVMC 5351.1",
+   "title": "OPERATIONAL STRESS CONTROL AND READINESS (OSCAR) PROGRAM PROCEDURES",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4458098/navmc-53511/"
+  },
+  {
+   "designation": "NAVMC 1200.1M",
+   "title": "MILITARY OCCUPATIONAL SPECIALTIES MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4429151/navmc-12001m/"
+  },
+  {
+   "designation": "NAVMC 4400.177C",
+   "title": "MARINE CORPS AVIATION SUPPLY DESK-TOP PROCEDURES",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3161630/navmc-4400177c/"
+  },
+  {
    "designation": "MCRP 3-10C.1",
    "title": "AMPHIBIOUS COMBAT VEHICLE COMPANY",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4363515/mcrp-3-10c1/"
+  },
+  {
+   "designation": "NAVMC 3500.123B",
+   "title": "MACCS MX T&R MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4472570/navmc-3500123b/"
   },
   {
    "designation": "MCRP 3-40B.6",
@@ -110,6 +146,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4567810/mcrp-3-40d9-wch-1/"
   },
   {
+   "designation": "NAVMC 1720.1C",
+   "title": "MARINE CORPS SUICIDE PREVENTION SYSTEM PROCEDURES",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4201235/navmc-17201c/"
+  },
+  {
    "designation": "MCWP 11-10",
    "title": "MARINE CORPS LEGAL SUPPORT",
    "status": "Current",
@@ -126,6 +168,12 @@
    "title": "MULTI-SERVICE TACTICS, TECHNIQUES, AND PROCEDURES FOR MULTI-SERVICE BREVITY...",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2209087/mcrp-3-30b1/"
+  },
+  {
+   "designation": "NAVMC 3000.1",
+   "title": "ARTIFICIAL INTELLIGENCE IMPLEMENTATION PLAN",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4178343/navmc-30001/"
   },
   {
    "designation": "MCRP 7-20C.1",
@@ -146,6 +194,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4175673/mctp-10-10a/"
   },
   {
+   "designation": "NAVMC 1700.2B",
+   "title": "MARINE CORPS SKILLBRIDGE EMPLOYMENT TRAINING PROGRAM",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3598160/navmc-17002b/"
+  },
+  {
    "designation": "MCRP 3-40E.1",
    "title": "GROUND EQUIPMENT BATTLE DAMAGE ASSESSMENT, REPAIR AND RECOVERY",
    "status": "Current",
@@ -156,6 +210,12 @@
    "title": "OFFESIVE AND DEFENSIVE TACTICS",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2362952/mcwp-3-01/"
+  },
+  {
+   "designation": "NAVMC 1008-A",
+   "title": "2025 FY26 USMC NUMERICAL INDEX OF MILITARY OCCUPATIONAL SPECIALTIES",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3334124/navmc-1008-a/"
   },
   {
    "designation": "MCTP 12-10E",
@@ -194,10 +254,118 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1130699/mcwp-3-03/"
   },
   {
+   "designation": "NAVMC 1700.28",
+   "title": "MARINE CORPS COMMUNITY SERVICES VISION AND STRATEGY",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4139517/navmc-170028/"
+  },
+  {
+   "designation": "NAVMC 1710.2",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) CHILD ABUSE PREVENTION, EDUCATION, AND...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4012848/navmc-17102/"
+  },
+  {
+   "designation": "NAVMC 1500.5",
+   "title": "COMMAND INDIVIDUAL RISK RESILIENCY ASSESSMENT SYSTEM (CIRRAS) FUNCTIONS",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4009320/navmc-15005/"
+  },
+  {
+   "designation": "NAVMC 5239.1",
+   "title": "UNITED STATES MARINE CORPS GUIDANCE ON GENERATIVE ARTIFICIAL INTELLIGENCE",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013464/navmc-52391/"
+  },
+  {
+   "designation": "NAVMC 1710.14",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) YOUTH SPORTS PROGRAM OPERATIONS AND RESOURCE...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013431/navmc-171014/"
+  },
+  {
+   "designation": "NAVMC 1710.13",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) SUPERVISION AND ACCOUNTABILITY PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013414/navmc-171013/"
+  },
+  {
+   "designation": "NAVMC 1710.11",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) SAFE SLEEP PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013394/navmc-171011/"
+  },
+  {
+   "designation": "NAVMC 1710.10",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) RECORDS MANAGEMENT PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013284/navmc-171010/"
+  },
+  {
+   "designation": "NAVMC 1710.9",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) PROGRAMMING PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013250/navmc-17109/"
+  },
+  {
+   "designation": "NAVMC 1710.8",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) PROFESSIONAL DEVELOPMENT PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013214/navmc-17108/"
+  },
+  {
+   "designation": "NAVMC 1710.7",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) POSITIVE GUIDANCE AND APPROPRIATE TOUCH...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013175/navmc-17107/"
+  },
+  {
+   "designation": "NAVMC 1710.6",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) OVERSIGHT AND INSPECTION PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013110/navmc-17106/"
+  },
+  {
+   "designation": "NAVMC 1710.4",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) HEALTH PROMOTION PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013016/navmc-17104/"
+  },
+  {
+   "designation": "NAVMC 1710.1",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) BACKGROUND CHECK REQUIREMENT PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4012827/navmc-17101/"
+  },
+  {
+   "designation": "NAVMC 1710.3",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) EFFECTIVE AND EFFICIENT OPERATIONS PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4012872/navmc-17103/"
+  },
+  {
+   "designation": "NAVMC 1710.5",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) INCLUSION PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013047/navmc-17105/"
+  },
+  {
+   "designation": "NAVMC 1710.12",
+   "title": "CHILD AND YOUTH PROGRAMS (CYP) SAFETY AND RISK MANAGEMENT PROTOCOL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4013358/navmc-171012/"
+  },
+  {
    "designation": "MCRP 3-30.8",
    "title": "MARINE EXPEDITIONARY FORCE INFORMATION GROUP OPERATIONS",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3962405/mcrp-3-308/"
+  },
+  {
+   "designation": "NAVMC 1560.25",
+   "title": "MARINE CORPS GUIDELINES FOR TUITION ASSISTANCE (SHORT TITLE: TA GUIDELINES)",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3958371/navmc-156025/"
   },
   {
    "designation": "MCRP 3-20F.10",
@@ -212,10 +380,22 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2279451/mcrp-3-201/"
   },
   {
+   "designation": "NAVMC 1754.6",
+   "title": "MARINE CORPS FAMILY TEAM BUILDING (MCFTB) PROGRAM AND ADMINISTRATIVE...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3923117/navmc-17546/"
+  },
+  {
    "designation": "MCRP 6-10.1",
    "title": "SPIRITUAL FITNESS LEADER'S GUIDE",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3498695/mcrp-6-101/"
+  },
+  {
+   "designation": "NAVMC 1700.27",
+   "title": "MARINE CORPS COMMUNITY SERVICES ENTERPRISE WEBSITE MANAGEMENT AND...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3907968/navmc-170027/"
   },
   {
    "designation": "MCTP 6-10A",
@@ -240,6 +420,12 @@
    "title": "INFANTRY COMPANY OPERATIONS",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1780135/mcrp-3-10a2/"
+  },
+  {
+   "designation": "NAVMC 1553.2A",
+   "title": "MARINE CORPS FORMAL SCHOOL MANAGEMENT POLICY GUIDANCE",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900706/navmc-15532a/"
   },
   {
    "designation": "MCRP 2-10B.4",
@@ -270,6 +456,12 @@
    "title": "DECEPTION",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3815472/mctp-3-32f/"
+  },
+  {
+   "designation": "NAVMC 3500.35D",
+   "title": "FOOD SERVICE TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1838806/navmc-350035d/"
   },
   {
    "designation": "MCWP 3-31",
@@ -320,6 +512,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900720/mcwp-3-34-wch-1/"
   },
   {
+   "designation": "NAVMC 1553.3",
+   "title": "MARINE CORPS TRAINING INPUT PLAN PROGRAM GUIDANCE",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3677216/navmc-15533/"
+  },
+  {
    "designation": "MCWP 3-40",
    "title": "MARINE CORPS LOGISTICS",
    "status": "Current",
@@ -336,6 +534,18 @@
    "title": "MARINE AIR-GROUND TASK FORCE CIVIL-MILITARY OPERATIONS",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3627436/mctp-3-03a/"
+  },
+  {
+   "designation": "NAVMC 1700.4",
+   "title": "RESEARCH, EVALUATION, AND CERTIFICATION FOR MARINE CORPS COMMUNITY SERVICES...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3552427/navmc-17004/"
+  },
+  {
+   "designation": "NAVMC 4000.6B",
+   "title": "UNITED STATES MARINE CORPS MILSTRIP LIFECYCLE OF A REQUISITION 2023",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1409822/navmc-40006b/"
   },
   {
    "designation": "MCRP 2-10B.1",
@@ -362,6 +572,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3469518/mcrp-3-03d1/"
   },
   {
+   "designation": "NAVMC 3500.132",
+   "title": "MARINE CORPS MILITARY OCCUPATIONAL SPECIALTIES MANUAL PROGRAMGUIDANCE",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4139344/navmc-3500132/"
+  },
+  {
    "designation": "MCRP 1-10.1",
    "title": "ORGANIZATION OF THE UNITED STATES MARINE CORPS",
    "status": "Current",
@@ -372,6 +588,12 @@
    "title": "GENERAL ENGINEERING",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3364973/mctp-3-40d/"
+  },
+  {
+   "designation": "NAVMC 3500.131A W/CH-1",
+   "title": "MQ-9A T&R MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4472582/navmc-3500131a-wch-1/"
   },
   {
    "designation": "MCTP 3-10D",
@@ -428,6 +650,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3322512/mcrp-7-20a5/"
   },
   {
+   "designation": "NAVMC 3500.57D",
+   "title": "LOW ALTITUDE AIR DEFENSE TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3826842/navmc-350057d/"
+  },
+  {
    "designation": "MCRP 3-40D.14 W/ CH-1",
    "title": "WATER SUPPORT OPERATIONS",
    "status": "Current",
@@ -440,10 +668,28 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899546/mctp-3-20e/"
   },
   {
+   "designation": "NAVMC 3500.98C",
+   "title": "MARINE CORPS EMBASSY SECURITY GROUP TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3262314/navmc-350098c/"
+  },
+  {
    "designation": "MCRP 3-30D.2",
    "title": "DEVOTIONAL FIELD BOOK",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899528/mcrp-3-30d2/"
+  },
+  {
+   "designation": "NAVMC 4000.4B",
+   "title": "NAVAL LOGISTICS INTEGRATION (NLI) PLAYBOOK - EDITION 5",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3184169/navmc-40004b/"
+  },
+  {
+   "designation": "NAVMC 1700.41",
+   "title": "MARINE CORPS DEDICATED PREVENTION WORKFORCE",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3161090/navmc-170041/"
   },
   {
    "designation": "MCTP 3-01C",
@@ -482,6 +728,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899776/mcrp-2-10a1/"
   },
   {
+   "designation": "NAVMC 4000.8",
+   "title": "U.S. MARINE CORPS FORCES (MARFOR) LOGISTICS FOR DEPLOYED FORCES HANDBOOK,...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2962418/navmc-40008/"
+  },
+  {
    "designation": "MCTP 11-10B",
    "title": "THE COMMANDER'S HANDBOOK ON THE LAW OF NAVAL OPERATIONS",
    "status": "Current",
@@ -506,6 +758,18 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610315/mctp-3-10a/"
   },
   {
+   "designation": "NAVMC 3500.119B",
+   "title": "TACTICAL AIR OPERATIONS CENTER TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2868933/navmc-3500119b/"
+  },
+  {
+   "designation": "NAVMC 3500.38D",
+   "title": "METEOROLOGICAL AND OCEANOGRAPHIC TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2823566/navmc-350038d/"
+  },
+  {
    "designation": "MCWP 2-10",
    "title": "INTELLIGENCE OPERATIONS",
    "status": "Current",
@@ -518,10 +782,28 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1132174/mcrp-3-40d12-w-ch-1/"
   },
   {
+   "designation": "NAVMC 3500.66D",
+   "title": "EXPLOSIVE ORDNANCE DISPOSAL TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1462265/navmc-350066d/"
+  },
+  {
    "designation": "MCTP 10-10G",
    "title": "MULTI-SERVICE TACTICS, TECHNIQUES, AND PROCEDURES FOR EMERGENCY MANAGEMENT",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2995279/mctp-10-10g/"
+  },
+  {
+   "designation": "NAVMC 3500.2D",
+   "title": "ASSAULT AMPHIBIAN TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2705787/navmc-35002d/"
+  },
+  {
+   "designation": "NAVMC 3500.130",
+   "title": "C-40A TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2669618/navmc-3500130/"
   },
   {
    "designation": "MCRP 3-10E.6",
@@ -530,10 +812,34 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1712848/mcrp-3-10e6/"
   },
   {
+   "designation": "NAVMC 4790.1D",
+   "title": "AVIATION MAINTENANCE AND SUPPLY TRAINING AND READINESS PROGRAM",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1789145/navmc-47901d/"
+  },
+  {
    "designation": "MCTP 3-20B",
    "title": "AVIATION GROUND SUPPORT",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1676585/mctp-3-20b/"
+  },
+  {
+   "designation": "NAVMC 3500.106A",
+   "title": "GROUND TRAINING AND READINESS PROGRAM MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2658112/navmc-3500106a/"
+  },
+  {
+   "designation": "NAVMC 4000.5D",
+   "title": "SUPPLY OFFICER’S INTERNAL CONTROLS HANDBOOK 2020",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2566965/navmc-40005d/"
+  },
+  {
+   "designation": "NAVMC 3500.51D",
+   "title": "AV-8B TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899712/navmc-350051d/"
   },
   {
    "designation": "MCTP 3-20C",
@@ -554,6 +860,18 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1132614/mcrp-3-40b5/"
   },
   {
+   "designation": "NAVMC 3500.128A",
+   "title": "MARINE AIR COMMAND AND CONTROL SYSTEMS MAINTENANCE TRAINING AND READINESS...",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2473643/navmc-3500128a/"
+  },
+  {
+   "designation": "NAVMC 3500.94C",
+   "title": "MARINE AIR TRAFFIC CONTROL TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2473578/navmc-350094c/"
+  },
+  {
    "designation": "MCRP 2-10A.9",
    "title": "AIR INTELLIGENCE",
    "status": "Current",
@@ -566,10 +884,22 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2449338/mcdp-1-4/"
   },
   {
+   "designation": "NAVMC 3500.118B",
+   "title": "F-35B/C TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2973702/navmc-3500118b/"
+  },
+  {
    "designation": "MCTP 3-40F",
    "title": "DISTRIBUTION AND TRANSPORTATION OPERATIONS",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899565/mctp-3-40f/"
+  },
+  {
+   "designation": "NAVMC 3500.50E",
+   "title": "FA-18 TRAINING AND READINESS PROGRAM MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2985618/navmc-350050e/"
   },
   {
    "designation": "MCTP 12-10C",
@@ -614,6 +944,24 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899780/mctp-3-01a/"
   },
   {
+   "designation": "NAVMC 1754.11",
+   "title": "FAMILY ADVOCACY PROGRAM PROCEDURES",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2573841/navmc-175411/"
+  },
+  {
+   "designation": "NAVMC 2922",
+   "title": "UNITED STATES MARINE CORPS UNIT AWARDS MANUAL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2059645/navmc-2922/"
+  },
+  {
+   "designation": "NAVMC 3500.3E",
+   "title": "MANPOWER AND ADMINISTRATION TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2167623/navmc-35003e/"
+  },
+  {
    "designation": "MCDP 7",
    "title": "LEARNING",
    "status": "Current",
@@ -630,6 +978,12 @@
    "title": "MARINE CORPS MANPOWER AND PERSONNEL ADMINISTRATION",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2081041/mctp-3-30g/"
+  },
+  {
+   "designation": "NAVMC 1700.1",
+   "title": "GOVERNMENT REQUIREMENTS PER FOCUS CONTRACT",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2413823/navmc-17001/"
   },
   {
    "designation": "MCRP 3-40A.3",
@@ -650,6 +1004,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1464554/mctp-11-10c/"
   },
   {
+   "designation": "NAVMC 3500.105C W/CH-1",
+   "title": "SIGNALS INTELLIGENCE TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2784659/navmc-3500105c-wch-1/"
+  },
+  {
    "designation": "MCTP 3-40H",
    "title": "MAGTF SUPPLY OPERATIONS",
    "status": "Current",
@@ -660,6 +1020,24 @@
    "title": "PATIENT MOVEMENT",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1739363/mcrp-3-40a7/"
+  },
+  {
+   "designation": "NAVMC 1752.5",
+   "title": "SEXUAL ASSAULT PREVENTION AND RESPONSE PROCEDURES",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1871083/navmc-17525/"
+  },
+  {
+   "designation": "NAVMC 3500.54E",
+   "title": "COMMAND AND CONTROL TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2150843/navmc-350054e/"
+  },
+  {
+   "designation": "NAVMC 3500.82B",
+   "title": "LEGAL SERVICES TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2151125/navmc-350082b/"
   },
   {
    "designation": "MCRP 3-40B.7",
@@ -680,10 +1058,106 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1791144/mctp-3-01b/"
   },
   {
+   "designation": "NAVMC 3500.41C",
+   "title": "TRAINING MILITARY OCCUPATIONAL SPECIALTIES TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2157885/navmc-350041c/"
+  },
+  {
+   "designation": "NAVMC 3500.127",
+   "title": "CMV-22B TRAINING AND READINESS MANUAL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1729313/navmc-3500127/"
+  },
+  {
+   "designation": "NAVMC 3500.18D",
+   "title": "MARINE CORPS COMMON SKILLS VOLUME 1 TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2158067/navmc-350018d/"
+  },
+  {
+   "designation": "NAVMC 3500.9C",
+   "title": "COMMUNICATION STRATEGY AND OPERATIONS TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449612/navmc-35009c/"
+  },
+  {
+   "designation": "NAVMC 3500.28C",
+   "title": "MUSIC TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1631302/navmc-350028c/"
+  },
+  {
+   "designation": "NAVMC 3500.69C",
+   "title": "FINANCIAL MANAGEMENT TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1631026/navmc-350069c/"
+  },
+  {
+   "designation": "NAVMC 3500.84B W/CH-2",
+   "title": "HEALTH SERVICES SUPPORT TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2161981/navmc-350084b-wch-2/"
+  },
+  {
+   "designation": "NAVMC 3500.61C",
+   "title": "MARINE CORPS SECURITY FORCE REGIMENT TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536473/navmc-350061c/"
+  },
+  {
+   "designation": "NAVMC 3500.71D",
+   "title": "RECRUITING AND RETENTION TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536325/navmc-350071d/"
+  },
+  {
+   "designation": "NAVMC 3500.13D",
+   "title": "MARINE CORPS COMMUNITY SERVICES TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1516502/navmc-350013d/"
+  },
+  {
+   "designation": "NAVMC 3500.10D W/CH-2",
+   "title": "MILITARY POLICE INVESTIGATIONS AND CORRECTIONS TRAINING AND READINESS...",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536664/navmc-350010d-wch-2/"
+  },
+  {
+   "designation": "NAVMC 3500.72B",
+   "title": "NON-LETHAL WEAPONS TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536609/navmc-350072b/"
+  },
+  {
+   "designation": "NAVMC 3500.83B",
+   "title": "F-5F/N TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1808406/navmc-350083b/"
+  },
+  {
+   "designation": "NAVMC 1402.05",
+   "title": "BACKGROUND CHECK PROTOCOL FOR REVERIFICATION",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449408/navmc-140205/"
+  },
+  {
    "designation": "MCTP 3-32B",
    "title": "OPERATIONS SECURITY (OPSEC)",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610341/mctp-3-32b/"
+  },
+  {
+   "designation": "NAVMC 4000.2A",
+   "title": "MARINE CORPS CLASS VII IA HANDBOOK",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1272672/navmc-40002a/"
+  },
+  {
+   "designation": "NAVMC 4000.3A",
+   "title": "MARINE CORPS MEDICAL LOGISTICS INFORMATION SYSTEMS HANDBOOK",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4511245/navmc-40003a/"
   },
   {
    "designation": "MCRP 3-34.3",
@@ -696,6 +1170,36 @@
    "title": "BASE CAMPS",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1114682/mcrp-3-40d13/"
+  },
+  {
+   "designation": "NAVMC 3500.110A",
+   "title": "GROUND SAFETY TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1286850/navmc-3500110a/"
+  },
+  {
+   "designation": "NAVMC 3500.92A",
+   "title": "UC-35C/C TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1808304/navmc-350092a/"
+  },
+  {
+   "designation": "NAVMC 3500.56C",
+   "title": "COMMUNICATIONS TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449467/navmc-350056c/"
+  },
+  {
+   "designation": "NAVMC 1553.1A",
+   "title": "MARINE CORPS INSTRUCTIONAL SYSTEMS DESIGN/SYSTEMS APPROACH TO TRAINING AND...",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1044650/navmc-15531a/"
+  },
+  {
+   "designation": "NAVMC 3500.53D",
+   "title": "KC-130J TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899714/navmc-350053d/"
   },
   {
    "designation": "MCRP 3-32D.1",
@@ -800,10 +1304,28 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1676185/mctp-3-03c/"
   },
   {
+   "designation": "NAVMC 3500.93A",
+   "title": "UC-20G TRAINING AND READINESS MANUAL",
+   "status": "Current",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900448/navmc-350093a/"
+  },
+  {
    "designation": "MCTP 3-32A",
    "title": "MARINE AIR GROUND TASK FORCE COMBAT CAMERA",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900403/mctp-3-32a/"
+  },
+  {
+   "designation": "NAVMC 3500.115",
+   "title": "EXPEDITIONARY AIRFIELD/EMERGENCY SERVICES OFFICER TRAINING AND READINESS...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900463/navmc-3500115/"
+  },
+  {
+   "designation": "NAVMC 4855.1",
+   "title": "PRODUCT QUALITY DEFICIENCY REPORTING (PQDR) HANDBOOK",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900381/navmc-48551/"
   },
   {
    "designation": "MCRP 3-10E.4",
@@ -828,6 +1350,12 @@
    "title": "MOUNTAIN LEADER’S GUIDE TO MOUNTAIN WARFARE OPERATIONS",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1654358/mcrp-12-10a3/"
+  },
+  {
+   "designation": "NAVMC 3500.113",
+   "title": "EXPEDITIONARY AIRFIELD SYSTEMS TECHNICIAN TRAINING AND READINESS MANUAL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900303/navmc-3500113/"
   },
   {
    "designation": "MCRP 3-40D.6",
@@ -860,6 +1388,18 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610257/mcrp-3-40d4/"
   },
   {
+   "designation": "NAVMC 4790.02",
+   "title": "RQ-7B SHADOW UNMANNED AIRCRAFT SYSTEMS MAINTENANCE TRAINING AND READINESS...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899747/navmc-479002/"
+  },
+  {
+   "designation": "NAVMC 3500.73",
+   "title": "TACTICAL AIR COMMAND CENTER (TACC) MAINTENANCE TRAINING AND READINESS (T&R)...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899727/navmc-350073/"
+  },
+  {
    "designation": "MCDP 1-0 w/ CH 1-3",
    "title": "MARINE CORPS OPERATIONS",
    "status": "Current",
@@ -872,10 +1412,22 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899535/mctp-3-30e/"
   },
   {
+   "designation": "NAVMC 3500.81",
+   "title": "TACTICAL AIR COMMAND CENTER (CURRENT OPERATIONS) T&R MANUAL",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899730/navmc-350081/"
+  },
+  {
    "designation": "MCRP 7-20B.1",
    "title": "OPERATIONAL TRAINING RANGES REQUIRED CAPABILITIES",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1131213/mcrp-7-20b1/"
+  },
+  {
+   "designation": "NAVMC 2664",
+   "title": "FINANCIAL GUIDEBOOK FOR COMMANDERS",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899603/navmc-2664/"
   },
   {
    "designation": "MCRP 10-10E.6",
@@ -944,6 +1496,12 @@
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899557/mctp-12-10d/"
   },
   {
+   "designation": "NAVMC 2642",
+   "title": "MARINE CORPS RETIREMENT GUIDE",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899597/navmc-2642/"
+  },
+  {
    "designation": "MCTP 2-10A",
    "title": "MAGTF INTELLIGENCE COLLECTION",
    "status": "Current",
@@ -966,6 +1524,18 @@
    "title": "MARINE AIR-GROUND TASK FORCE INTELLIGENCE DISSEMINATION",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1779884/mctp-2-10c/"
+  },
+  {
+   "designation": "NAVMC 2933",
+   "title": "MARINE CORPS MARTIAL ARTS HANDBOOK",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899641/navmc-2933/"
+  },
+  {
+   "designation": "NAVMC 2932",
+   "title": "U.S. MARINE CORPS COMBAT UTILITY UNIFORM PLACES 2003",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899640/navmc-2932/"
   },
   {
    "designation": "MCRP 3-30.7",
@@ -1026,6 +1596,114 @@
    "title": "COMMAND AND CONTROL",
    "status": "Current",
    "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/898678/mcdp-6/"
+  },
+  {
+   "designation": "NAVMC 2897",
+   "title": "ARMED FORCES DECORATIONS AND AWARDS",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899628/navmc-2897/"
+  },
+  {
+   "designation": "NAVMC 2792",
+   "title": "BOWLING CENTER OPERATIONS HANDBOOK",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449332/navmc-2792/"
+  },
+  {
+   "designation": "NAVMC 2904",
+   "title": "COMMANDER'S GUIDE TO THE HIV",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899630/navmc-2904/"
+  },
+  {
+   "designation": "NAVMC 2658",
+   "title": "YOU AND THE LAW OVERSEAS",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449095/navmc-2658/"
+  },
+  {
+   "designation": "NAVMC 2722",
+   "title": "A POCKET GUIDE TO EGYPT",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899612/navmc-2722/"
+  },
+  {
+   "designation": "NAVMC 2747",
+   "title": "CHAPEL BULLETIN W/MARINE PRAYER",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899620/navmc-2747/"
+  },
+  {
+   "designation": "NAVMC 2743",
+   "title": "WORSHIP BULLETIN (FOR GOD AND COUNTRY)",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899619/navmc-2743/"
+  },
+  {
+   "designation": "NAVMC 2742",
+   "title": "WORSHIP BULLETIN (FORT MYER WINDOW)",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899618/navmc-2742/"
+  },
+  {
+   "designation": "NAVMC 2727",
+   "title": "NATO POCKET GUIDE",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899616/navmc-2727/"
+  },
+  {
+   "designation": "NAVMC 2686",
+   "title": "APPRENTICESHIP PROGRAM MOS AUTO MECHANIC",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899607/navmc-2686/"
+  },
+  {
+   "designation": "NAVMC 2704",
+   "title": "APPRENTICESHIP PROGRAM FOR MOS OF CENTRAL OFFICE REPAIRER",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899611/navmc-2704/"
+  },
+  {
+   "designation": "NAVMC 2706",
+   "title": "APPRENTICESHIP PROGRAM FOR MOS OF RADIO MECHANIC",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449225/navmc-2706/"
+  },
+  {
+   "designation": "NAVMC 2703",
+   "title": "APPRENTICESHIP PROGRAM FOR MOS OF REFRIGERATION/AIR CONDITIONING...",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449173/navmc-2703/"
+  },
+  {
+   "designation": "NAVMC 2673",
+   "title": "APPRENTICESHIP PROGRAM FOR MOS OF INDUSTRIAL WELDER",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449103/navmc-2673/"
+  },
+  {
+   "designation": "NAVMC 2563",
+   "title": "THE ARMED FORCES OFFICER",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449086/navmc-2563/"
+  },
+  {
+   "designation": "NAVMC 2645",
+   "title": "THE MANAGEMENT SURVEY",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899599/navmc-2645/"
+  },
+  {
+   "designation": "NAVMC 2610-AH",
+   "title": "LAY LEADERS' HANDBOOK",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899594/navmc-2610-ah/"
+  },
+  {
+   "designation": "NAVMC 2550",
+   "title": "MARSKMANSHIP CHECK CARD",
+   "status": "New",
+   "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899590/navmc-2550/"
   }
  ]
 }

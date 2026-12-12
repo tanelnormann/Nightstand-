@@ -2254,7 +2254,6 @@
     "topics": [
       "joint and multinational",
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -2321,7 +2320,6 @@
     "topics": [
       "joint and multinational",
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -2366,7 +2364,6 @@
     "topics": [
       "aviation",
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -2428,7 +2425,6 @@
       "air defense",
       "fires",
       "echelons and formations",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -2448,7 +2444,6 @@
     "doctrine_level": "tactics/techniques",
     "topics": [
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -2543,7 +2538,6 @@
     "doctrine_level": "tactics/techniques",
     "topics": [
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -4807,8 +4801,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "joint and multinational",
-      "maritime and amphibious"
+      "joint and multinational"
     ],
     "language": "en",
     "year": 2026,
@@ -6426,7 +6419,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "maritime and amphibious"
+      "sustainment"
     ],
     "language": "en",
     "year": 2023,
@@ -6444,8 +6437,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "sustainment",
-      "maritime and amphibious"
+      "sustainment"
     ],
     "language": "en",
     "year": 2022,
@@ -6652,6 +6644,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "protection and military police",
       "sustainment"
     ],
     "language": "en",
@@ -7220,8 +7213,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "communications and cyber",
-      "maritime and amphibious"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2025,
@@ -7295,8 +7287,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "communications and cyber",
-      "maritime and amphibious"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2023,
@@ -7314,8 +7305,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "communications and cyber",
-      "maritime and amphibious"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2023,
@@ -7699,7 +7689,6 @@
     "doctrine_level": "doctrine",
     "topics": [
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -7722,7 +7711,6 @@
       "air defense",
       "fires",
       "command and control",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -7742,7 +7730,6 @@
     "doctrine_level": "doctrine",
     "topics": [
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -8017,8 +8004,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
-      "air defense",
-      "defensive operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2023,
@@ -8165,8 +8151,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
-      "information",
-      "strategy and campaigning"
+      "information"
     ],
     "language": "en",
     "year": 2022,
@@ -9601,7 +9586,6 @@
     "doctrine_level": "training",
     "topics": [
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -9624,7 +9608,6 @@
       "aviation",
       "air defense",
       "echelons and formations",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -9718,7 +9701,6 @@
     "topics": [
       "air defense",
       "fires",
-      "defensive operations",
       "air operations"
     ],
     "language": "en",
@@ -11480,7 +11462,7 @@
   },
   {
     "id": "us-army-tc-44-635-14",
-    "title": "Patriot Pac-2/Pac-3 Launching Station and Missile Reload Crew Training",
+    "title": "Patriot PAC-2/PAC-3 Launching Station and Missile Reload Crew Training",
     "designation": "TC 44-635-14",
     "country": "United States",
     "branch": "Army",
@@ -11500,7 +11482,7 @@
   },
   {
     "id": "us-army-tc-44-635-15",
-    "title": "Patriot Pac-2/Pac-3 Launching Station Forklift Missile Reload Crew Training",
+    "title": "Patriot PAC-2/PAC-3 Launching Station Forklift Missile Reload Crew Training",
     "designation": "TC 44-635-15",
     "country": "United States",
     "branch": "Army",
@@ -11940,8 +11922,7 @@
     "doctrine_level": "training",
     "topics": [
       "communications and cyber",
-      "training",
-      "maritime and amphibious"
+      "training"
     ],
     "language": "en",
     "year": 2026,
@@ -13532,7 +13513,6 @@
     "language": "en",
     "topics": [
       "air defense",
-      "defensive operations",
       "air operations"
     ],
     "year": null,
@@ -13551,6 +13531,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
+      "command and control",
       "air operations"
     ],
     "year": 2015,
@@ -13917,7 +13898,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "maritime and amphibious"
+      "sustainment"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -15257,6 +15238,1240 @@
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3712860/mcwp-8-10/",
     "pdf_url": "https://www.marines.mil/Portals/1/Publications/MCWP%208-10%20(SECURED).pdf?ver=c4OjkntxdXoXZ9RvGMaIIA%3D%3D",
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-1200-1m",
+    "title": "Military Occupational Specialties Manual",
+    "designation": "NAVMC 1200.1M",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "personnel and support"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4429151/navmc-12001m/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-1553-1a",
+    "title": "Marine Corps Instructional Systems Design/Systems Approach to Training and Education Handbook",
+    "designation": "NAVMC 1553.1A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1044650/navmc-15531a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-1553-2a",
+    "title": "Marine Corps Formal School Management Policy Guidance",
+    "designation": "NAVMC 1553.2A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900706/navmc-15532a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-1553-3",
+    "title": "Marine Corps Training Input Plan Program Guidance",
+    "designation": "NAVMC 1553.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3677216/navmc-15533/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-2550",
+    "title": "Marksmanship Check Card",
+    "designation": "NAVMC 2550",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899590/navmc-2550/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-2563",
+    "title": "The Armed Forces Officer",
+    "designation": "NAVMC 2563",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "leadership"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449086/navmc-2563/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-2664",
+    "title": "Financial Guidebook for Commanders",
+    "designation": "NAVMC 2664",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "personnel and support",
+      "leadership"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899603/navmc-2664/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-2722",
+    "title": "A Pocket Guide to Egypt",
+    "designation": "NAVMC 2722",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "regional guides"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899612/navmc-2722/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-2727",
+    "title": "NATO Pocket Guide",
+    "designation": "NAVMC 2727",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "regional guides",
+      "joint and multinational"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899616/navmc-2727/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-2933",
+    "title": "Marine Corps Martial Arts Handbook",
+    "designation": "NAVMC 2933",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "physical fitness",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899641/navmc-2933/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-105c",
+    "title": "Signals Intelligence Training and Readiness Manual",
+    "designation": "NAVMC 3500.105C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "intelligence",
+      "communications and cyber",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2784659/navmc-3500105c-wch-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-106a",
+    "title": "Ground Training and Readiness Program Manual",
+    "designation": "NAVMC 3500.106A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2658112/navmc-3500106a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-10d",
+    "title": "Military Police Investigations and Corrections Training and Readiness Manual",
+    "designation": "NAVMC 3500.10D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "protection and military police",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536664/navmc-350010d-wch-2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-110a",
+    "title": "Ground Safety Training and Readiness Manual",
+    "designation": "NAVMC 3500.110A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "protection and military police",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1286850/navmc-3500110a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-113",
+    "title": "Expeditionary Airfield Systems Technician Training and Readiness Manual",
+    "designation": "NAVMC 3500.113",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "engineering",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900303/navmc-3500113/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-115",
+    "title": "Expeditionary Airfield/Emergency Services Officer Training and Readiness Manual",
+    "designation": "NAVMC 3500.115",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "protection and military police",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900463/navmc-3500115/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-118b",
+    "title": "F-35B/C Training and Readiness Manual",
+    "designation": "NAVMC 3500.118B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2973702/navmc-3500118b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-119b",
+    "title": "Tactical Air Operations Center Training and Readiness Manual",
+    "designation": "NAVMC 3500.119B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "air operations",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2868933/navmc-3500119b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-123b",
+    "title": "MACCS MX T&R Manual",
+    "designation": "NAVMC 3500.123B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "command and control",
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4472570/navmc-3500123b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-127",
+    "title": "CMV-22B Training and Readiness Manual",
+    "designation": "NAVMC 3500.127",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1729313/navmc-3500127/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-128a",
+    "title": "Marine Air Command and Control Systems Maintenance Training and Readiness Manual",
+    "designation": "NAVMC 3500.128A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "sustainment",
+      "command and control",
+      "air operations",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2473643/navmc-3500128a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-130",
+    "title": "C-40A Training and Readiness Manual",
+    "designation": "NAVMC 3500.130",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2669618/navmc-3500130/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-131a",
+    "title": "MQ-9A T&R Manual",
+    "designation": "NAVMC 3500.131A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "unmanned systems",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4472582/navmc-3500131a-wch-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-132",
+    "title": "Marine Corps Military Occupational Specialties Manual Program Guidance",
+    "designation": "NAVMC 3500.132",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "personnel and support"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4139344/navmc-3500132/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-13d",
+    "title": "Marine Corps Community Services Training and Readiness Manual",
+    "designation": "NAVMC 3500.13D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "personnel and support",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1516502/navmc-350013d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-18d",
+    "title": "Marine Corps Common Skills Volume 1 Training and Readiness Manual",
+    "designation": "NAVMC 3500.18D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2158067/navmc-350018d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-28c",
+    "title": "Music Training and Readiness Manual",
+    "designation": "NAVMC 3500.28C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "ceremonial and drill",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1631302/navmc-350028c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-2d",
+    "title": "Assault Amphibian Training and Readiness Manual",
+    "designation": "NAVMC 3500.2D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "maritime and amphibious",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2705787/navmc-35002d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-35d",
+    "title": "Food Service Training and Readiness Manual",
+    "designation": "NAVMC 3500.35D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "sustainment",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1838806/navmc-350035d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-38d",
+    "title": "Meteorological and Oceanographic Training and Readiness Manual",
+    "designation": "NAVMC 3500.38D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "terrain and navigation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2823566/navmc-350038d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-3e",
+    "title": "Manpower and Administration Training and Readiness Manual",
+    "designation": "NAVMC 3500.3E",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "personnel and support",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2167623/navmc-35003e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-41c",
+    "title": "Training Military Occupational Specialties Training and Readiness Manual",
+    "designation": "NAVMC 3500.41C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2157885/navmc-350041c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-50e",
+    "title": "FA-18 Training and Readiness Program Manual",
+    "designation": "NAVMC 3500.50E",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2985618/navmc-350050e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-51d",
+    "title": "AV-8B Training and Readiness Manual",
+    "designation": "NAVMC 3500.51D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899712/navmc-350051d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-53d",
+    "title": "KC-130J Training and Readiness Manual",
+    "designation": "NAVMC 3500.53D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899714/navmc-350053d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-54e",
+    "title": "Command and Control Training and Readiness Manual",
+    "designation": "NAVMC 3500.54E",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "command and control",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2150843/navmc-350054e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-56c",
+    "title": "Communications Training and Readiness Manual",
+    "designation": "NAVMC 3500.56C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "communications and cyber",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449467/navmc-350056c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-57d",
+    "title": "Low Altitude Air Defense Training and Readiness Manual",
+    "designation": "NAVMC 3500.57D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "air defense",
+      "air operations",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3826842/navmc-350057d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-61c",
+    "title": "Marine Corps Security Force Regiment Training and Readiness Manual",
+    "designation": "NAVMC 3500.61C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "security operations",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536473/navmc-350061c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-66d",
+    "title": "Explosive Ordnance Disposal Training and Readiness Manual",
+    "designation": "NAVMC 3500.66D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "explosive ordnance",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1462265/navmc-350066d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-69c",
+    "title": "Financial Management Training and Readiness Manual",
+    "designation": "NAVMC 3500.69C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "sustainment",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1631026/navmc-350069c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-71d",
+    "title": "Recruiting and Retention Training and Readiness Manual",
+    "designation": "NAVMC 3500.71D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "personnel and support",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536325/navmc-350071d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-72b",
+    "title": "Non-Lethal Weapons Training and Readiness Manual",
+    "designation": "NAVMC 3500.72B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "weapons and marksmanship",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1536609/navmc-350072b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-73",
+    "title": "Tactical Air Command Center (TACC) Maintenance Training and Readiness (T&R) Manual",
+    "designation": "NAVMC 3500.73",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "command and control",
+      "sustainment",
+      "air operations",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899727/navmc-350073/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-81",
+    "title": "Tactical Air Command Center (Current Operations) T&R Manual",
+    "designation": "NAVMC 3500.81",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "command and control",
+      "air operations",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899730/navmc-350081/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-82b",
+    "title": "Legal Services Training and Readiness Manual",
+    "designation": "NAVMC 3500.82B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "personnel and support",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2151125/navmc-350082b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-83b",
+    "title": "F-5F/N Training and Readiness Manual",
+    "designation": "NAVMC 3500.83B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1808406/navmc-350083b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-84b",
+    "title": "Health Services Support Training and Readiness Manual",
+    "designation": "NAVMC 3500.84B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "medical",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2161981/navmc-350084b-wch-2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-92a",
+    "title": "UC-35C/C Training and Readiness Manual",
+    "designation": "NAVMC 3500.92A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1808304/navmc-350092a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-93a",
+    "title": "UC-20G Training and Readiness Manual",
+    "designation": "NAVMC 3500.93A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900448/navmc-350093a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-94c",
+    "title": "Marine Air Traffic Control Training and Readiness Manual",
+    "designation": "NAVMC 3500.94C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "air operations",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2473578/navmc-350094c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-98c",
+    "title": "Marine Corps Embassy Security Group Training and Readiness Manual",
+    "designation": "NAVMC 3500.98C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "protection and military police",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3262314/navmc-350098c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-3500-9c",
+    "title": "Communication Strategy and Operations Training and Readiness Manual",
+    "designation": "NAVMC 3500.9C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "information",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4449612/navmc-35009c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4000-2a",
+    "title": "Marine Corps Class VII IA Handbook",
+    "designation": "NAVMC 4000.2A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1272672/navmc-40002a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4000-3a",
+    "title": "Marine Corps Medical Logistics Information Systems Handbook",
+    "designation": "NAVMC 4000.3A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment",
+      "medical",
+      "information"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4511245/navmc-40003a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4000-4b",
+    "title": "Naval Logistics Integration (NLI) Playbook - Edition 5",
+    "designation": "NAVMC 4000.4B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment",
+      "maritime and amphibious"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3184169/navmc-40004b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4000-5d",
+    "title": "Supply Officer’s Internal Controls Handbook 2020",
+    "designation": "NAVMC 4000.5D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "personnel and support",
+      "sustainment"
+    ],
+    "year": 2020,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2566965/navmc-40005d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4000-6b",
+    "title": "United States Marine Corps MILSTRIP Lifecycle of a Requisition 2023",
+    "designation": "NAVMC 4000.6B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": 2023,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1409822/navmc-40006b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4000-8",
+    "title": "U.S. Marine Corps Forces (MARFOR) Logistics for Deployed Forces Handbook",
+    "designation": "NAVMC 4000.8",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2962418/navmc-40008/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4400-177c",
+    "title": "Marine Corps Aviation Supply Desk-Top Procedures",
+    "designation": "NAVMC 4400.177C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3161630/navmc-4400177c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4700-1",
+    "title": "Advanced Manufacturing Ground Sustainment Manual",
+    "designation": "NAVMC 4700.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4668561/navmc-47001/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4790-02",
+    "title": "RQ-7B Shadow Unmanned Aircraft Systems Maintenance Training and Readiness Manual",
+    "designation": "NAVMC 4790.02",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "unmanned systems",
+      "sustainment",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899747/navmc-479002/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4790-1d",
+    "title": "Aviation Maintenance and Supply Training and Readiness Program",
+    "designation": "NAVMC 4790.1D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "training",
+    "language": "en",
+    "topics": [
+      "aviation",
+      "sustainment",
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1789145/navmc-47901d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-4855-1",
+    "title": "Product Quality Deficiency Reporting (PQDR) Handbook",
+    "designation": "NAVMC 4855.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900381/navmc-48551/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-navmc-5351-1",
+    "title": "Operational Stress Control and Readiness (OSCAR) Program Procedures",
+    "designation": "NAVMC 5351.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "medical",
+      "leadership"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4458098/navmc-53511/",
+    "pdf_url": null,
     "local_pdf": null
   }
 ]

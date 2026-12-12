@@ -44,6 +44,7 @@ const SERIES = {
   MCWP: "Marine Corps Warfighting Publication",
   MCTP: "Marine Corps Tactical Publication",
   MCRP: "Marine Corps Reference Publication",
+  NAVMC: "Navy and Marine Corps Directive",
   JDP: "Joint Doctrine Publication",
   JDN: "Joint Doctrine Note",
   AJP: "Allied Joint Publication",
@@ -71,6 +72,7 @@ const SYNONYMS = {
   logistics: "sustainment", medic: "medical", tank: "armor", tanks: "armor", armour: "armor",
   defence: "defense", manoeuvre: "maneuver", uk: "kingdom",
   eod: "explosive ordnance", mdmp: "planning orders", // all words must match
+  "t&r": "readiness",
 };
 // Words this short match as typed: fuzzily, "nato" would also find "nation" and "eod" "rod".
 const EXACT_WORD = 4;

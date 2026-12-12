@@ -24,8 +24,11 @@ ACRONYMS = {
     "JP", "FM", "ATP", "ADP", "TC", "AR", "DA", "NF", "S//NF", "U", "FOO", "PA", "MTTP", "JTAC", "CAS", "IPB",
     "JFLCC", "MI", "DCGS-A", "ROE", "CMO", "FHP", "HN", "MOS", "GPS", "IW", "RF", "II", "III", "IV", "NTRP",
     "AFMAN", "USA", "FVEY", "USSOCOM", "CERFP", "HRF", "REL", "TS", "CUI", "FOUO", "SEAD", "J-SEAD", "MAGTF",
-    "MOUT", "OE", "UAV", "MLRS", "HIMARS", "JADC2", "LSCO", "OPFOR",
+    "MOUT", "OE", "UAV", "MLRS", "HIMARS", "JADC2", "LSCO", "OPFOR", "T&R", "MACCS", "MX", "OSCAR", "MILSTRIP",
+    "MARFOR", "TACC", "PQDR", "NLI", "IA", "NAVMC", "VI", "VII", "VIII", "IX",
 }
+# Equipment codes keep their capitals: KC-130J, MQ-9A, AV-8B, FA-18.
+EQUIPMENT = re.compile(r"[A-Z]{1,4}-\d+[A-Z]?")
 
 
 def fetch(url, cache_name=None, delay=0.7):
@@ -61,7 +64,7 @@ def title_case(s):
         core = word.strip("(),:;")
         upper = core.upper()
         single_paren = word.startswith("(") and word.rstrip(".,;:").endswith(")")
-        if upper in ACRONYMS or ("/" in core and len(core) <= 10) or (single_paren and len(core) <= 8) or re.fullmatch(r"[A-Z]?\d[\w.\-]*", core):
+        if upper in ACRONYMS or EQUIPMENT.fullmatch(upper) or ("/" in core and len(core) <= 10) or (single_paren and len(core) <= 8) or re.fullmatch(r"[A-Z]?\d[\w.\-]*", core):
             new = upper
         elif "/" in core:  # "(CERFP)/HOMELAND": case each side on its own
             new = "/".join(title_case(part) for part in core.split("/"))
@@ -80,7 +83,10 @@ TOPIC_RULES = [
     (r"\bbands?\b|music|percussion|drum major|conductor|ceremon|\bdrill\b", "ceremonial and drill"),
     (r"physical (fitness|readiness)|holistic health|\bfitness\b", "physical fitness"),
     (r"russian|chinese|north korea|iranian|opposing force|threat|adversary", "threat and adversary"),
-    (r"munitions|field feeding|class i\b|water support", "sustainment"),
+    (r"munitions|field feeding|food service|class (i|vii)\b|water support|requisition|milstrip|intermodal", "sustainment"),
+    (r"recruiting|manpower|administration\b|community services", "personnel and support"),
+    (r"communication strategy", "information"),
+    (r"command center", "command and control"),
     (r"field sanitation", "medical"),
     (r"security cooperation", "joint and multinational"),
     (r"risk management|knowledge management|design methodology|report and message formats|regional support group", "command and control"),
@@ -91,7 +97,7 @@ TOPIC_RULES = [
     (r"\bpatriot|sentinel|an/tpy|\bthaad\b|avenger|stinger|counter-rocket", "air defense"),
     (r"\bpaladin|battlefield coordination|\bhimars|\bmlrs|fire direction|forward observer", "fires"),
     (r"banking|internal controls|ordering officer|emergency response program|pay agent|military history|write for release|band operations", "personnel and support"),
-    (r"crowd control|working dog|protective services|site exploitation|biometric", "protection and military police"),
+    (r"crowd control|working dog|protective services|site exploitation|biometric|embassy|\bsafety\b", "protection and military police"),
     (r"foot march", "small unit tactics"),
     (r"subterranean", "urban operations"),
     (r"obscuration|smoke", "CBRN"),
@@ -131,13 +137,13 @@ TOPIC_RULES = [
     (r"\bplatoon|squad|company|team\b|crew", "small unit tactics"),
     (r"\bcommand and control|mission command|command post|planning|orders|operations process|staff|military decision", "command and control"),
     (r"\bleader|leadership|counseling|profession|ethic|mentorship|talent", "leadership"),
-    (r"\btraining|instructor|physical readiness|drill|education", "training"),
+    (r"\btraining|instructor|physical readiness|drill|education|formal school", "training"),
     (r"\bpersonnel|human resources|legal|religious|chaplain|band|finance|postal|casualty operations|equal opportunity|sexual", "personnel and support"),
     (r"\boffense|offensive|attack|raid|ambush", "offensive operations"),
-    (r"\bdefense\b(?! support)|defensive|retrograde", "defensive operations"),
+    (r"(?<!air )(?<!missile )\bdefense\b(?! support)|defensive|retrograde", "defensive operations"),
     (r"\bjoint\b|multinational|unified action|interorganizational|allied", "joint and multinational"),
     (r"^operations$|multidomain|large-scale combat", "operations"),
-    (r"\bmaritime|naval|amphibious|littoral|expeditionary", "maritime and amphibious"),
+    (r"\bmaritime|naval|amphibi(ous|an)|littoral|expeditionary (strike|force|advanced base)", "maritime and amphibious"),
     (r"\bspace\b|satellite", "space"),
     (r"\bair power|air operations|\bair\b", "air operations"),
     (r"\bland power|land operations", "land operations"),
@@ -146,7 +152,7 @@ TOPIC_RULES = [
     (r"\bsurvival|evasion|recovery|personnel recovery|resist", "survival and personnel recovery"),
     (r"\bnavigation|map reading|terrain|geospatial|weather", "terrain and navigation"),
     (r"\bresilience|homeland|defence support|civil authorities|disaster", "homeland and resilience"),
-    (r"\bdeterrence|strategy|strategic|campaign", "strategy and campaigning"),
+    (r"\bdeterrence|(?<!communication )strategy|strategic|campaign", "strategy and campaigning"),
 ]
 
 
