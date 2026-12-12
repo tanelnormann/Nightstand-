@@ -53,7 +53,6 @@ def distribution(code):
     return m.group(1) if m else "unknown"
 
 
-UNCLASSIFIED = {"UNCLASSIFIED", "CUI", "FOUO"}
 OTHER_SERVICE = re.compile(r"\b(MCRP|MCWP|MCTP|NTTP|NTRP|AFTTP|AFMAN|CGTTP|USSOCOM)\b")
 MARKING = r"(U|C|S|TS|CUI|FOUO)(//?[A-Z ,]+)?"
 
@@ -121,14 +120,9 @@ def main(series, public_only=False):
             entries.append(entry)
             if n % 25 == 0:
                 print(f"  {s} {n}/{len(rows)}", flush=True)
-    # The hand-written seed entries for these manuals are replaced by verified ones.
-    # (Only dropped when the official list actually contains the replacement.)
-    seeds = {"us-army-fm-3-0-2022": "us-army-fm-3-0", "us-army-adp-6-0-2019": "us-army-adp-6-0",
-             "us-army-atp-3-21-8-2016": "us-army-atp-3-21-8", "us-army-fm-3-24-2014": "us-army-fm-3-24"}
-    new_ids = {e["id"] for e in entries}
-    print(f"skipped {len(skipped)}: {', '.join(skipped)}", flush=True)
-    upsert(entries, drop_ids=[old for old, new in seeds.items() if new in new_ids],
-           owns=lambda e: e["source_url"].startswith(BASE) and e["doctrine_level"] in LEVEL.values()
+    if skipped:
+        print(f"skipped {len(skipped)}: {', '.join(skipped)}", flush=True)
+    upsert(entries, owns=lambda e: e["source_url"].startswith(BASE) and e["doctrine_level"] in LEVEL.values()
            and e["designation"].split()[0] in series)
 
 

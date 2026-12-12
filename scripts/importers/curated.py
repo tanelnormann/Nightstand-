@@ -2,8 +2,9 @@
 """Hand-curated entries for sources that can't be scraped (jcs.mil blocks automated requests;
 Ukrainian material has no single index). Marine Corps doctrine comes from mcpel.py.
 
-Every entry here was found via web search on 2026-12-11; its source_url is the URL the search
-returned. Fields not confirmed by the source are left null / "unknown" rather than guessed.
+Every entry here was found via web search on 2026-12-11/12; its source_url is the URL the search
+returned. Fields not confirmed by a source are left null, "unknown" or "TO FILL IN" rather than
+guessed (the validator warns about each).
 
     python3 scripts/importers/curated.py
 """
@@ -11,10 +12,29 @@ returned. Fields not confirmed by the source are left null / "unknown" rather th
 from common import upsert
 
 US, UA = "United States", "Ukraine"
-MCPEL = "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/"
+TODO = "TO FILL IN"
 
 
 ENTRIES = [
+    # --- United States, outside the scraped indexes ---------------------------------------------
+    # jcs.mil refuses automated requests, so the source page and release status are unconfirmed.
+    {
+        "id": "us-joint-jp-3-0-2022",
+        "title": "Joint Campaigns and Operations",
+        "designation": "JP 3-0", "country": US, "branch": "Joint", "doctrine_level": "doctrine",
+        "topics": ["joint and multinational", "operations", "strategy and campaigning"], "language": "en",
+        "year": 2022, "distribution_statement": "unknown", "status": "current",
+        "source_url": TODO, "local_pdf": None,
+    },
+    # Superseded and no longer in the Army's index; a public copy is linked by copies.py.
+    {
+        "id": "us-army-fm-21-76-1992",
+        "title": "Survival",
+        "designation": "FM 21-76", "country": US, "branch": "Army", "doctrine_level": "training",
+        "topics": ["survival and personnel recovery", "terrain and navigation", "special environments"],
+        "language": "en", "year": 1992, "distribution_statement": "A", "status": "superseded",
+        "source_url": TODO, "local_pdf": None,
+    },
     # --- Ukraine -----------------------------------------------------------------------------
     # Official Ukrainian guideline (General Staff doctrine directorate). The English PDF is hosted
     # by the Estonian Defence Forces; whether the translation is an official Ukrainian release is
@@ -80,8 +100,5 @@ ENTRIES = [
     },
 ]
 
-# Seed entries replaced by the verified versions above.
-DROP = ["usmc-mcdp-1-1997"]
-
 if __name__ == "__main__":
-    upsert(ENTRIES, drop_ids=DROP)
+    upsert(ENTRIES)

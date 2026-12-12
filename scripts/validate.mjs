@@ -16,6 +16,10 @@ const DISTRIBUTION = new Set(["A", "B", "C", "D", "E", "F", "public-domain", "pu
 const STATUS = new Set(["current", "superseded", "withdrawn"]);
 const CLASSIFIED = new Set(["CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"]);
 const PLACEHOLDER = "TO FILL IN";
+const FIELDS = new Set(["id", "title", "designation", "country", "branch", "doctrine_level", "topics", "language",
+  "year", "distribution_statement", "status", "source_url", "pdf_url", "local_pdf", "also_published_as",
+  "classification", "copies"]);
+const isUrl = (v) => typeof v === "string" && /^https?:\/\/\S+$/.test(v);
 
 const errors = [];
 const warnings = [];
@@ -34,6 +38,7 @@ if (!Array.isArray(data)) {
 }
 
 const ids = new Set();
+const designations = new Map(); // designation or alias -> id of the entry that carries it
 const isStr = (v) => typeof v === "string" && v.trim() !== "";
 
 data.forEach((m, i) => {
@@ -42,6 +47,7 @@ data.forEach((m, i) => {
   const warn = (msg) => warnings.push(`${at}: ${msg}`);
 
   if (typeof m !== "object" || m === null || Array.isArray(m)) return err("must be an object");
+  for (const k of Object.keys(m)) if (!FIELDS.has(k)) warn(`unknown field "${k}" (typo?)`);
 
   // id
   if (!isStr(m.id)) err("id is required");
@@ -62,6 +68,7 @@ data.forEach((m, i) => {
   // topics
   if (!Array.isArray(m.topics) || m.topics.length === 0) err("topics must be a non-empty array");
   else if (!m.topics.every(isStr)) err("topics must contain only non-empty strings");
+  else if (new Set(m.topics).size !== m.topics.length) err("topics must not repeat");
 
   // year
   if (m.year !== null && !(Number.isInteger(m.year) && m.year >= 1800 && m.year <= 2100)) {
@@ -79,6 +86,13 @@ data.forEach((m, i) => {
   if (m.also_published_as !== undefined && !(Array.isArray(m.also_published_as) && m.also_published_as.every(isStr))) {
     err("also_published_as must be an array of non-empty strings");
   }
+  // One publication, one entry: a designation (or alias) may appear on one entry only. Numberless
+  // publications shelved under a publisher ("DCDC Handbook", "CALL") are exempt.
+  for (const d of [m.designation, ...(Array.isArray(m.also_published_as) ? m.also_published_as : [])]) {
+    if (!isStr(d) || !/\d/.test(d)) continue;
+    if (designations.has(d)) err(`designation "${d}" is also on ${designations.get(d)}: merge them or use also_published_as`);
+    else designations.set(d, m.id);
+  }
 
   // classification (optional): the record's security classification when it isn't UNCLASSIFIED.
   // Classified entries are title-only references and may never carry a local copy.
@@ -92,10 +106,10 @@ data.forEach((m, i) => {
 
   // source_url
   if (m.source_url === PLACEHOLDER) warn(`source_url is ${PLACEHOLDER}`);
-  else if (!isStr(m.source_url) || !/^https?:\/\//.test(m.source_url)) err("source_url must be an http(s) URL");
+  else if (!isUrl(m.source_url)) err("source_url must be an http(s) URL");
 
   // pdf_url (optional): the publisher's own PDF, openly downloadable (no login).
-  if (m.pdf_url !== undefined && m.pdf_url !== null && !(isStr(m.pdf_url) && /^https?:\/\//.test(m.pdf_url))) {
+  if (m.pdf_url !== undefined && m.pdf_url !== null && !isUrl(m.pdf_url)) {
     err("pdf_url must be an http(s) URL or null");
   }
   if (isStr(m.pdf_url) && /armypubs\.army\.mil/.test(m.pdf_url) && m.distribution_statement !== "A") {
@@ -104,7 +118,7 @@ data.forEach((m, i) => {
   // copies (optional): public copies on established archives, [{url, year}]. Never for classified entries.
   if (m.copies !== undefined) {
     const ok = Array.isArray(m.copies) && m.copies.every((c) =>
-      c && /^https?:\/\//.test(c.url ?? "") && (c.year === null || Number.isInteger(c.year)));
+      c && isUrl(c.url) && (c.year === null || Number.isInteger(c.year)));
     if (!ok) err("copies must be an array of {url: http(s) URL, year: integer or null}");
     if (CLASSIFIED.has(m.classification)) err("classified entries may not list copies");
   }

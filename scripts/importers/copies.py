@@ -12,10 +12,7 @@ designation exactly; web searches on a sample found nothing more on reputable ar
 Scribd and spam download pages, which are not linked).
 """
 
-import json
-from common import CATALOGUE
-
-CLASSIFIED = {"CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"}
+from common import CLASSIFIED, load, save
 
 COPIES = {
     # Older editions on FAS, linked from its own index page.
@@ -35,7 +32,7 @@ COPIES = {
 
 
 def main():
-    data = json.loads(CATALOGUE.read_text(encoding="utf-8"))
+    data = load()
     by_id = {e["id"]: e for e in data}
     for id_, copies in COPIES.items():
         e = by_id.get(id_)
@@ -46,7 +43,7 @@ def main():
             print(f"skipped {id_}: classified")
             continue
         e["copies"] = copies
-    CATALOGUE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    save(data)
     print(f"copies on {sum('copies' in e for e in data)} entries")
 
 

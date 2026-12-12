@@ -164,7 +164,7 @@ def main():
             e["id"] += "-" + slug(e["title"])[:40]
         seen.add(e["id"])
         entries.append(e)
-    upsert(entries, drop_ids=["nato-ajp-01-f", "uk-army-land-operations-2017"])
+    upsert(entries)
 
 
 if __name__ == "__main__":

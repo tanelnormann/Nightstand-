@@ -23,7 +23,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import CATALOGUE, title_case, topics_for, upsert
+from common import load, save, title_case, topics_for, upsert
 
 DATA = Path(__file__).parent / "data" / "mcpel-doctrine.json"
 LEVEL = {"MCDP": "fundamental", "MCWP": "doctrine", "MCTP": "tactics/techniques", "MCRP": "reference"}
@@ -101,7 +101,8 @@ TOPICS = {
 def parse(path):
     page = Path(path).read_text(encoding="utf-8", errors="replace")
     rows = []
-    for url, _type, des, title, status in ROW.findall(page):
+    # MCPEL puts the designation in "list-title" and the title in "cat".
+    for url, _kind, des, title, status in ROW.findall(page):
         des = html.unescape(des).strip()
         if re.match(r"MC[DWTR]P\b", des):
             rows.append({"designation": des, "title": html.unescape(title).strip(),
@@ -121,7 +122,7 @@ def main(path=None):
                                     "publications": rows}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     rows = json.loads(DATA.read_text(encoding="utf-8"))["publications"]
 
-    catalogue = json.loads(CATALOGUE.read_text(encoding="utf-8"))
+    catalogue = load()
     army = {e["designation"]: e for e in catalogue if e["branch"] == "Army"}
     aliases = {a for e in catalogue for a in e.get("also_published_as", [])}
 
@@ -154,7 +155,7 @@ def main(path=None):
         if designation in ALIASES:
             entries[-1]["also_published_as"] = ALIASES[designation]
     # Save the Army entries' added designations, then insert the Marine Corps entries.
-    CATALOGUE.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    save(catalogue)
     print(f"{len(rows)} listed: {len(entries)} entries, {merged} added to Army entries, "
           f"skipped (title cut short) {', '.join(skipped) or 'none'}")
     upsert(entries, owns=lambda e: e["branch"] == "Marine Corps" and e["id"].startswith("usmc-"))

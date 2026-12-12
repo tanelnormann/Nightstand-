@@ -4,10 +4,11 @@ A searchable, filterable catalogue of military manuals and doctrine publications
 
 - **Search**:
   - Typing a publication number finds it exactly: `ATP 3-21.8`, `fm30`, or just `3-21.8`. Other-service numbers work too, e.g. `MCRP 3-31.3`.
-  - Other searches match each word separately, in any order, with typo tolerance, powered by [Fuse.js](https://fusejs.io) (bundled in `vendor/`).
-  - Common words map to doctrine wording, e.g. "drone" finds "unmanned aircraft".
+  - A series name alone lists the series in number order: `mcdp`, `jdp`, `tc`, `call`.
+  - Other searches match each word separately, in any order, powered by [Fuse.js](https://fusejs.io) (bundled in `vendor/`). Words of five letters or more tolerate typos; shorter ones (`nato`, `cbrn`, `uk`) match as typed, because fuzzy matching on them mostly finds noise.
+  - Common words map to doctrine wording, e.g. "drone" finds "unmanned aircraft", "eod" finds "explosive ordnance".
   - Press `/` to jump to the search box and Escape to clear it.
-- **Filters and sorting**: country, branch, level, topic and status; sort by number or year. Results load 50 at a time. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
+- **Filters and sorting**: country, branch, level, topic, status and language (a filter only appears when it has more than one value); sort by number or year. Results load 50 at a time. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
 - **Shareable URLs**: the current search and filters are kept in the address bar, e.g. `?q=infantry&country=United+States`.
 - **Hosting rule**: a PDF is only hosted on this site if the document is Distribution A or public domain. Everything else links to its original source. Both `scripts/validate.mjs` and the UI enforce this.
 
@@ -23,7 +24,7 @@ Then open <http://localhost:8000>.
 
 ## Adding a manual
 
-Add an object to `catalogue.json`:
+Add the entry to `ENTRIES` in `scripts/importers/curated.py` and run it (`python3 scripts/importers/curated.py`). Editing `catalogue.json` directly works too, but then the entry exists nowhere else, and a rebuild from the importers loses it. An entry looks like this:
 
 ```json
 {
@@ -48,7 +49,7 @@ Add an object to `catalogue.json`:
 | `title`, `designation`, `country`, `branch` | Non-empty strings. Use the same spelling every time, or the filters will show duplicate values. |
 | `doctrine_level` | Free text. Suggested values: `fundamental`, `doctrine`, `tactics/techniques`, `technical`, `training`. |
 | `topics` | Non-empty array of lowercase strings. |
-| `language` | ISO 639 code (`en`, `et`, `de`, …). The UI shows the language name. |
+| `language` | ISO 639 code (`en`, `et`, `de`, …). The language filter shows the language name. |
 | `year` | Integer or `null`. |
 | `distribution_statement` | One of `A` `B` `C` `D` `E` `F` `public-domain` `public-release` `restricted` `unknown`. Use `public-release` for documents officially published to the public that aren't public domain, e.g. Crown-copyright UK doctrine. |
 | `also_published_as` | Optional list of the same publication's designations in other services, e.g. `["MCRP 3-31.3", "NTTP 3-01.42"]`. Searchable. |
@@ -65,7 +66,7 @@ Then check your changes:
 node scripts/validate.mjs
 ```
 
-Errors make it exit non-zero, and the deploy workflow refuses to publish until they're fixed. Placeholder values (`TO FILL IN`) and `unknown` distribution are reported as warnings only.
+Errors make it exit non-zero, and the deploy workflow refuses to publish until they're fixed. Besides the field rules above, it rejects a designation (or `also_published_as` number) that appears on two entries: one publication, one entry. Placeholder values (`TO FILL IN`), `unknown` distribution and unrecognised field names (likely typos) are reported as warnings only.
 
 ### On distribution statements
 
@@ -76,7 +77,7 @@ Errors make it exit non-zero, and the deploy workflow refuses to publish until t
 
 ## Importers
 
-Most entries come from official sources through scripts in `scripts/importers/` (Python 3, standard library only). Each script inserts or updates entries by `id` and never deletes entries it didn't create, so hand-written entries survive a re-run. Downloaded pages are cached in `.cache/`; delete that folder to refresh.
+Most entries come from official sources through scripts in `scripts/importers/` (Python 3, standard library only). Each script inserts or updates entries by `id` and never deletes entries it didn't create. Running them in the order below on an empty catalogue (`[]`) rebuilds `catalogue.json` exactly. The scripts identify themselves as `nightstand-catalogue-importer` and don't imitate a browser. Downloaded pages are cached in `.cache/`; delete that folder to refresh.
 
 | Script | Source | What it imports |
 |---|---|---|
@@ -84,7 +85,7 @@ Most entries come from official sources through scripts in `scripts/importers/` 
 | `govuk.py` | [GOV.UK](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp) content API | UK JDPs, JDNs and joint concept notes, the UK editions of NATO AJPs, the law of armed conflict manuals (JSP 383, JSP 381) and the doctrine centre's handbooks (wargaming, red teaming). |
 | `copies.py` | FAS and the Internet Archive, checked by hand | Links to public copies for entries without an open official PDF. Run it last; the other importers keep existing `copies` when they update an entry. |
 | `mcpel.py` | [Marine Corps Publications Electronic Library](https://www.marines.mil/News/Publications/MCPEL/), from a saved copy of its listing page | All current MCDP, MCWP, MCTP and MCRP. marines.mil refuses automated requests, so save https://www.marines.mil/News/Publications/MCPEL/PageSize/5000/ in a browser ("Webpage, HTML only") and pass the file: `python3 scripts/importers/mcpel.py MCPEL.html`. The doctrine rows are kept in `scripts/importers/data/mcpel-doctrine.json`. Multi-service manuals the Army already lists get the Marine Corps number added to the Army entry instead. The listing has no dates, so most years are blank. |
-| `curated.py` | Web search, by hand | Ukrainian and Ukraine-related publications, including official US Army lessons from the war. jcs.mil blocks automated requests and Ukrainian material has no single index, so these are maintained by hand. |
+| `curated.py` | Web search, by hand | Ukrainian and Ukraine-related publications, including official US Army lessons from the war, plus JP 3-0 and the superseded FM 21-76. jcs.mil blocks automated requests and Ukrainian material has no single index, so these are maintained by hand. |
 
 ```bash
 python3 scripts/importers/armypubs.py   # takes ~5 min the first time (one request per publication)
@@ -114,11 +115,12 @@ Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in 
 
 ```
 index.html               page shell
-css/style.css            styles (light and dark)
+css/style.css            styles
 js/app.js                search, filters, rendering, URL state
 catalogue.json           the data
 pdfs/                    re-hosted PDFs (Distribution A / public domain only)
 scripts/validate.mjs     data validator (Node 18+, no dependencies)
+scripts/importers/       importers that build catalogue.json (Python 3, standard library only)
 vendor/fuse/             Fuse.js 7.5.0, full build (Apache-2.0)
 vendor/fonts/            Archivo and Big Shoulders Stencil variable fonts, Latin subsets (SIL Open Font License)
 .github/workflows/       validate and deploy
@@ -126,11 +128,11 @@ vendor/fonts/            Archivo and Big Shoulders Stencil variable fonts, Latin
 
 ## Status of the data
 
-Entries from the importers carry official source links and metadata. Two original seed entries, entered from memory, remain: FM 21-76 (superseded in 2002) and JP 3-0. Their `source_url` is still `TO FILL IN` until someone checks them.
+Entries from the importers carry official source links and metadata. Two entries from the original seed, now kept in `curated.py`, are unverified: FM 21-76 (superseded in 2002) and JP 3-0. Their `source_url` is `TO FILL IN` until someone checks them.
 
 ## Possible next steps
 
 - Full-text search inside the PDFs: extract the text at build time into a search index (e.g. Pagefind or a pre-built Fuse index).
-- More filters (doctrine level, year range, superseded/current status).
+- A year-range filter.
 - A `superseded_by` field to link old manuals to their replacements.
 - Import from a spreadsheet: a script that turns a CSV into `catalogue.json`, for bulk entry.

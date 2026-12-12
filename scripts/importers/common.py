@@ -1,27 +1,30 @@
 """Shared helpers for the catalogue importers (stdlib only)."""
 
 import json
-import os
 import re
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALOGUE = ROOT / "catalogue.json"
 CACHE = ROOT / ".cache"
-USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) catalogue-research"
+# Says what it is; no browser impersonation.
+USER_AGENT = "nightstand-catalogue-importer/1.0 (python-urllib)"
+CLASSIFIED = {"CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"}
 
 SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "into", "of", "on", "or", "the", "to", "with", "within", "vs"}
 ACRONYMS = {
-    "ABCT", "ADA", "AMD", "AO", "ARNG", "ARSOF", "BCT", "C2", "CA", "CASEVAC", "CBRN", "CEMA", "CI", "COIN", "CSS",
-    "DOD", "DSCA", "EOD", "EW", "FA", "GEOINT", "HQ", "HUMINT", "IBCT", "IED", "IO", "ISR", "JTF", "LNO", "MASINT",
-    "MEDEVAC", "MDMP", "MISO", "MP", "NATO", "NCO", "OPSEC", "OSINT", "PSYOP", "SBCT", "SFAB", "SIGINT", "SOF",
-    "SOP", "STB", "TTP", "UAS", "UK", "US", "U.S.", "UXO", "WMD", "NBC", "POL", "AI", "PNT", "SHORAD", "UGS",
-    "C-UAS", "IAMD", "BMD", "MCRP", "MCWP", "MCTP", "MCDP", "NTTP", "AFTTP", "CGTTP", "TTP", "JP", "FM", "ATP",
-    "ADP", "TC", "AR", "DA", "NF", "S//NF", "U", "FOO", "PA", "MTTP", "JTAC", "CAS", "SOP", "IPB", "AO", "JFLCC", "MI", "DCGS-A", "ROE", "CMO", "FHP", "HN", "MOS", "GPS", "IW", "MP", "RF",
-    "II", "III", "IV", "NTRP", "AFMAN", "USA", "FVEY", "USSOCOM", "CERFP", "HRF", "REL", "TS", "CUI", "FOUO",
-    "SEAD", "J-SEAD", "MAGTF", "MOUT", "OE", "UAV", "MLRS", "HIMARS", "JADC2", "LSCO", "OPFOR",
+    "ABCT", "ADA", "AMD", "AO", "ARNG", "ARSOF", "BCT", "C2", "CA", "CASEVAC", "CBRN", "CEMA", "CI", "COIN",
+    "CSS", "DOD", "DSCA", "EOD", "EW", "FA", "GEOINT", "HQ", "HUMINT", "IBCT", "IED", "IO", "ISR", "JTF",
+    "LNO", "MASINT", "MEDEVAC", "MDMP", "MISO", "MP", "NATO", "NCO", "OPSEC", "OSINT", "PSYOP", "SBCT",
+    "SFAB", "SIGINT", "SOF", "SOP", "STB", "TTP", "UAS", "UK", "US", "U.S.", "UXO", "WMD", "NBC", "POL", "AI",
+    "PNT", "SHORAD", "UGS", "C-UAS", "IAMD", "BMD", "MCRP", "MCWP", "MCTP", "MCDP", "NTTP", "AFTTP", "CGTTP",
+    "JP", "FM", "ATP", "ADP", "TC", "AR", "DA", "NF", "S//NF", "U", "FOO", "PA", "MTTP", "JTAC", "CAS", "IPB",
+    "JFLCC", "MI", "DCGS-A", "ROE", "CMO", "FHP", "HN", "MOS", "GPS", "IW", "RF", "II", "III", "IV", "NTRP",
+    "AFMAN", "USA", "FVEY", "USSOCOM", "CERFP", "HRF", "REL", "TS", "CUI", "FOUO", "SEAD", "J-SEAD", "MAGTF",
+    "MOUT", "OE", "UAV", "MLRS", "HIMARS", "JADC2", "LSCO", "OPFOR",
 }
 
 
@@ -37,10 +40,13 @@ def fetch(url, cache_name=None, delay=0.7):
             with urllib.request.urlopen(req, timeout=60) as r:
                 body = r.read().decode("utf-8", errors="replace")
             break
-        except Exception:
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == 3:  # 4xx won't change on retry
+                raise
+        except (urllib.error.URLError, TimeoutError):
             if attempt == 3:
                 raise
-            time.sleep(2 ** attempt)
+        time.sleep(2 ** attempt)
     if cache_name:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(body, encoding="utf-8")
@@ -76,7 +82,6 @@ TOPIC_RULES = [
     (r"russian|chinese|north korea|iranian|opposing force|threat|adversary", "threat and adversary"),
     (r"munitions|field feeding|class i\b|water support", "sustainment"),
     (r"field sanitation", "medical"),
-    (r"law of (land )?(war|armed conflict)", "personnel and support"),
     (r"security cooperation", "joint and multinational"),
     (r"risk management|knowledge management|design methodology|report and message formats|regional support group", "command and control"),
     (r"operational terms", "doctrine and terminology"),
@@ -158,13 +163,21 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def load():
+    return json.loads(CATALOGUE.read_text(encoding="utf-8"))
+
+
+def save(data):
+    CATALOGUE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def upsert(entries, drop_ids=(), owns=None):
     """Insert or replace entries by id in catalogue.json.
 
     Other entries are kept, except ids in drop_ids and, if `owns` is given, entries the importer
     owns (owns(entry) is true) that it did not produce this time, e.g. publications that left the
     source or are now filtered out."""
-    data = json.loads(CATALOGUE.read_text(encoding="utf-8"))
+    data = load()
     new_ids = {e["id"] for e in entries}
     removed = [e["id"] for e in data if owns and owns(e) and e["id"] not in new_ids]
     if removed:
@@ -183,5 +196,5 @@ def upsert(entries, drop_ids=(), owns=None):
             added += 1
         by_id[e["id"]] = e
     out = sorted(by_id.values(), key=lambda e: (e["country"], e["branch"], e["id"]))
-    CATALOGUE.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    save(out)
     print(f"catalogue.json: {added} added, {updated} updated, {len(out)} total", flush=True)

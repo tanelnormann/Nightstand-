@@ -7,6 +7,7 @@ const FACETS = [
   ["doctrine_level", "Level"],
   ["topics", "Topic"],
   ["status", "Status"],
+  ["language", "Language"], // hidden while every entry has the same language
 ];
 const FACET_PREVIEW = 8; // values shown per facet before "Show all"
 const PAGE = 50; // results rendered per page
@@ -24,6 +25,7 @@ const FUSE_OPTIONS = {
     { name: "also_published_as", weight: 2 },
     { name: "title", weight: 2 },
     { name: "topics", weight: 1 },
+    { name: "country", weight: 0.5 },
     { name: "_series", weight: 0.5 },
   ],
   useExtendedSearch: true,
@@ -58,7 +60,8 @@ const SERIES = {
   CALL: "Center for Army Lessons Learned",
   USAWC: "US Army War College",
 };
-const seriesOf = (designation) => SERIES[designation.match(/^[A-Z]+/)?.[0]] ?? null;
+const prefixOf = (designation) => designation.match(/^[A-Za-z]+/)?.[0].toUpperCase() ?? "";
+const seriesOf = (designation) => SERIES[prefixOf(designation)] ?? null;
 
 // Everyday words -> the wording doctrine titles actually use.
 const SYNONYMS = {
@@ -66,16 +69,25 @@ const SYNONYMS = {
   "counter-drone": "counter-unmanned",
   coin: "counterinsurgency", ied: "explosive", ieds: "explosive", nbc: "cbrn",
   logistics: "sustainment", medic: "medical", tank: "armor", tanks: "armor", armour: "armor",
-  defence: "defense", manoeuvre: "maneuver",
+  defence: "defense", manoeuvre: "maneuver", uk: "kingdom",
+  eod: "explosive ordnance", mdmp: "planning orders", // all words must match
 };
+// Words this short match as typed: fuzzily, "nato" would also find "nation" and "eod" "rod".
+const EXACT_WORD = 4;
 
 const $ = (sel) => document.querySelector(sel);
 const compact = (s) => s.toLowerCase().replace(/[\s.\-\/_()]/g, "");
 const strict = (s) => s.toLowerCase().replace(/\s+/g, "");
 const isHttp = (u) => typeof u === "string" && /^https?:\/\//.test(u);
 const plural = (n, word) => `${n.toLocaleString("en")} ${word}${n === 1 ? "" : "s"}`;
-const label = (field, v) => (field === "doctrine_level" ? LEVEL_LABEL[v] ?? v : field === "status" ? cap(v) : v);
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const languageName = new Intl.DisplayNames(["en"], { type: "language" });
+const label = (field, v) => {
+  if (field === "doctrine_level") return LEVEL_LABEL[v] ?? v;
+  if (field === "status") return cap(v);
+  if (field === "language") { try { return languageName.of(v); } catch { return v; } }
+  return v;
+};
 const valuesOf = (entry, field) => {
   const v = field === "status" ? entry.status ?? "current" : entry[field];
   return Array.isArray(v) ? v : v == null || v === "" ? [] : [v];
@@ -113,9 +125,11 @@ function writeUrl() {
 }
 
 // ---------- search ----------
+// Returns { items, exact }: exact is true when the query was read as a designation or a series,
+// so the caller knows the result isn't a fuzzy guess.
 function searchHits(list = entries, index = fuse) {
   const q = state.q.trim();
-  if (!q) return [...list].sort(byNumber);
+  if (!q) return { items: [...list].sort(byNumber), exact: false };
 
   // Designation-like queries match the number exactly:
   //   with letters ("atp 3-21.8", "fm30", "JDN 1/23", "mcrp 3-31.3") by prefix,
@@ -125,34 +139,35 @@ function searchHits(list = entries, index = fuse) {
   const cq = compact(q);
   if (/\d/.test(cq) && /^[a-z]{0,8}\d[\d.a-z]*$/.test(cq)) {
     const lettered = /^[a-z]/.test(cq);
-    const sq = strict(q);
-    for (const [form, query] of [["_strict", sq], ["_codes", cq]]) {
+    for (const [form, query] of [["_strict", strict(q)], ["_codes", cq]]) {
       const hit = (code) => (lettered ? code.startsWith(query) : code.replace(/^[a-z]+/, "").startsWith(query));
-      const exact = list
+      const items = list
         .filter((e) => e[form].some(hit))
         .sort((a, b) => a._designation_compact.length - b._designation_compact.length || byNumber(a, b));
-      if (exact.length) return Object.assign(exact, { exact: true });
+      if (items.length) return { items, exact: true };
     }
   }
 
-  // A series name alone ("mcdp", "jdp", "atp") lists that series in number order.
-  if (/^[a-z]{2,6}$/.test(cq)) {
-    const re = new RegExp(`^${cq}[-\\d]`);
-    const own = (e) => (re.test(e._strict[0]) ? 0 : 1); // the series' own numbers before co-published ones
-    const series = list.filter((e) => e._strict.some((code) => re.test(code))).sort((a, b) => own(a) - own(b) || byNumber(a, b));
-    if (series.length) return Object.assign(series, { exact: true });
+  // A series name alone ("mcdp", "jdp", "call") lists that series in number order, the series'
+  // own publications before ones it co-publishes.
+  const prefix = q.toUpperCase();
+  if (SERIES[prefix]) {
+    const own = (e) => (e._prefixes[0] === prefix ? 0 : 1);
+    const items = list.filter((e) => e._prefixes.includes(prefix)).sort((a, b) => own(a) - own(b) || byNumber(a, b));
+    if (items.length) return { items, exact: true };
   }
 
-  // Otherwise every word must fuzzy-match somewhere, in any order. Characters with special
-  // meaning in Fuse's extended syntax are stripped.
+  // Otherwise every word must match somewhere, in any order: short words as typed, longer ones
+  // fuzzily. Characters with special meaning in Fuse's extended syntax are stripped.
   const words = q
     .toLowerCase()
     .replace(/["'^!=$|]/g, " ")
     .split(/\s+/)
     .filter(Boolean)
-    .map((w) => SYNONYMS[w] ?? w);
-  if (!words.length) return [];
-  return index.search(words.join(" ")).map((r) => r.item);
+    .flatMap((w) => (SYNONYMS[w] ?? w).split(" "))
+    .map((w) => (w.length <= EXACT_WORD ? `'${w}` : w));
+  if (!words.length) return { items: [], exact: false };
+  return { items: index.search(words.join(" ")).map((r) => r.item), exact: false };
 }
 
 function sorted(list) {
@@ -241,12 +256,15 @@ function renderFacets(hits) {
   }
 }
 
-function marking(dist) {
+function marking(m) {
+  const dist = m.distribution_statement;
   if (dist === "A") return "Distribution A";
   if (dist === "public-domain") return "Public domain";
   if (dist === "public-release") return "Public release";
-  if (dist === "restricted") return "Restricted";
-  if (RESTRICTED.has(dist)) return `Distribution ${dist}, restricted`;
+  // Controlled unclassified (CUI, or FOUO before it) is worth saying: it's why there's no copy.
+  const control = m.classification && !CLASSIFIED.has(m.classification) ? `, ${m.classification}` : "";
+  if (dist === "restricted") return `Restricted${control}`;
+  if (RESTRICTED.has(dist)) return `Distribution ${dist}, restricted${control}`;
   return "Distribution not confirmed";
 }
 
@@ -289,7 +307,7 @@ function renderEntry(m) {
     }, t)));
   }
 
-  const access = el("div", { class: "access" }, el("span", { class: "marking" }, marking(m.distribution_statement)));
+  const access = el("div", { class: "access" }, el("span", { class: "marking" }, marking(m)));
   if (m.status && m.status !== "current") access.append(el("span", { class: "lifecycle" }, cap(m.status)));
   const pdf = pdfLink(m);
   if (pdf) access.append(pdf);
@@ -305,7 +323,7 @@ function renderEntry(m) {
   if (copies) access.append(copies);
   else if (!pdf && RESTRICTED.has(m.distribution_statement)) access.append(el("span", { class: "missing" }, "No public PDF"));
   // Re-hosted copies are only linked for public-release documents, whatever the data says.
-  if (m.local_pdf && REHOSTABLE.has(m.distribution_statement)) {
+  if (typeof m.local_pdf === "string" && /^pdfs\/[^:]+\.pdf$/i.test(m.local_pdf) && REHOSTABLE.has(m.distribution_statement)) {
     access.append(el("a", { href: m.local_pdf }, "Download PDF"));
   }
 
@@ -319,10 +337,16 @@ function renderEntry(m) {
     access);
 }
 
-function renderEmpty() {
+const activeFilters = () => FACETS.reduce((n, [f]) => n + state.selected[f].size, 0);
+
+function renderEmpty(classifiedMatches) {
   const box = $("#empty");
+  if (classifiedMatches) {
+    box.replaceChildren(el("p", {}, "No unclassified publications match. The classified list below has the match."));
+    return;
+  }
   const q = state.q.trim();
-  const active = FACETS.reduce((n, [f]) => n + state.selected[f].size, 0);
+  const active = activeFilters();
   box.replaceChildren(
     el("p", {}, q ? `Nothing matches “${q}”${active ? " with these filters" : ""}.` : "Nothing matches these filters."),
     el("p", {}, q ? "Check the spelling, search for the number alone (for example 3-21.8), or use fewer words." : "Remove a filter to widen the results."),
@@ -377,30 +401,27 @@ function renderClassified(list) {
 
 function update() {
   writeUrl();
-  let hits = searchHits();
-  const classifiedHits = searchHits(classified, fuseClassified);
+  const main = searchHits();
+  const secret = searchHits(classified, fuseClassified);
   // A number that matches exactly in the classified list shouldn't fall back to fuzzy matches here.
-  if (classifiedHits.exact && !hits.exact) hits = [];
+  const hits = secret.exact && !main.exact ? [] : main.items;
   const results = sorted(hits.filter((e) => passes(e)));
+  const classifiedShown = secret.items.filter((e) => passes(e));
   renderFacets(hits);
 
   const page = results.slice(0, state.shown);
   $("#results").replaceChildren(...page.map(renderEntry));
   $("#empty").hidden = results.length > 0;
-  if (!results.length) renderEmpty();
+  if (!results.length) renderEmpty(classifiedShown.length);
 
   const more = $("#more");
   const left = results.length - page.length;
   more.hidden = left <= 0;
   more.textContent = `Show ${Math.min(left, PAGE)} more (${left.toLocaleString("en")} left)`;
 
-  const classifiedShown = classifiedHits.filter((e) => passes(e));
   renderClassified(classifiedShown);
-  if (!results.length && classifiedShown.length) {
-    $("#empty").replaceChildren(el("p", {}, "No unclassified publications match. The classified list below has the match."));
-  }
 
-  const active = FACETS.reduce((n, [f]) => n + state.selected[f].size, 0);
+  const active = activeFilters();
   const q = state.q.trim();
   const status = $("#status");
   status.replaceChildren();
@@ -434,7 +455,7 @@ function describeHoldings() {
   const named = countries.map((c) => (c === "NATO" ? c : `the ${c}`).replace("the Ukraine", "Ukraine"));
   const list = named.length > 1 ? `${named.slice(0, -1).join(", ")} and ${named.at(-1)}` : named[0];
   $("#holdings").textContent =
-    `${plural(entries.length, "publication")} from ${list}, each linked to its official source.` +
+    `${plural(entries.length, "publication")} from ${list}, linked to official sources.` +
     (classified.length ? ` Titles of ${classified.length} classified publications from the Army's public index are listed separately.` : "");
 }
 
@@ -455,9 +476,11 @@ async function init() {
   entries = entries.filter((e) => !CLASSIFIED.has(e.classification));
   for (const e of [...entries, ...classified]) {
     e._designation_compact = compact(e.designation);
-    e._series = [e.designation, ...(e.also_published_as ?? [])].map(seriesOf).filter(Boolean);
-    e._codes = [e.designation, ...(e.also_published_as ?? [])].map(compact);
-    e._strict = [e.designation, ...(e.also_published_as ?? [])].map(strict);
+    const all = [e.designation, ...(e.also_published_as ?? [])];
+    e._prefixes = all.map(prefixOf);
+    e._series = all.map(seriesOf).filter(Boolean);
+    e._codes = all.map(compact);
+    e._strict = all.map(strict);
   }
   fuse = new Fuse(entries, FUSE_OPTIONS);
   fuseClassified = new Fuse(classified, FUSE_OPTIONS);
@@ -466,14 +489,14 @@ async function init() {
   const q = $("#q");
   q.value = state.q;
   let t;
-  q.addEventListener("input", () => {
-    clearTimeout(t);
-    t = setTimeout(() => { state.q = q.value; state.shown = PAGE; update(); }, 120);
-  });
+  const search = () => { clearTimeout(t); state.q = q.value; state.shown = PAGE; update(); };
+  q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(search, 120); });
   q.addEventListener("keydown", (ev) => {
-    if (ev.key === "Escape" && q.value) { q.value = ""; state.q = ""; update(); }
-    if (ev.key === "Enter") $("#results").focus();
+    if (ev.key === "Escape" && q.value) { q.value = ""; search(); }
+    // Enter runs the search now (not after the typing pause) and moves to the results.
+    if (ev.key === "Enter") { ev.preventDefault(); search(); $("#results").focus(); }
   });
+  $("form.search").addEventListener("submit", (ev) => ev.preventDefault());
   // "/" jumps to the search box from anywhere that isn't a text field.
   document.addEventListener("keydown", (ev) => {
     if (ev.key !== "/" || ev.metaKey || ev.ctrlKey || ev.altKey) return;

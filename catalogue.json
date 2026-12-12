@@ -7655,16 +7655,16 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "survival",
-      "fieldcraft",
-      "navigation"
+      "survival and personnel recovery",
+      "terrain and navigation",
+      "special environments"
     ],
     "language": "en",
     "year": 1992,
     "distribution_statement": "A",
+    "status": "superseded",
     "source_url": "TO FILL IN",
     "local_pdf": null,
-    "status": "superseded",
     "copies": [
       {
         "url": "https://archive.org/details/MCRP_3-02F_FM_21-76_Survival",
@@ -8521,8 +8521,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
-      "law of armed conflict",
-      "personnel and support"
+      "law of armed conflict"
     ],
     "language": "en",
     "year": 2019,
@@ -12701,13 +12700,14 @@
     "branch": "Joint",
     "doctrine_level": "doctrine",
     "topics": [
-      "joint operations",
-      "campaigning",
-      "operations"
+      "joint and multinational",
+      "operations",
+      "strategy and campaigning"
     ],
     "language": "en",
     "year": 2022,
     "distribution_statement": "unknown",
+    "status": "current",
     "source_url": "TO FILL IN",
     "local_pdf": null
   },
