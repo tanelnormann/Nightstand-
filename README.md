@@ -123,10 +123,8 @@ The browser tests serve the folder with `python3 -m http.server` themselves. The
 
 `.github/workflows/refresh.yml` runs every Monday at 04:17 UTC, and on demand from the **Actions** tab (**Weekly refresh → Run workflow**). It has two jobs:
 
-- **refresh** re-runs `scripts/refresh.sh` against the live sources. If `catalogue.json` changed, it opens a pull request from the `refresh/weekly` branch, or updates the one already open, with a summary of what changed: added and removed publications, new years (usually a new edition), and other field changes (`scripts/diff_catalogue.py`). Merging deploys the site; closing skips that week. The Marine Corps data isn't refreshed, because marines.mil refuses automated requests: save the listing page again now and then (see `mcpel.py` above).
+- **refresh** re-runs `scripts/refresh.sh` against the live sources. If `catalogue.json` changed and validation passed, it commits the new catalogue straight to `main` and starts the deploy, which runs the tests first. The commit message lists what changed: added and removed publications, new years (usually a new edition), and other field changes (`scripts/diff_catalogue.py`); `git log catalogue.json` is the history of every refresh. If a source looks blocked or broken, the importers stop before writing anything, so nothing is committed. The Marine Corps data isn't refreshed, because marines.mil refuses automated requests: save the listing page again now and then (see `mcpel.py` above).
 - **links** checks every source page, publisher PDF and public copy (`scripts/check_links.py`). It fails, and GitHub emails you, when a link is gone (404/410, or an HTML page where a PDF should be) or now redirects to a login. Answers that usually mean bot blocking or a passing outage (403, 5xx, timeouts) are listed in the run summary without failing it. marines.mil and jcs.mil are skipped.
-
-One-time setup: in **Settings → Actions → General → Workflow permissions**, tick **Allow GitHub Actions to create and approve pull requests**. Without it the job pushes the branch and stops with a link to open the pull request by hand. Pull requests opened by the workflow don't trigger the validation workflow (a GitHub rule), but the refresh job has already validated the catalogue before opening it.
 
 ## Deploying to GitHub Pages
 
