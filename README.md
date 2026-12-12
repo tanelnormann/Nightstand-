@@ -109,7 +109,7 @@ Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in 
 
 1. Push this repository to GitHub.
 2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-3. Every push to `main` runs `.github/workflows/pages.yml`, which validates the catalogue and then deploys. Pull requests are validated but not deployed.
+3. Every push to `main` runs `.github/workflows/pages.yml`, which validates the catalogue and then deploys only the files the page loads (`index.html`, `catalogue.json`, `css/`, `js/`, `vendor/`, `pdfs/`). Pull requests are validated but not deployed.
 
 ## Project layout
 
