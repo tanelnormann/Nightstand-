@@ -102,7 +102,7 @@ ENTRIES = [
         "pdf_url": None, "local_pdf": None,
     },
     # --- Latvia: PDFs on the National Armed Forces site (mil.lv), read 2026-12-12 -----------------
-    # No series numbers, so both are shelved under the site's owner, the NBS (National Armed Forces).
+    # No series number, so it's shelved under the site's owner, the NBS (National Armed Forces).
     # Written by Vitālijs Rakstiņš with civil initiatives and the Latvian Hunters' Association, for
     # citizens who won't serve; it points would-be resisters to the National Guard (Zemessardze).
     # No date in the text; the year is the PDF's creation date.
@@ -114,17 +114,6 @@ ENTRIES = [
         "language": "lv", "year": 2026, "distribution_statement": "public-release", "status": "current",
         "source_url": "https://www.mil.lv/sites/mil/files/document/Preto%C5%A1an%C4%81s%20rokasgr%C4%81mata_.pdf",
         "pdf_url": "https://www.mil.lv/sites/mil/files/document/Preto%C5%A1an%C4%81s%20rokasgr%C4%81mata_.pdf",
-        "local_pdf": None,
-    },
-    # Title page: "Kapelāna rokasgrāmata, NBS Kapelānu dienests, Rīga, 2012" (the file name says 2011).
-    {
-        "id": "lv-nbs-kapelana-rokasgramata-2012",
-        "title": "Chaplain's Handbook (Kapelāna rokasgrāmata)",
-        "designation": "NBS", "country": "Latvia", "branch": "Joint",
-        "doctrine_level": "reference", "topics": ["personnel and support"],
-        "language": "lv", "year": 2012, "distribution_statement": "public-release", "status": "current",
-        "source_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
-        "pdf_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
         "local_pdf": None,
     },
 ]

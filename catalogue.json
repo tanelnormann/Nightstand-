@@ -802,24 +802,6 @@
     "local_pdf": null
   },
   {
-    "id": "lv-nbs-kapelana-rokasgramata-2012",
-    "title": "Chaplain's Handbook (Kapelāna rokasgrāmata)",
-    "designation": "NBS",
-    "country": "Latvia",
-    "branch": "Joint",
-    "doctrine_level": "reference",
-    "topics": [
-      "personnel and support"
-    ],
-    "language": "lv",
-    "year": 2012,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
-    "pdf_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "lv-pretosanas-rokasgramata-2",
     "title": "Resistance Handbook 2.0: Non-Violent Civil Resistance (Pretošanās rokasgrāmata 2.0)",
     "designation": "NBS",
@@ -2294,98 +2276,6 @@
       "NTTP 6-02.1",
       "AFTTP 3-2.5"
     ]
-  },
-  {
-    "id": "us-army-atp-1-05-01",
-    "title": "Religious Support and the Operations Process",
-    "designation": "ATP 1-05.01",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "command and control",
-      "personnel and support"
-    ],
-    "language": "en",
-    "year": 2018,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1005106",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN11484-ATP_1-05.01-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-1-05-02",
-    "title": "Religious Support to Funerals and Memorial Events",
-    "designation": "ATP 1-05.02",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "personnel and support"
-    ],
-    "language": "en",
-    "year": 2018,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1005790",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN14071_ATP%201-05x02%20FINAL%20WEB%201.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-1-05-03",
-    "title": "Religious Support and External Advisement",
-    "designation": "ATP 1-05.03",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "personnel and support"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006110",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN14614_ATP%201-05x03%20FINAL%20WEB.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-1-05-04",
-    "title": "Religious Support and Internal Advisement",
-    "designation": "ATP 1-05.04",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "personnel and support"
-    ],
-    "language": "en",
-    "year": 2017,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001990",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44133-ATP_1-05.04-001-WEB-3.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-1-05-05",
-    "title": "Religious Support and Casualty Care",
-    "designation": "ATP 1-05.05",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "medical",
-      "personnel and support"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007637",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN18612_ATP%201-05x05%20FINAL%20WEB.pdf",
-    "local_pdf": null
   },
   {
     "id": "us-army-atp-1-06-1",
@@ -8315,24 +8205,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-fm-3-83",
-    "title": "Religious Affairs",
-    "designation": "FM 3-83",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "personnel and support"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030862",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43470-FM_3-83-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-fm-3-84",
     "title": "Legal Support to Operations",
     "designation": "FM 3-84",
@@ -13275,43 +13147,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-mcrp-3-30d-1",
-    "title": "Religious Lay Leaders Handbook",
-    "designation": "MCRP 3-30D.1",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "leadership",
-      "personnel and support"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900626/mcrp-3-30d1/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mcrp-3-30d-2",
-    "title": "Devotional Field Book",
-    "designation": "MCRP 3-30D.2",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "personnel and support"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899528/mcrp-3-30d2/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-mcrp-3-32d-1",
     "title": "Electronic Warfare",
     "designation": "MCRP 3-32D.1",
@@ -14161,24 +13996,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4518912/mctp-3-30c/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mctp-3-30d",
-    "title": "Religious Ministry in the United States Marine Corps",
-    "designation": "MCTP 3-30D",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "personnel and support"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1503866/mctp-3-30d/",
     "pdf_url": null,
     "local_pdf": null
   },
