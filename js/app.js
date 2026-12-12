@@ -106,6 +106,12 @@ function searchHits(list = entries, index = fuse) {
     }
   }
 
+  // A series name alone ("mcdp", "jdp", "atp") lists that series in number order.
+  if (/^[a-z]{2,6}$/.test(cq)) {
+    const series = list.filter((e) => e._strict.some((code) => new RegExp(`^${cq}[-\\d]`).test(code))).sort(byNumber);
+    if (series.length) return Object.assign(series, { exact: true });
+  }
+
   // Otherwise every word must fuzzy-match somewhere, in any order. Characters with special
   // meaning in Fuse's extended syntax are stripped.
   const words = q
@@ -245,12 +251,15 @@ function renderEntry(m) {
   if (pdf) access.append(pdf);
   if (isHttp(m.source_url) && m.source_url !== m.pdf_url) {
     access.append(el("a", {
-      href: m.source_url, target: "_blank", rel: "noopener noreferrer",
+      class: "source", href: m.source_url, target: "_blank", rel: "noopener noreferrer",
       "aria-label": `${m.designation} on ${host(m.source_url)} (opens in a new tab)`,
     }, host(m.source_url)));
   } else if (!isHttp(m.source_url)) {
     access.append(el("span", { class: "missing" }, "No source link yet"));
   }
+  const copies = copyLinks(m);
+  if (copies) access.append(copies);
+  else if (!pdf && RESTRICTED.has(m.distribution_statement)) access.append(el("span", { class: "missing" }, "No public PDF"));
   // Re-hosted copies are only linked for public-release documents, whatever the data says.
   if (m.local_pdf && REHOSTABLE.has(m.distribution_statement)) {
     access.append(el("a", { href: m.local_pdf }, "Download PDF"));
@@ -277,20 +286,32 @@ function renderEmpty() {
   );
 }
 
-// The publisher's own PDF. Restricted and classified files sit behind the publisher's login
-// (armypubs redirects them to Army single sign-on), so the link says so.
+// The publisher's own PDF, linked only when anyone can open it. Restricted and classified files
+// sit behind a military login (armypubs redirects them to Army single sign-on), so they never are,
+// whatever the data says.
 function gated(m) {
   return RESTRICTED.has(m.distribution_statement) || CLASSIFIED.has(m.classification);
 }
 function pdfLink(m) {
-  if (!isHttp(m.pdf_url)) return null;
-  const login = gated(m);
+  if (!isHttp(m.pdf_url) || gated(m)) return null;
   const same = m.pdf_url === m.source_url; // the source page is the PDF itself: one link, named by site
   return el("a", {
-    class: login ? "pdf pdf-login" : "pdf",
-    href: m.pdf_url, target: "_blank", rel: "noopener noreferrer",
-    "aria-label": `${m.designation} PDF${login ? ", Army login required" : ""} (opens in a new tab)`,
-  }, login ? "PDF, Army login" : same ? `PDF on ${host(m.pdf_url)}` : "PDF");
+    class: "pdf", href: m.pdf_url, target: "_blank", rel: "noopener noreferrer",
+    "aria-label": `${m.designation} PDF${same ? ` on ${host(m.pdf_url)}` : ""} (opens in a new tab)`,
+  }, same ? `PDF on ${host(m.pdf_url)}` : "PDF");
+}
+
+// Unofficial copies on public archives, saying when the copy is a different edition.
+function copyLinks(m) {
+  const list = (m.copies ?? []).filter((c) => isHttp(c.url));
+  if (!list.length || CLASSIFIED.has(m.classification)) return null;
+  return el("div", { class: "copies" }, ...list.map((c) => {
+    const edition = c.year == null ? "edition not checked" : c.year !== m.year ? `${c.year} edition` : null;
+    return el("a", {
+      href: c.url, target: "_blank", rel: "noopener noreferrer",
+      "aria-label": `Unofficial copy of ${m.designation} on ${host(c.url)}${edition ? `, ${edition}` : ""} (opens in a new tab)`,
+    }, `Copy on ${host(c.url)}`, edition ? el("span", {}, `, ${edition}`) : null);
+  }));
 }
 
 function renderClassified(list) {
@@ -302,13 +323,11 @@ function renderClassified(list) {
     el("li", {},
       el("span", { class: "c-number" }, m.designation),
       el("span", { class: "c-title" }, m.title),
-      el("span", { class: "c-level" }, cap(m.classification.toLowerCase())),
-      el("span", { class: "c-links" },
-        isHttp(m.source_url)
-          ? el("a", { href: m.source_url, target: "_blank", rel: "noopener noreferrer",
-              "aria-label": `Army record for ${m.designation} (opens in a new tab)` }, "Record")
-          : null,
-        pdfLink(m)))
+      el("span", { class: "c-level", dataset: { level: m.classification.toLowerCase() } }, cap(m.classification.toLowerCase())),
+      isHttp(m.source_url)
+        ? el("a", { href: m.source_url, target: "_blank", rel: "noopener noreferrer",
+            "aria-label": `Army record for ${m.designation} (opens in a new tab)` }, "Record")
+        : el("span"))
   ));
 }
 

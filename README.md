@@ -55,7 +55,8 @@ Add an object to `catalogue.json`:
 | `classification` | Optional. The record's security classification when it isn't UNCLASSIFIED (`CUI`, `FOUO`, `CONFIDENTIAL`, `SECRET`, `TOP SECRET`, `CLASSIFIED`). Classified entries (CONFIDENTIAL and above) are title-only references: the site lists them apart from the main results, in small print, and they can never have a `local_pdf`. |
 | `status` | Optional: `current` (the default), `superseded` or `withdrawn`. |
 | `source_url` | An `http(s)` URL to the official source, or `"TO FILL IN"` (shown as a warning). |
-| `pdf_url` | Optional. `null`, or an `http(s)` URL to the PDF **on the official publisher's site**. Never a mirror or an unofficial copy. Army PDFs marked B–F or classified sit behind the Army login (they redirect to Army sign-in); the site labels those links "PDF, Army login". |
+| `pdf_url` | Optional. `null`, or an `http(s)` URL to the PDF **on the official publisher's site that anyone can open**. Army PDFs marked B–F or classified redirect to a military login, so they're left out (the validator rejects them). |
+| `copies` | Optional list of unofficial copies on established public archives, `[{"url": "...", "year": 2017}]`. `year` is the copy's edition year (`null` if unchecked); the site flags copies of a different edition. Never on classified entries. |
 | `local_pdf` | `null`, or a path to a `.pdf` inside `pdfs/`. **Only allowed when `distribution_statement` is `A` or `public-domain`.** |
 
 Then check your changes:
@@ -70,7 +71,8 @@ Errors make it exit non-zero, and the deploy workflow refuses to publish until t
 
 - A US **Distribution A** statement means "approved for public release; distribution is unlimited". B–F are limited. Don't host those, and only link to them if the link points to an official source.
 - Non-US documents (NATO, UK, Estonia, …) use their own markings and licences. Crown-copyright UK doctrine, for example, is published under the Open Government Licence, which is not the same as public domain. Until you've checked what a document's marking allows, set it to `unknown` and link to the source.
-- Restricted, CUI, FOUO and classified publications are listed only where the publisher itself lists them publicly (the Army's public index, for example), and only with the publisher's own record and PDF link. Don't link or host copies from anywhere else, even if they circulate online.
+- Restricted, CUI, FOUO and classified publications are listed only where the publisher itself lists them publicly (the Army's public index, for example).
+- Restricted (B–F) publications may link a `copies` entry on an established public archive (FAS, Internet Archive). Not Scribd, not "free PDF" download sites, and never a copy of a classified document.
 
 ## Importers
 
@@ -78,14 +80,16 @@ Most entries come from official sources through scripts in `scripts/importers/` 
 
 | Script | Source | What it imports |
 |---|---|---|
-| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active ADP, FM and ATP, with the distribution code and security classification from each publication's record. Classified publications are kept as title-only records, because the Army lists their titles in its public index. Each entry links the official PDF: Distribution A downloads directly, B–F and classified need an Army login. Add `--public-only` to keep only Distribution A. |
+| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active ADP, FM and ATP, with the distribution code and security classification from each publication's record. Classified publications are kept as title-only records, because the Army lists their titles in its public index. Distribution A entries link the official PDF; B–F and classified PDFs need a military login, so they get none. Add `--public-only` to keep only Distribution A. |
 | `govuk.py` | [GOV.UK](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp) content API | UK JDPs and JDNs, and the UK editions of NATO AJPs. |
+| `copies.py` | FAS and the Internet Archive, checked by hand | Links to public copies for entries without an open official PDF. Run it last; the other importers keep existing `copies` when they update an entry. |
 | `curated.py` | Web search, by hand | US Marine Corps, Ukrainian and Ukraine-related publications. marines.mil and jcs.mil block automated requests, so these are maintained by hand, with notes on the evidence for each entry. |
 
 ```bash
 python3 scripts/importers/armypubs.py   # takes ~5 min the first time (one request per publication)
 python3 scripts/importers/govuk.py
 python3 scripts/importers/curated.py
+python3 scripts/importers/copies.py
 node scripts/validate.mjs
 ```
 
@@ -114,7 +118,7 @@ catalogue.json           the data
 pdfs/                    re-hosted PDFs (Distribution A / public domain only)
 scripts/validate.mjs     data validator (Node 18+, no dependencies)
 vendor/fuse/             Fuse.js 7.5.0, full build (Apache-2.0)
-vendor/fonts/            Archivo variable font, Latin subset (SIL Open Font License)
+vendor/fonts/            Archivo and Big Shoulders Stencil variable fonts, Latin subsets (SIL Open Font License)
 .github/workflows/       validate and deploy
 ```
 

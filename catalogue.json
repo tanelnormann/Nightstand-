@@ -1392,7 +1392,10 @@
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43565-ATP_1-02.1-000-WEB-2.pdf",
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 3-30B.1 | NTTP 6-02.1 | AFTTP 3-2.5 | STTP 3-9002"
+      "MCRP 3-30B.1",
+      "NTTP 6-02.1",
+      "AFTTP 3-2.5",
+      "STTP 3-9002"
     ]
   },
   {
@@ -1610,7 +1613,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023381",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN45362-ATP_2-01-001-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -1667,7 +1670,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024509",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN35955-ATP_2-19.1-1-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -1687,7 +1690,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032132",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN45241-ATP_2-19.1-2-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -1707,7 +1710,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026614",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN37687-ATP_2-19.3-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -1728,7 +1731,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022438",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN32767-ATP_2-19.4-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -1747,7 +1750,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031102",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN45604-ATP_2-22.1-1-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -1766,7 +1769,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105854",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp2_22x2_1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "FOUO"
   },
@@ -1785,7 +1788,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001402",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN43792-ATP_2-22.2-2-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -1804,7 +1807,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105142",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN43797-ATP_2-22.31-002-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -1823,7 +1826,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1000760",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN43788-ATP_2-22.33-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CLASSIFIED"
   },
@@ -1843,7 +1846,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021221",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN31030-ATP_2-22.34-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "FOUO"
   },
@@ -1862,7 +1865,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024060",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN34092-ATP_2-22.4-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -1882,7 +1885,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028234",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN45733-ATP_2-22.6-002-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -1920,7 +1923,7 @@
     "distribution_statement": "B",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104299",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_b/NOCASE-ATP_2-22.8-000-WEB-0.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -1941,10 +1944,18 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1009072",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN44635-ATP_2-22.85-001-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 10-10F.1 | NTTP 3-07.16 | AFTTP 3-2.85"
+      "MCRP 10-10F.1",
+      "NTTP 3-07.16",
+      "AFTTP 3-2.85"
+    ],
+    "copies": [
+      {
+        "url": "https://irp.fas.org/doddir/army/atp2-22-85.pdf",
+        "year": 2016
+      }
     ]
   },
   {
@@ -1963,7 +1974,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027856",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN43741-ATP_2-22.9-1-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 2-10A.3"
@@ -1985,7 +1996,7 @@
     "distribution_statement": "B",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007536",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_b/ARN18392-ATP_2-22.9-2-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -2023,7 +2034,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105342",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp2_91x7.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2042,7 +2053,7 @@
     "distribution_statement": "B",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003041",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_b/ARN6308-ATP_2-91.9-001-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "TOP SECRET"
   },
@@ -2064,7 +2075,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026704",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN37833-ATP_3-01.15-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCTP 10-10B",
@@ -2110,7 +2121,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1002956",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/pdf/ARN5334_ATP%203-01x18%20final%20web%20fix7Sep.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2131,7 +2142,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025101",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN35656-ATP_3-01.4-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-31.3",
@@ -2155,7 +2166,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106156",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/pdf/web/atp3_01x48.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2196,7 +2207,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=102893",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp3_01x60.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "FOUO"
   },
@@ -2296,7 +2307,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006112",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/pdf/web/ARN14623_ATP%203-01x85%20FINAL%20WEB.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2314,7 +2325,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1005290",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/pdf/web/ARN12044_ATP%203-01x87%20FINAL%20WEB.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2333,7 +2344,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103562",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp3_01x91.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2353,7 +2364,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106355",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/pdf/web/atp3_01x94.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2371,7 +2382,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1009144",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/pdf/web/ARN21970_ATP_3-04x1_FINAL_WEB.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2465,7 +2476,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028562",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN40445-ATP_3-04.18-000-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-20.2",
@@ -2507,7 +2518,7 @@
     "distribution_statement": "B",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022302",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_b/ARN32611-ATP_3-04.20-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2526,7 +2537,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022175",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN32391-ATP_3-04.23-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2545,7 +2556,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033158",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN46666-ATP_3-04.5-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -2602,7 +2613,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021930",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN41035-ATP_3-05.1-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2621,7 +2632,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104149",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN44613-ATP_3-05.11-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2659,7 +2670,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103307",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp3_05x20.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2678,7 +2689,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103306",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp3_05x40.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2697,7 +2708,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105855",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp3_05x60.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2715,7 +2726,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104586",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN45369-ATP_3-05.68-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -2734,7 +2745,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024106",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN35830-ATP_3-05.71-002-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CONFIDENTIAL"
   },
@@ -3012,7 +3023,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028028",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN39776-ATP_3-09.32-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-31.6",
@@ -3037,7 +3048,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025790",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN36536-ATP_3-09.34-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-31.4",
@@ -3100,7 +3111,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020460",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN30083-ATP_3-09.60-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3157,10 +3168,12 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028274",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN43767-ATP_3-11.32-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 10-10E.11 | NTTP 3-11.27 | AFTTP 3-2.46"
+      "MCRP 10-10E.11",
+      "NTTP 3-11.27",
+      "AFTTP 3-2.46"
     ]
   },
   {
@@ -3179,7 +3192,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028287",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN40114-ATP_3-11.33-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 10-10E.12",
@@ -3205,10 +3218,12 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030859",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN43466-ATP_3-11.36-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 10-10E.1 | NTTP 3-11.34 | AFTTP 3-2.70"
+      "MCRP 10-10E.1",
+      "NTTP 3-11.34",
+      "AFTTP 3-2.70"
     ],
     "classification": "CUI"
   },
@@ -3249,7 +3264,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034446",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN48134-ATP_3-11.37A-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -3293,7 +3308,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104210",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN20836-ATP_3-11.46-002-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "AFTTP 3-2.81"
@@ -3315,7 +3330,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103446",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/atp3_11x47.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "AFTTP 3-2.79"
@@ -3336,7 +3351,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104205",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN16124-ATP_3-11.50-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3446,7 +3461,7 @@
     "distribution_statement": "B",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028667",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_b/ARN40581-ATP_3-13.4-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -3483,7 +3498,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032287",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN45493-ATP_3-14.1-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -3502,7 +3517,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004166",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/ARN7494_ATP%203-14x3%20FINAL%20WEB.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3562,7 +3577,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031263",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN44054-ATP_3-18.1-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -3582,7 +3597,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034387",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN48062-ATP_3-18.10-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -3601,7 +3616,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030956",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN48051-ATP_3-18.11-002-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3619,7 +3634,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026309",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN37253-ATP_3-18.12-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3637,7 +3652,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028563",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN40446-ATP_3-18.13-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3656,7 +3671,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025239",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN35828-ATP_3-18.14-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3674,7 +3689,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004230",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN31500-ATP_3-18.16-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -3693,7 +3708,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024022",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN34001-ATP_3-18.20-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -3712,7 +3727,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023382",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN33199-ATP_3-18.3-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CONFIDENTIAL"
   },
@@ -3732,7 +3747,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023902",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN33827-ATP_3-18.4-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -3752,7 +3767,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029168",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN41195-ATP_3-18.72-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -4086,7 +4101,10 @@
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43443-ATP_3-22.40-000-WEB-1.pdf",
     "local_pdf": null,
     "also_published_as": [
-      "MCTP 10-10A | NTTP 3-26.6 | AFTTP 3-2.45 | CGTTP 3-93.2"
+      "MCTP 10-10A",
+      "NTTP 3-26.6",
+      "AFTTP 3-2.45",
+      "CGTTP 3-93.2"
     ]
   },
   {
@@ -4140,7 +4158,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024486",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN34778-ATP_3-27.5-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -4184,7 +4202,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021468",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN31410-ATP_3-34.10-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -4202,7 +4220,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105987",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN43865-ATP_3-34.20-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 10-10.1C"
@@ -4467,7 +4485,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022593",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN32978-ATP_3-37.2-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -4486,7 +4504,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004480",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN8225-ATP_3-37.34-000-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCTP 3-34C"
@@ -4525,7 +4543,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026179",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN43749-ATP_3-39.11-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -4562,7 +4580,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028682",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN43786-ATP_3-39.12-2-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -4600,10 +4618,13 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032897",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN46360-ATP_3-39.21-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 10-10F.5 | NTTP 3-07.8 | AFTTP 3-2.7 | CGTTP 3-93.10"
+      "MCRP 10-10F.5",
+      "NTTP 3-07.8",
+      "AFTTP 3-2.7",
+      "CGTTP 3-93.10"
     ],
     "classification": "CUI"
   },
@@ -4640,7 +4661,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024566",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN43787-ATP_3-39.32-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -4677,7 +4698,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024681",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN35094-ATP_3-39.34-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -4696,7 +4717,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=103466",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN43769-ATP_3-39.35-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -4715,7 +4736,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021812",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN43755-ATP_3-39.4-001-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -4735,7 +4756,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025932",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN36734-ATP_3-50.10-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -4755,7 +4776,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003679",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/ARN6429_ATP%203-50x20%20FINAL%20WEB.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -4791,7 +4812,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003678",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/pdf/web/ARN6430_ATP%203-50x22%20FINAL%20WEB%201.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -4810,14 +4831,20 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027265",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN38714-ATP_3-50.3-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-05.1",
       "NTTP 3-50.3",
       "AFTTP 3-2.26"
     ],
-    "classification": "CUI"
+    "classification": "CUI",
+    "copies": [
+      {
+        "url": "https://archive.org/details/multi-service-tactics-techniques-and-procedures-for-survival-evasion-and-recovery-atp-3-50.3",
+        "year": 2012
+      }
+    ]
   },
   {
     "id": "us-army-atp-3-52-1",
@@ -4835,7 +4862,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027197",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN38590-ATP_3-52.1-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-20F.4",
@@ -4887,7 +4914,9 @@
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44804-ATP_3-52.4-001-WEB-3.pdf",
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 3-20F.10 | NTTP 6-02.9 | AFTTP 3-2.8"
+      "MCRP 3-20F.10",
+      "NTTP 6-02.9",
+      "AFTTP 3-2.8"
     ]
   },
   {
@@ -4923,7 +4952,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025223",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN35806-ATP_3-53.4-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -4941,7 +4970,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030920",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/ARN43567-ATP_3-53.5-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "SECRET"
   },
@@ -4962,10 +4991,13 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029942",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN42217-ATP_3-55.3-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 2-10A.8 | NTTP 2-01.3 | AFTTP 3-2.88 | STTP 2-9001"
+      "MCRP 2-10A.8",
+      "NTTP 2-01.3",
+      "AFTTP 3-2.88",
+      "STTP 2-9001"
     ],
     "classification": "CUI"
   },
@@ -5004,7 +5036,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027669",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN39346-ATP_3-55.6-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 2-10A.4",
@@ -5163,8 +5195,14 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030068",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN42397-ATP_3-57.80-000-WEB-1.pdf",
-    "local_pdf": null
+    "pdf_url": null,
+    "local_pdf": null,
+    "copies": [
+      {
+        "url": "https://irp.fas.org/doddir/army/atp3-57-80.pdf",
+        "year": 2013
+      }
+    ]
   },
   {
     "id": "us-army-atp-3-60-1",
@@ -5182,10 +5220,13 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030768",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN43356-ATP_3-60.1-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 3-31.5 | NTTP 3-60.1 | AFTTP 3-2.3 | STTP 3-9001"
+      "MCRP 3-31.5",
+      "NTTP 3-60.1",
+      "AFTTP 3-2.3",
+      "STTP 3-9001"
     ],
     "classification": "CUI"
   },
@@ -5205,10 +5246,13 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032676",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN46108-ATP_3-60.2-000-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 3-20D.1 | NTTP 3-03.4.3 | AFTTP 3-2.72 | STTP 3-9004"
+      "MCRP 3-20D.1",
+      "NTTP 3-03.4.3",
+      "AFTTP 3-2.72",
+      "STTP 3-9004"
     ]
   },
   {
@@ -5226,7 +5270,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024544",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN34872-ATP_3-72-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 10-10E.9",
@@ -5250,7 +5294,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105347",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/pdf/web/ARN3836_ATP%203-75%20FINAL%20WEB.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -5269,7 +5313,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032899",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN46362-ATP_3-76-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -5345,7 +5389,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025080",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN46363-ATP_3-90.4-001-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCTP 3-34A",
@@ -5369,12 +5413,19 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027010",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN43800-ATP_3-90.40-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
-      "MCTP 10-10H | AFTTP 3-2.71"
+      "MCTP 10-10H",
+      "AFTTP 3-2.71"
     ],
-    "classification": "CUI"
+    "classification": "CUI",
+    "copies": [
+      {
+        "url": "https://irp.fas.org/doddir/army/atp3-90-40.pdf",
+        "year": 2017
+      }
+    ]
   },
   {
     "id": "us-army-atp-3-90-5",
@@ -5410,7 +5461,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033165",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN46675-ATP_3-90.51-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -5428,7 +5479,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024154",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN36265-ATP_3-90.8-001-WEB-3.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCTP 3-34B"
@@ -5702,7 +5753,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033203",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN46730-ATP_4-01.45-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-40F.7",
@@ -5894,7 +5945,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022701",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN44573-ATP_4-02.46-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -6108,7 +6159,9 @@
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47183-ATP_4-10-001-WEB-2.pdf",
     "local_pdf": null,
     "also_published_as": [
-      "MCRP 4-11H | NTTP 4-09.1 | AFTTP 3-2.41"
+      "MCRP 4-11H",
+      "NTTP 4-09.1",
+      "AFTTP 3-2.41"
     ]
   },
   {
@@ -6289,7 +6342,7 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030908",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN45183-ATP_4-32-001-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -6764,7 +6817,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021332",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN31194-ATP_5-0.2-2-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -6859,7 +6912,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033164",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN46674-ATP_6-0.7-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
   },
@@ -7125,7 +7178,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033399",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN47014-ATP_6-02.72-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-30B.3",
@@ -7369,7 +7422,13 @@
     "distribution_statement": "A",
     "source_url": "TO FILL IN",
     "local_pdf": null,
-    "status": "superseded"
+    "status": "superseded",
+    "copies": [
+      {
+        "url": "https://archive.org/details/MCRP_3-02F_FM_21-76_Survival",
+        "year": null
+      }
+    ]
   },
   {
     "id": "us-army-fm-3-0",
@@ -7428,7 +7487,7 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006887",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_f/pdf/web/ARN17627_fm%203-01x13%20ph%20FINAL.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -7888,7 +7947,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032675",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN46107-FM_3-63-000-WEB-2.pdf",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -8181,7 +8240,7 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024321",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_d/ARN34466-FM_6-05-000-WEB-1.pdf",
+    "pdf_url": null,
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-30.4",
@@ -8429,7 +8488,13 @@
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899838/mcdp-2/",
     "pdf_url": null,
-    "local_pdf": null
+    "local_pdf": null,
+    "copies": [
+      {
+        "url": "https://archive.org/details/intelligence-mcdp-2",
+        "year": 1997
+      }
+    ]
   },
   {
     "id": "usmc-mcdp-3",
@@ -8485,7 +8550,13 @@
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2129863/mcdp-7/",
     "pdf_url": null,
-    "local_pdf": null
+    "local_pdf": null,
+    "copies": [
+      {
+        "url": "https://archive.org/details/learning-mcdp-7",
+        "year": 2020
+      }
+    ]
   },
   {
     "id": "usmc-mcdp-8",
@@ -8503,7 +8574,13 @@
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3077947/mcdp-8/",
     "pdf_url": null,
-    "local_pdf": null
+    "local_pdf": null,
+    "copies": [
+      {
+        "url": "https://archive.org/details/information-mcdp-8",
+        "year": 2022
+      }
+    ]
   },
   {
     "id": "usmc-mcrp-12-10b-1",

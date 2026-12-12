@@ -94,9 +94,19 @@ data.forEach((m, i) => {
   if (m.source_url === PLACEHOLDER) warn(`source_url is ${PLACEHOLDER}`);
   else if (!isStr(m.source_url) || !/^https?:\/\//.test(m.source_url)) err("source_url must be an http(s) URL");
 
-  // pdf_url (optional): the publisher's own PDF. May sit behind the publisher's login.
+  // pdf_url (optional): the publisher's own PDF, openly downloadable (no login).
   if (m.pdf_url !== undefined && m.pdf_url !== null && !(isStr(m.pdf_url) && /^https?:\/\//.test(m.pdf_url))) {
     err("pdf_url must be an http(s) URL or null");
+  }
+  if (isStr(m.pdf_url) && /armypubs\.army\.mil/.test(m.pdf_url) && m.distribution_statement !== "A") {
+    err("Army PDFs other than Distribution A need an Army login: set pdf_url to null");
+  }
+  // copies (optional): public copies on established archives, [{url, year}]. Never for classified entries.
+  if (m.copies !== undefined) {
+    const ok = Array.isArray(m.copies) && m.copies.every((c) =>
+      c && /^https?:\/\//.test(c.url ?? "") && (c.year === null || Number.isInteger(c.year)));
+    if (!ok) err("copies must be an array of {url: http(s) URL, year: integer or null}");
+    if (CLASSIFIED.has(m.classification)) err("classified entries may not list copies");
   }
 
   // local_pdf: the re-hosting rule

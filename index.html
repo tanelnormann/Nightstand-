@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Military Manuals Catalogue</title>
+  <title>Nightstand: a catalogue of military manuals</title>
   <meta name="description" content="A searchable index of military doctrine publications from the United States, the United Kingdom, NATO and Ukraine, with links to each official source.">
+  <meta name="theme-color" content="#1b2117">
   <link rel="preload" href="vendor/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="vendor/fonts/big-shoulders-stencil-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <script type="module" src="js/app.js"></script>
 </head>
@@ -13,8 +15,11 @@
   <a class="skip" href="#results">Skip to results</a>
 
   <header class="masthead">
-    <h1>Military Manuals Catalogue</h1>
-    <p id="holdings" class="holdings">An index of military doctrine publications, each linked to its official source.</p>
+    <h1 class="wordmark">Nightstand</h1>
+    <div class="subtitle">
+      <strong>A catalogue of military manuals</strong>
+      <p id="holdings" class="holdings">Doctrine publications, each linked to its official source.</p>
+    </div>
   </header>
 
   <div class="searchbar">
@@ -37,9 +42,10 @@
       <section class="legend" aria-labelledby="legend-title">
         <h2 id="legend-title">Markings</h2>
         <dl>
-          <div class="mark-open"><dt>Releasable</dt><dd>Distribution A, public domain, or officially published for the public.</dd></div>
-          <div class="mark-restricted"><dt>Restricted</dt><dd>Distribution B to F. The record is public; the PDF opens only after an Army login, usually with a CAC.</dd></div>
+          <div class="mark-open"><dt>Releasable</dt><dd>Distribution A, public domain, or officially published for the public. The PDF link downloads it.</dd></div>
+          <div class="mark-restricted"><dt>Restricted</dt><dd>Distribution B to F. The record is public, but the publisher's PDF needs a military login, so it isn't linked.</dd></div>
           <div class="mark-unknown"><dt>Not confirmed</dt><dd>Release status hasn't been checked yet.</dd></div>
+          <div class="mark-copy"><dt>Public copy</dt><dd>An unofficial copy on a public archive (FAS, Internet Archive). It may be an older edition; the link says which.</dd></div>
         </dl>
       </section>
     </aside>
@@ -65,14 +71,14 @@
 
       <section id="classified" class="classified" aria-labelledby="classified-title" hidden>
         <h2 id="classified-title">Classified publications, title only <span id="classified-count"></span></h2>
-        <p>These appear by title in the Army's public publications index. The documents themselves are classified: the record is public, but the Army's PDF link requires an authorized Army login.</p>
+        <p>These titles appear in the Army's public publications index. The documents themselves are classified and aren't linked.</p>
         <ol id="classified-list"></ol>
       </section>
     </main>
   </div>
 
   <footer class="site-footer">
-    <p>Only documents approved for public release are ever hosted here. Everything else links to the publisher. Restricted and classified titles are listed for reference only, exactly as they appear in the publishers' public indexes.</p>
+    <p>Only documents approved for public release are ever hosted here. Everything else links out: to the publisher where its PDF is open to the public, otherwise to a public archive's copy where one exists. Classified titles are listed for reference only, as they appear in the publishers' public indexes.</p>
     <p><a href="https://github.com/tanelnormann/Nightstand-">Source and data on GitHub</a></p>
   </footer>
 </body>

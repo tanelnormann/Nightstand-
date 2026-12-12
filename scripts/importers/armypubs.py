@@ -64,11 +64,11 @@ def split_title(t):
     t = re.sub(r"\s*\((THIS (ITEM|PUB)|INCLUDES?|INCL|W/|WITH CHANGE|PUBLISHED WITH)[^)]*\)\s*", " ", t, flags=re.I)
     aliases = []
     for block in re.findall(r"\{([^}]*)\}", t):  # {MCTP 3-34A (MCWP 3-17.4)}
-        aliases += re.split(r"[,;/]\s*|\s*\(|\)", block)
+        aliases += re.split(r"[,;/|]\s*|\s*\(|\)", block)
     t = re.sub(r"\s*\{[^}]*\}\s*", " ", t)
     m = re.search(r"\s*\(((?:[^()]|\([^()]*\))*)\)\s*$", t)  # trailing "(MCRP 3-31.3; NTTP 3-01.42)"
     if m and OTHER_SERVICE.search(m.group(1)):
-        aliases += re.split(r"\s*[,;/]\s*", m.group(1))
+        aliases += re.split(r"\s*[,;/|]\s*", m.group(1))
         t = t[: m.start()]
     # Portion markings: "(U) TITLE (S//NF)", "(CUI) TITLE"
     t = re.sub(rf"^\({MARKING}\)\s*|\s*\({MARKING}\)\s*$", "", t.strip())
@@ -108,7 +108,9 @@ def main(series, public_only=False):
                 "distribution_statement": dist,
                 "status": "current",
                 "source_url": f"{BASE}Details.aspx?PUB_ID={pub_id}",
-                "pdf_url": pdf_link(detail),
+                # Only Distribution A PDFs open without an Army login (B-F and classified redirect
+                # to Army sign-on), so only those are linked.
+                "pdf_url": pdf_link(detail) if dist == "A" else None,
                 "local_pdf": None,
             }
             if aliases:

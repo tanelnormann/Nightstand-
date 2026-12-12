@@ -172,6 +172,9 @@ def upsert(entries, drop_ids=(), owns=None):
     for e in entries:
         if e["id"] in by_id:
             updated += 1
+            # copies.py adds links to public copies afterwards; keep them across re-imports.
+            if "copies" in by_id[e["id"]] and "copies" not in e:
+                e["copies"] = by_id[e["id"]]["copies"]
         else:
             added += 1
         by_id[e["id"]] = e
