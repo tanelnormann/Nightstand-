@@ -15,7 +15,7 @@ without contacting it: restricted Army PDFs answer with a 302 to federation.eams
 
 Not counted as failures, only reported:
   - hosts that refuse automated requests (marines.mil, jcs.mil) are skipped;
-  - 403 and 5xx answers, timeouts and connection errors, which are usually bot blocking or a
+  - 202 (Cloudflare's bot check), 403 and 5xx answers, timeouts and connection errors, which are usually bot blocking or a
     passing outage rather than a dead link;
   - a host where most links fail that way is reported once, as refusing the checker.
 """
@@ -83,6 +83,8 @@ def check(url):
         if 300 <= status < 400 and location:
             url = urllib.parse.urljoin(url, location)
             continue
+        if status == 202:  # Cloudflare's bot check (irp.fas.org): "accepted", empty page
+            return "refused", "HTTP 202, a bot check"
         if 200 <= status < 300:
             if expect_pdf and kind.startswith("text/html"):
                 return "gone", "an HTML page instead of the PDF"

@@ -36,6 +36,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send(302, "text/html", {"Location": "https://federation.eams.army.mil/sso/authenticate/?u=x"})
         elif path == "/nohead":
             self.send(405 if self.command == "HEAD" else 200, "text/html")
+        elif path == "/botcheck.pdf":                     # Cloudflare in front of irp.fas.org
+            self.send(202, "text/html; charset=UTF-8")
         elif path == "/blocked":
             self.send(403, "text/html")
         else:
@@ -79,6 +81,7 @@ class LinkChecker(unittest.TestCase):
         self.assertEqual(self.outcome("/restricted.pdf"), "gated")  # sign-on host never contacted
         self.assertEqual(self.outcome("/nohead"), "ok")           # falls back to GET
         self.assertEqual(self.outcome("/blocked"), "refused")     # reported, not failed
+        self.assertEqual(self.outcome("/botcheck.pdf"), "refused")  # not "gone"
 
     def test_uncheckable_hosts_are_skipped(self):
         self.assertEqual(check_links.check("https://www.marines.mil/anything")[0], "skipped")
