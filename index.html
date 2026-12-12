@@ -37,6 +37,14 @@
         <h2>Filters</h2>
         <button id="clear" type="button" class="text-button">Clear all</button>
       </div>
+      <fieldset class="facet years">
+        <legend>Year</legend>
+        <div class="year-range">
+          <label>From <input id="year-from" type="number" inputmode="numeric" step="1" autocomplete="off"></label>
+          <label>To <input id="year-to" type="number" inputmode="numeric" step="1" autocomplete="off"></label>
+        </div>
+        <p id="years-hint" class="years-hint"></p>
+      </fieldset>
       <div id="facets"></div>
 
       <section class="legend" aria-labelledby="legend-title">
@@ -54,6 +62,8 @@
       <div class="toolbar">
         <p id="status" class="status" role="status" aria-live="polite">Loading the catalogue…</p>
         <div class="toolbar-controls">
+          <button id="saved-toggle" type="button" class="tool" aria-pressed="false">★ Saved <span id="saved-count">0</span></button>
+          <button id="export" type="button" class="tool" title="Download the current results as a spreadsheet (CSV)">CSV</button>
           <label class="sort">Sort
             <select id="sort">
               <option value="relevance">Best match</option>

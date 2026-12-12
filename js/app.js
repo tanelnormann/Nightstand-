@@ -102,13 +102,31 @@ const state = {
   sort: "relevance",
   shown: PAGE,
   selected: Object.fromEntries(FACETS.map(([f]) => [f, new Set()])),
+  from: null, // year range; entries without a year are left out while one is set
+  to: null,
+  savedOnly: false,
+  id: null, // a single entry, from a link to it
 };
+
+// The reading list: entry ids, kept in this browser only.
+const SAVED_KEY = "nightstand:saved";
+const saved = new Set((() => {
+  try {
+    const v = JSON.parse(localStorage.getItem(SAVED_KEY) ?? "[]");
+    return Array.isArray(v) ? v.filter((x) => typeof x === "string") : [];
+  } catch { return []; }
+})());
+function storeSaved() {
+  try { localStorage.setItem(SAVED_KEY, JSON.stringify([...saved])); } catch { /* private mode: keep it for this visit */ }
+}
+const yearParam = (v) => (/^\d{4}$/.test(v ?? "") ? Number(v) : null);
 const expanded = new Set(); // facets the user expanded past FACET_PREVIEW
 
 let entries = []; // main catalogue
 let classified = []; // classified, title-only references
 let fuse;
 let fuseClassified;
+let lastResults = []; // what the CSV export downloads
 
 // ---------- URL state (shareable searches) ----------
 function readUrl() {
@@ -116,12 +134,20 @@ function readUrl() {
   state.q = p.get("q") ?? "";
   state.sort = ["relevance", "number", "newest", "oldest"].includes(p.get("sort")) ? p.get("sort") : "relevance";
   for (const [f] of FACETS) state.selected[f] = new Set(p.getAll(f));
+  state.from = yearParam(p.get("from"));
+  state.to = yearParam(p.get("to"));
+  state.savedOnly = p.get("saved") === "1";
+  state.id = p.get("id");
 }
 function writeUrl() {
   const p = new URLSearchParams();
   if (state.q) p.set("q", state.q);
   if (state.sort !== "relevance") p.set("sort", state.sort);
   for (const [f] of FACETS) for (const v of state.selected[f]) p.append(f, v);
+  if (state.from != null) p.set("from", state.from);
+  if (state.to != null) p.set("to", state.to);
+  if (state.savedOnly) p.set("saved", "1");
+  if (state.id) p.set("id", state.id);
   const qs = p.toString();
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
 }
@@ -184,6 +210,11 @@ function sorted(list) {
 
 // OR within a facet, AND across facets. `skip` lets facet counts ignore their own selection.
 function passes(entry, skip) {
+  if (state.id && entry.id !== state.id) return false;
+  if (state.savedOnly && !saved.has(entry.id)) return false;
+  if (state.from != null || state.to != null) {
+    if (entry.year == null || entry.year < (state.from ?? -Infinity) || entry.year > (state.to ?? Infinity)) return false;
+  }
   for (const [f] of FACETS) {
     if (f === skip) continue;
     const sel = state.selected[f];
@@ -317,7 +348,7 @@ function renderEntry(m) {
     }, t)));
   }
 
-  const access = el("div", { class: "access" }, el("span", { class: "marking" }, marking(m)));
+  const access = el("div", { class: "access" }, saveButton(m), el("span", { class: "marking" }, marking(m)));
   if (m.status && m.status !== "current") access.append(el("span", { class: "lifecycle" }, cap(m.status)));
   if (m.superseded_by) access.append(replacedBy(m.superseded_by));
   const pdf = pdfLink(m);
@@ -339,7 +370,7 @@ function renderEntry(m) {
   }
 
   return el("li", { class: "entry", id: m.id, tabindex: "-1", dataset: { mark: markOf(m.distribution_statement) } },
-    el("div", { class: "shelfmark" }, ...shelfmark(m.designation)),
+    el("div", { class: "shelfmark" }, ...permalink(m, shelfmark(m.designation))),
     el("div", { class: "body" },
       el("h3", {}, m.title),
       el("p", { class: "meta" }, meta),
@@ -348,12 +379,65 @@ function renderEntry(m) {
     access);
 }
 
-const activeFilters = () => FACETS.reduce((n, [f]) => n + state.selected[f].size, 0);
+// The number links to this entry alone (?id=...), a link worth copying or bookmarking.
+function permalink(m, [number, note]) {
+  return [el("a", {
+    class: "permalink", href: `?id=${encodeURIComponent(m.id)}`, title: "Link to this publication",
+    onclick: (ev) => {
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return; // new tab: let the browser do it
+      ev.preventDefault();
+      showOnly(m.id);
+    },
+  }, number), note];
+}
+
+function showOnly(id) {
+  clearState();
+  state.id = id;
+  history.pushState(null, "", `?id=${encodeURIComponent(id)}`); // Back returns to the search
+  update();
+  $("#results").focus();
+  window.scrollTo({ top: 0 });
+}
+
+function saveButton(m) {
+  const btn = el("button", { type: "button", class: "save", "aria-pressed": String(saved.has(m.id)) });
+  const paint = () => {
+    const on = saved.has(m.id);
+    btn.setAttribute("aria-pressed", String(on));
+    btn.textContent = on ? "★ Saved" : "☆ Save";
+    btn.setAttribute("aria-label", `${on ? "Remove" : "Save"} ${m.designation} ${on ? "from" : "to"} your list`);
+  };
+  btn.addEventListener("click", () => {
+    saved.has(m.id) ? saved.delete(m.id) : saved.add(m.id);
+    storeSaved();
+    paint(); // in place, so focus stays put; the saved view refreshes on its next update
+    paintSavedCount();
+  });
+  paint();
+  return btn;
+}
+
+function paintSavedCount() {
+  const n = entries.filter((e) => saved.has(e.id)).length;
+  $("#saved-count").textContent = n.toLocaleString("en");
+  $("#saved-toggle").setAttribute("aria-pressed", String(state.savedOnly));
+}
+
+// Facet selections plus the year range, saved view and single-entry link, for "N filters on".
+const activeFilters = () => FACETS.reduce((n, [f]) => n + state.selected[f].size, 0)
+  + (state.from != null || state.to != null ? 1 : 0) + (state.savedOnly ? 1 : 0) + (state.id ? 1 : 0);
 
 function renderEmpty(classifiedMatches) {
   const box = $("#empty");
   if (classifiedMatches) {
     box.replaceChildren(el("p", {}, "No unclassified publications match. The classified list below has the match."));
+    return;
+  }
+  if (state.savedOnly && !entries.some((e) => saved.has(e.id))) {
+    box.replaceChildren(
+      el("p", {}, "Nothing saved yet."),
+      el("p", {}, "Use “☆ Save” on any publication to keep it here. The list stays in this browser."));
     return;
   }
   const q = state.q.trim();
@@ -412,11 +496,12 @@ function renderClassified(list) {
 
 function update() {
   writeUrl();
-  const main = searchHits();
-  const secret = searchHits(classified, fuseClassified);
+  const main = state.id ? { items: entries, exact: true } : searchHits();
+  const secret = state.id || state.savedOnly ? { items: [], exact: false } : searchHits(classified, fuseClassified);
   // A number that matches exactly in the classified list shouldn't fall back to fuzzy matches here.
   const hits = secret.exact && !main.exact ? [] : main.items;
   const results = sorted(hits.filter((e) => passes(e)));
+  lastResults = results;
   const classifiedShown = secret.items.filter((e) => passes(e));
   renderFacets(hits);
 
@@ -436,7 +521,10 @@ function update() {
   const q = state.q.trim();
   const status = $("#status");
   status.replaceChildren();
-  if (results.length) {
+  if (state.id && results.length) {
+    status.append(el("strong", {}, "One publication"), " from a direct link. ",
+      el("button", { type: "button", class: "text-button", onclick: clearAll }, "Show all publications"));
+  } else if (results.length) {
     status.append(
       el("strong", {}, plural(results.length, "publication")),
       q ? ` matching “${q}”` : "",
@@ -448,13 +536,46 @@ function update() {
   }
   $("#clear").hidden = active === 0 && !q;
   $("#sort").value = state.sort;
+  $("#year-from").value = state.from ?? "";
+  $("#year-to").value = state.to ?? "";
+  $("#export").disabled = results.length === 0;
+  paintSavedCount();
 }
 
-function clearAll() {
+// ---------- CSV export of the current results ----------
+const CSV_COLUMNS = [
+  ["designation", "Designation"], ["title", "Title"], ["country", "Country"], ["branch", "Branch"],
+  ["doctrine_level", "Level"], ["year", "Year"], ["distribution_statement", "Distribution"],
+  ["classification", "Control marking"], ["status", "Status"], ["superseded_by", "Replaced by"],
+  ["topics", "Topics"], ["also_published_as", "Also published as"], ["source_url", "Source"],
+  ["pdf_url", "Official PDF"], ["copies", "Public copies"],
+];
+function csvCell(v) {
+  let s = Array.isArray(v) ? v.map((x) => (typeof x === "object" ? x.url : x)).join("; ") : v == null ? "" : String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`; // a spreadsheet must not read a cell as a formula
+  return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+function exportCsv() {
+  const rows = [CSV_COLUMNS.map(([, h]) => h).join(",")];
+  for (const e of lastResults) {
+    rows.push(CSV_COLUMNS.map(([k]) => csvCell(k === "status" ? e.status ?? "current" : e[k])).join(","));
+  }
+  const url = URL.createObjectURL(new Blob(["\ufeff" + rows.join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" }));
+  const a = el("a", { href: url, download: `nightstand-${new Date().toISOString().slice(0, 10)}.csv` });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function clearState() {
   state.q = "";
   $("#q").value = "";
   for (const [f] of FACETS) state.selected[f].clear();
-  state.shown = PAGE;
+  Object.assign(state, { from: null, to: null, savedOnly: false, id: null, shown: PAGE });
+}
+function clearAll() {
+  clearState();
   update();
   $("#q").focus();
 }
@@ -500,7 +621,7 @@ async function init() {
   const q = $("#q");
   q.value = state.q;
   let t;
-  const search = () => { clearTimeout(t); state.q = q.value; state.shown = PAGE; update(); };
+  const search = () => { clearTimeout(t); state.q = q.value; state.id = null; state.shown = PAGE; update(); };
   q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(search, 120); });
   q.addEventListener("keydown", (ev) => {
     if (ev.key === "Escape" && q.value) { q.value = ""; search(); }
@@ -525,6 +646,31 @@ async function init() {
     update();
     $("#results").children[first]?.focus();
   });
+
+  // Year range: applied when a field is left or Enter is pressed, not on every keystroke.
+  const years = [$("#year-from"), $("#year-to")];
+  const bounds = entries.map((e) => e.year).filter((y) => y != null);
+  for (const input of years) {
+    input.min = Math.min(...bounds);
+    input.max = Math.max(...bounds);
+    input.addEventListener("change", () => {
+      state.from = yearParam(years[0].value);
+      state.to = yearParam(years[1].value);
+      if (state.from != null && state.to != null && state.from > state.to) [state.from, state.to] = [state.to, state.from];
+      state.shown = PAGE;
+      update();
+    });
+  }
+  $("#years-hint").textContent = `${Math.min(...bounds)} to ${Math.max(...bounds)}. Publications without a year are left out while a range is set.`;
+
+  $("#saved-toggle").addEventListener("click", () => {
+    state.savedOnly = !state.savedOnly;
+    state.id = null;
+    state.shown = PAGE;
+    update();
+  });
+  $("#export").addEventListener("click", exportCsv);
+  window.addEventListener("popstate", () => { readUrl(); q.value = state.q; update(); });
 
   const toggle = $("#toggle-filters");
   toggle.addEventListener("click", () => {

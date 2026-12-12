@@ -180,20 +180,20 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .4r
   font-size: .9375rem; cursor: pointer;
 }
 .facet label:hover { background: var(--od); }
-.facet input {
+.facet input[type="checkbox"] {
   appearance: none; -webkit-appearance: none;
   width: 1rem; height: 1rem; margin: 0;
   border: 1.5px solid var(--sage); border-radius: 2px;
   display: grid; place-content: center; cursor: pointer;
 }
-.facet input::after {
+.facet input[type="checkbox"]::after {
   content: ""; width: .6rem; height: .6rem; background: var(--od-deep);
   clip-path: polygon(12% 50%, 0 64%, 40% 100%, 100% 22%, 86% 8%, 39% 72%);
   transform: scale(0); transition: transform .1s;
 }
-.facet input:checked { background: var(--brass); border-color: var(--brass); }
-.facet input:checked::after { transform: scale(1); }
-.facet input:focus-visible { outline-offset: 1px; }
+.facet input[type="checkbox"]:checked { background: var(--brass); border-color: var(--brass); }
+.facet input[type="checkbox"]:checked::after { transform: scale(1); }
+.facet input[type="checkbox"]:focus-visible { outline-offset: 1px; }
 .facet .count { color: var(--sage); font-size: .8125rem; font-variant-numeric: tabular-nums; }
 .facet label.empty { color: var(--sage); opacity: .55; }
 .facet .text-button { margin-top: .3rem; font-size: .8125rem; }
@@ -225,6 +225,25 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .4r
 }
 .sort select:hover, .toggle-filters:hover { border-color: var(--sage); }
 .toggle-filters { display: none; cursor: pointer; }
+.tool {
+  font: inherit; font-size: .875rem; color: var(--bone); cursor: pointer;
+  background: var(--od-high); border: 1px solid var(--line); border-radius: 3px; padding: .35rem .6rem;
+}
+.tool:hover:not(:disabled) { border-color: var(--sage); }
+.tool:disabled { opacity: .45; cursor: default; }
+.tool[aria-pressed="true"] { background: var(--brass); border-color: var(--brass); color: var(--od-deep); font-weight: 700; }
+#saved-count { font-variant-numeric: tabular-nums; }
+
+/* year range */
+.facet .year-range { clear: left; display: flex; gap: .6rem; } /* clear: the legend floats */
+.facet .year-range label { display: flex; flex-direction: column; align-items: flex-start; gap: .2rem; margin: 0; padding: 0; font-size: .8125rem; color: var(--sage); cursor: default; }
+.facet .year-range label:hover { background: none; }
+.facet .year-range input {
+  width: 5.5rem; font: inherit; font-size: .9375rem; font-variant-numeric: tabular-nums; color: var(--bone);
+  background: var(--od); border: 1px solid var(--line); border-radius: 3px; padding: .3rem .45rem;
+}
+.facet .year-range input:focus { outline: none; border-color: var(--brass); }
+.years-hint { clear: left; margin: .45rem 0 0; color: var(--sage); font-size: .75rem; line-height: 1.4; }
 
 /* ---------- the register ---------- */
 .register { list-style: none; margin: 0; padding: 0; }
@@ -280,6 +299,14 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .4r
 .topics button:hover { color: var(--brass); border-color: var(--brass); }
 
 .access { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; font-size: .875rem; }
+.save {
+  font: inherit; font-size: .8125rem; color: var(--sage); cursor: pointer;
+  background: none; border: 1px solid var(--line); border-radius: 999px; padding: .05rem .6rem .1rem;
+}
+.save:hover { color: var(--brass); border-color: var(--brass); }
+.save[aria-pressed="true"] { color: var(--brass); border-color: var(--brass); }
+.permalink { color: inherit; text-decoration: none; }
+.permalink:hover { color: var(--brass); text-decoration: underline; text-decoration-thickness: 2px; }
 .marking { font-weight: 700; font-size: .8125rem; color: var(--mark); }
 .lifecycle { font-weight: 700; font-size: .8125rem; color: var(--amber); }
 .replaced { font-size: .8125rem; color: var(--sage); }
@@ -365,6 +392,7 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .4r
 @media (max-width: 760px) {
   .layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-top: 1rem; }
   .toggle-filters { display: inline-block; }
+  .toolbar-controls { flex-wrap: wrap; }
   .filters { display: none; position: static; max-height: none; overflow: visible; padding-bottom: 1rem; border-bottom: 1px solid var(--sage); }
   .filters.open { display: block; }
   .entry { grid-template-columns: minmax(0, 1fr); gap: .3rem; padding: 1rem .25rem 1.05rem 1rem; }

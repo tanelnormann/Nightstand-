@@ -9,7 +9,11 @@ A searchable, filterable catalogue of military manuals and doctrine publications
   - Common words map to doctrine wording, e.g. "drone" finds "unmanned aircraft", "eod" finds "explosive ordnance".
   - Press `/` to jump to the search box and Escape to clear it.
 - **Filters and sorting**: country, branch, level, topic, status and language (a filter only appears when it has more than one value); sort by number or year. Results load 50 at a time. Values within one filter are combined with OR; different filters are combined with AND. Counts update as you search.
-- **Shareable URLs**: the current search and filters are kept in the address bar, e.g. `?q=infantry&country=United+States`.
+- **Year range**: a From/To filter. Publications without a year are left out while a range is set.
+- **Reading list**: "☆ Save" on any publication keeps it in your browser (`localStorage`, nothing is sent anywhere); **★ Saved** in the toolbar shows the list.
+- **Links to one publication**: each publication's number links to it alone (`?id=us-army-atp-3-21-8`), for sharing or bookmarking. Back returns to the search.
+- **CSV export**: downloads the current results, all of them, not just the page shown, with every field. Cells that a spreadsheet would read as a formula are escaped.
+- **Shareable URLs**: the current search and filters are kept in the address bar, e.g. `?q=infantry&country=United+States&from=2020`.
 - **Hosting rule**: a PDF is only hosted on this site if the document is Distribution A or public domain. Everything else links to its original source. Both `scripts/validate.mjs` and the UI enforce this.
 
 ## Run locally
@@ -156,6 +160,5 @@ Entries from the importers carry official source links and metadata. Two entries
 ## Possible next steps
 
 - Full-text search inside the PDFs: extract the text at build time into a search index (e.g. Pagefind or a pre-built Fuse index).
-- A year-range filter.
 - A `superseded_by` field to link old manuals to their replacements.
 - Import from a spreadsheet: a script that turns a CSV into `catalogue.json`, for bulk entry.

@@ -209,6 +209,79 @@ test.describe("entries", () => {
   });
 });
 
+test.describe("reading list, links, years, export", () => {
+  test("☆ Save keeps a publication in this browser and the Saved view lists it", async ({ page }) => {
+    await open(page, "q=ATP+3-21.8");
+    await expect(page.locator("#saved-count")).toHaveText("0");
+    const save = page.locator("#results li").first().locator("button.save");
+    await save.click();
+    await expect(save).toHaveAttribute("aria-pressed", "true");
+    await expect(save).toBeFocused();
+    await expect(page.locator("#saved-count")).toHaveText("1");
+    await page.reload();
+    await expect(page.locator("#saved-count")).toHaveText("1");
+    await page.locator("#saved-toggle").click();
+    await expect(status(page)).toContainText("1 publication");
+    expect(await numbers(page)).toEqual(["ATP 3-21.8"]);
+    expect(new URL(page.url()).searchParams.get("saved")).toBe("1");
+    await expect(page.locator("#classified")).toBeHidden();
+  });
+
+  test("an empty Saved view says how to save", async ({ page }) => {
+    await open(page, "saved=1");
+    await expect(page.locator("#empty")).toContainText("Nothing saved yet");
+  });
+
+  test("the number links to that publication alone, and Back returns", async ({ page }) => {
+    await open(page, "q=infantry");
+    const first = page.locator("#results li").first();
+    const id = await first.getAttribute("id");
+    await first.locator("a.permalink").click();
+    await expect(page.locator("#results > li")).toHaveCount(1);
+    await expect(page.locator(`#results li#${id}`)).toBeVisible();
+    await expect(status(page)).toContainText("One publication");
+    expect(new URL(page.url()).searchParams.get("id")).toBe(id);
+    await page.goBack();
+    await expect(status(page)).toContainText("matching “infantry”");
+    await page.goto(`?id=${id}`);
+    await expect(page.locator("#results > li")).toHaveCount(1);
+    await page.getByRole("button", { name: "Show all publications" }).click();
+    await expect(status(page)).toContainText(`${fmt(main.length)} publications`);
+  });
+
+  test("the year range keeps only publications from those years", async ({ page }) => {
+    const n = count((e) => e.year != null && e.year >= 2020 && e.year <= 2022);
+    await open(page);
+    // Both fields must be usable sizes (a floated legend once squeezed them to nothing).
+    for (const f of ["#year-from", "#year-to"]) expect((await page.locator(f).boundingBox()).width).toBeGreaterThan(50);
+    await page.locator("#year-from").fill("2020");
+    await page.locator("#year-to").fill("2022");
+    await page.locator("#year-to").press("Enter");
+    await expect(status(page)).toContainText(`${fmt(n)} publication`);
+    const url = new URL(page.url());
+    expect([url.searchParams.get("from"), url.searchParams.get("to")]).toEqual(["2020", "2022"]);
+    await open(page, "from=2022&to=2020"); // reversed in the address bar: still restored
+    await expect(page.locator("#year-from")).toHaveValue("2022");
+  });
+
+  test("CSV downloads exactly the current results, safe for spreadsheets", async ({ page }) => {
+    const n = count((e) => e.branch === "Marine Corps");
+    await open(page, "branch=Marine+Corps");
+    const [download] = await Promise.all([page.waitForEvent("download"), page.locator("#export").click()]);
+    expect(download.suggestedFilename()).toMatch(/^nightstand-\d{4}-\d{2}-\d{2}\.csv$/);
+    const text = readFileSync(await download.path(), "utf8").replace(/^\ufeff/, "");
+    const lines = text.trim().split("\r\n");
+    expect(lines[0]).toMatch(/^Designation,Title,Country,Branch,/);
+    expect(lines.length - 1).toBe(n);
+    expect(lines.slice(1).every((l) => !/^[=+\-@]/.test(l))).toBe(true);
+  });
+
+  test("CSV is unavailable when nothing matches", async ({ page }) => {
+    await open(page, "q=xyzzyq");
+    await expect(page.locator("#export")).toBeDisabled();
+  });
+});
+
 test("@mobile fits the screen and opens the filters", async ({ page }) => {
   await open(page, "q=mcwp");
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
