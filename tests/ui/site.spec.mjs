@@ -194,6 +194,13 @@ test.describe("entries", () => {
     await expect(page.locator(`#results li#${e.id} a.pdf`)).toHaveAttribute("href", e.pdf_url);
   });
 
+  test("superseded entries name their replacement", async ({ page }) => {
+    const e = main.find((m) => m.superseded_by);
+    test.skip(!e, "no superseded_by in the catalogue");
+    await open(page, `q=${encodeURIComponent(e.designation)}`);
+    await expect(page.locator(`#results li#${e.id} .replaced`)).toHaveText(`Replaced by ${e.superseded_by}`);
+  });
+
   test("public copies say when they're another edition", async ({ page }) => {
     const e = main.find((m) => m.copies?.some((c) => c.year && c.year !== m.year));
     test.skip(!e, "no older-edition copies in the catalogue");

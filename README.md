@@ -48,13 +48,14 @@ Add the entry to `ENTRIES` in `scripts/importers/curated.py` and run it (`python
 | `id` | Unique, lowercase-kebab-case. Suggested pattern: `country-branch-designation-year`. |
 | `title`, `designation`, `country`, `branch` | Non-empty strings. Use the same spelling every time, or the filters will show duplicate values. |
 | `doctrine_level` | Free text. Suggested values: `fundamental`, `doctrine`, `tactics/techniques`, `technical`, `training`. |
-| `topics` | Non-empty array of lowercase strings. |
+| `topics` | Non-empty array, each one from the list in `scripts/topics.json` (the validator rejects others). To add a topic, add it there first. |
 | `language` | ISO 639 code (`en`, `et`, `de`, …). The language filter shows the language name. |
 | `year` | Integer or `null`. |
 | `distribution_statement` | One of `A` `B` `C` `D` `E` `F` `public-domain` `public-release` `restricted` `unknown`. Use `public-release` for documents officially published to the public that aren't public domain, e.g. Crown-copyright UK doctrine. |
 | `also_published_as` | Optional list of the same publication's designations in other services, e.g. `["MCRP 3-31.3", "NTTP 3-01.42"]`. Searchable. |
 | `classification` | Optional. The record's security classification when it isn't UNCLASSIFIED (`CUI`, `FOUO`, `CONFIDENTIAL`, `SECRET`, `TOP SECRET`, `CLASSIFIED`). Classified entries (CONFIDENTIAL and above) are title-only references: the site lists them apart from the main results, in small print, and they can never have a `local_pdf`. |
 | `status` | Optional: `current` (the default), `superseded` or `withdrawn`. |
+| `superseded_by` | Optional, only on superseded or withdrawn entries: the designation of the publication that replaced it, e.g. `"FM 3-05.70"`, where a source confirms it. The site shows "Replaced by …", linked when the replacement is in the catalogue. |
 | `source_url` | An `http(s)` URL to the official source, or `"TO FILL IN"` (shown as a warning). |
 | `pdf_url` | Optional. `null`, or an `http(s)` URL to the PDF **on the official publisher's site that anyone can open**. Army PDFs marked B–F or classified redirect to a military login, so they're left out (the validator rejects them). |
 | `copies` | Optional list of unofficial copies on established public archives, `[{"url": "...", "year": 2017}]`. `year` is the copy's edition year (`null` if unchecked); the site flags copies of a different edition. Never on classified entries. |
@@ -95,7 +96,7 @@ scripts/refresh.sh
 
 If an Army series comes back with fewer than 80% of the publications the catalogue holds for it, or a GOV.UK collection resolves fewer than 80% of its documents, the import stops without writing anything: that's what a blocked or broken source page looks like. If the drop is real, run `python3 scripts/importers/armypubs.py --allow-shrink`.
 
-Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in `common.py`), so expect some misses. Correct them in the rules, not by hand in the JSON, or a re-import will undo the fix.
+Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in `common.py`), so expect some misses. Correct them in the rules, or for a title that says nothing about its subject, in the importer's `TOPICS` table (`armypubs.py`, `mcpel.py`, `OVERRIDES` in `govuk.py`). Not by hand in the JSON, or a re-import will undo the fix.
 
 ### Known gaps
 

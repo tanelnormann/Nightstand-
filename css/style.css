@@ -282,6 +282,7 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .4r
 .access { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; font-size: .875rem; }
 .marking { font-weight: 700; font-size: .8125rem; color: var(--mark); }
 .lifecycle { font-weight: 700; font-size: .8125rem; color: var(--amber); }
+.replaced { font-size: .8125rem; color: var(--sage); }
 .access a { overflow-wrap: anywhere; }
 .access a.pdf {
   font-weight: 700; text-decoration: none;

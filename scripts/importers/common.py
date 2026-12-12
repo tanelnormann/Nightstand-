@@ -87,6 +87,25 @@ TOPIC_RULES = [
     (r"munitions|field feeding|food service|class (i|vii)\b|water support|requisition|milstrip|intermodal", "sustainment"),
     (r"recruiting|manpower|administration\b|community services", "personnel and support"),
     (r"communication strategy", "information"),
+    (r"gunnery|firing tables|kill chain|conduct of fire|gun theory|gun tube|cannon|shotgun|claymore|javelin|\btow\b|pistol|grenade",
+     "weapons and marksmanship"),
+    (r"\bmines?\b|minefield", "explosive ordnance"),
+    (r"\bflight\b|aviator|airlift|assault support", "aviation"),
+    (r"antiair", "air defense"),
+    (r"carpentry|concrete|masonry|earthmoving|waste management|welding|machine tools|shop mathematics", "engineering"),
+    (r"embarkation|cargo|preservation and packing|ordnance materiel|vehicle operator", "sustainment"),
+    (r"occupational therapy|pharmacy|sterile processing|nutrition care|hygiene", "medical"),
+    (r"exercise design|plan an event|evaluations and assessments|after action review|\blearning\b", "training"),
+    (r"warrior ethos|noncommissioned officer|soldier's guide|leading marines|employee engagement", "leadership"),
+    (r"combatives", "physical fitness"),
+    (r"rear (area|operations)|guard duty|access control|operations security|\bopsec\b", "protection and military police"),
+    (r"remote sensor|situational awareness", "intelligence"),
+    (r"meteorolog|oceanograph", "terrain and navigation"),
+    (r"stabilization", "stability and irregular warfare"),
+    (r"devotional", "personnel and support"),
+    (r"engineman|marine electricity", "maritime and amphibious"),
+    (r"cable and wire|grounding|electronics|hunt operations", "communications and cyber"),
+    (r"^organization of", "echelons and formations"),
     (r"command center", "command and control"),
     (r"field sanitation", "medical"),
     (r"security cooperation", "joint and multinational"),
@@ -96,7 +115,7 @@ TOPIC_RULES = [
     (r"\bhospital|role 3|veterinar", "medical"),
     (r"motor transport|convoy|watercraft|container|deployment|redeployment|pre-positioned|reconstitution|base camp|mortuary|field services|aerial delivery|rail", "sustainment"),
     (r"\bpatriot|sentinel|an/tpy|\bthaad\b|avenger|stinger|counter-rocket", "air defense"),
-    (r"\bpaladin|battlefield coordination|\bhimars|\bmlrs|fire direction|forward observer", "fires"),
+    (r"\bpaladin|battlefield coordination|\bhimars|\bmlrs|fire direction|forward observer|spotter", "fires"),
     (r"banking|internal controls|ordering officer|emergency response program|pay agent|military history|write for release|band operations", "personnel and support"),
     (r"crowd control|working dog|protective services|site exploitation|biometric|embassy|\bsafety\b", "protection and military police"),
     (r"foot march", "small unit tactics"),
@@ -155,6 +174,14 @@ TOPIC_RULES = [
     (r"\bresilience|homeland|defence support|civil authorities|disaster", "homeland and resilience"),
     (r"\bdeterrence|(?<!communication )strategy|strategic|campaign", "strategy and campaigning"),
 ]
+
+
+# The allowed topics (scripts/topics.json). The validator rejects any other, so a typo or a one-off
+# topic can't split a filter value. Every rule above must use one of them.
+TOPICS = json.loads((ROOT / "scripts" / "topics.json").read_text(encoding="utf-8"))
+_unknown = {t for _, t in TOPIC_RULES} - set(TOPICS)
+if _unknown:
+    raise SystemExit(f"TOPIC_RULES use topics missing from scripts/topics.json: {sorted(_unknown)}")
 
 
 def topics_for(*texts):

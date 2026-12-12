@@ -11,7 +11,7 @@ import json
 import sys
 
 # Fields worth naming in a change, in the order they're shown. Others are summed up as "other".
-FIELDS = ["designation", "title", "year", "status", "distribution_statement", "classification",
+FIELDS = ["designation", "title", "year", "status", "superseded_by", "distribution_statement", "classification",
           "pdf_url", "source_url", "also_published_as", "topics", "copies"]
 MAX_ROWS = 200  # per section; a pull request body has a size limit
 

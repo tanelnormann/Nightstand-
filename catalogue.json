@@ -384,6 +384,7 @@
     "branch": "Joint",
     "doctrine_level": "doctrine",
     "topics": [
+      "stability and irregular warfare",
       "joint and multinational"
     ],
     "language": "en",
@@ -1261,7 +1262,8 @@
     "branch": "Army",
     "doctrine_level": "fundamental",
     "topics": [
-      "general"
+      "land operations",
+      "leadership"
     ],
     "language": "en",
     "year": 2019,
@@ -3270,6 +3272,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "weapons and marksmanship",
       "fires"
     ],
     "language": "en",
@@ -3625,6 +3628,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
+      "protection and military police",
       "echelons and formations"
     ],
     "language": "en",
@@ -7653,6 +7657,7 @@
     "year": 1992,
     "distribution_statement": "A",
     "status": "superseded",
+    "superseded_by": "FM 3-05.70",
     "source_url": "TO FILL IN",
     "local_pdf": null,
     "copies": [
@@ -8942,7 +8947,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "protection and military police"
     ],
     "language": "en",
     "year": 2023,
@@ -9141,7 +9146,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "explosive ordnance"
     ],
     "language": "en",
     "year": 1997,
@@ -9159,7 +9164,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "explosive ordnance"
     ],
     "language": "en",
     "year": 1997,
@@ -9177,6 +9182,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "explosive ordnance",
       "engineering"
     ],
     "language": "en",
@@ -9287,7 +9293,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "sustainment"
     ],
     "language": "en",
     "year": 2016,
@@ -9566,6 +9572,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "air defense",
       "small unit tactics"
     ],
@@ -9585,6 +9592,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "air defense",
       "air operations"
     ],
@@ -9605,6 +9613,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "aviation",
       "air defense",
       "echelons and formations",
@@ -9626,6 +9635,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "protection and military police"
     ],
     "language": "en",
@@ -9644,6 +9654,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "air defense"
     ],
     "language": "en",
@@ -9680,6 +9691,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "unmanned systems"
     ],
     "language": "en",
@@ -9699,6 +9711,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "air defense",
       "fires",
       "air operations"
@@ -9719,6 +9732,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "air defense"
     ],
     "language": "en",
@@ -9757,7 +9771,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "aviation"
     ],
     "language": "en",
     "year": 2026,
@@ -9893,6 +9907,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "aviation"
     ],
     "language": "en",
@@ -9911,7 +9926,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "aviation"
     ],
     "language": "en",
     "year": 2024,
@@ -10006,6 +10021,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "fires"
     ],
     "language": "en",
@@ -10098,7 +10114,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2024,
@@ -10230,7 +10246,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2025,
@@ -10248,7 +10264,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2024,
@@ -10266,7 +10282,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2026,
@@ -10284,7 +10300,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2015,
@@ -10321,6 +10337,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "armor"
     ],
     "language": "en",
@@ -10339,6 +10356,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "armor"
     ],
     "language": "en",
@@ -10357,7 +10375,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2025,
@@ -10375,7 +10393,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2025,
@@ -10393,7 +10411,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2025,
@@ -10449,6 +10467,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "unmanned systems",
       "small unit tactics"
     ],
@@ -10562,7 +10581,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "leadership"
     ],
     "language": "en",
     "year": 2013,
@@ -10653,7 +10672,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2014,
@@ -10689,7 +10708,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2013,
@@ -10743,7 +10762,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2015,
@@ -10761,7 +10780,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2013,
@@ -10797,7 +10816,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "protection and military police"
     ],
     "language": "en",
     "year": 2017,
@@ -10815,7 +10834,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "intelligence"
     ],
     "language": "en",
     "year": 2021,
@@ -10908,6 +10927,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "communications and cyber"
     ],
     "language": "en",
@@ -10926,7 +10946,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "weapons and marksmanship"
     ],
     "language": "en",
     "year": 2017,
@@ -10944,7 +10964,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "physical fitness"
     ],
     "language": "en",
     "year": 2017,
@@ -10980,6 +11000,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "defensive operations"
     ],
     "language": "en",
@@ -11219,7 +11240,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "sustainment"
     ],
     "language": "en",
     "year": 1999,
@@ -11237,7 +11258,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "medical"
     ],
     "language": "en",
     "year": 2015,
@@ -11292,7 +11313,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "sustainment"
     ],
     "language": "en",
     "year": 2011,
@@ -11328,6 +11349,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "weapons and marksmanship",
       "training"
     ],
     "language": "en",
@@ -11708,7 +11730,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "maritime and amphibious"
     ],
     "language": "en",
     "year": 2009,
@@ -11726,7 +11748,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "maritime and amphibious"
     ],
     "language": "en",
     "year": 2008,
@@ -11903,7 +11925,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2018,
@@ -11940,7 +11962,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2017,
@@ -11958,7 +11980,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "leadership"
     ],
     "language": "en",
     "year": 2017,
@@ -11996,7 +12018,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "training"
     ],
     "language": "en",
     "year": 2025,
@@ -12032,7 +12054,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "training"
     ],
     "language": "en",
     "year": 2025,
@@ -12086,7 +12108,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "training"
     ],
     "language": "en",
     "year": 2010,
@@ -12104,7 +12126,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "training"
     ],
     "language": "en",
     "year": 2014,
@@ -12143,7 +12165,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "leadership"
     ],
     "language": "en",
     "year": 2025,
@@ -12161,7 +12183,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "leadership"
     ],
     "language": "en",
     "year": 2025,
@@ -12179,6 +12201,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
+      "explosive ordnance",
       "training",
       "offensive operations",
       "survival and personnel recovery"
@@ -12255,7 +12278,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "medical"
     ],
     "language": "en",
     "year": 2019,
@@ -12311,7 +12334,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "medical"
     ],
     "language": "en",
     "year": 2025,
@@ -12367,7 +12390,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "medical"
     ],
     "language": "en",
     "year": 2024,
@@ -12385,7 +12408,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "medical"
     ],
     "language": "en",
     "year": 2015,
@@ -12459,7 +12482,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "engineering"
     ],
     "language": "en",
     "year": 1993,
@@ -12477,7 +12500,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "engineering"
     ],
     "language": "en",
     "year": 1990,
@@ -12495,7 +12518,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "engineering"
     ],
     "language": "en",
     "year": 1996,
@@ -12567,7 +12590,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "communications and cyber"
     ],
     "language": "en",
     "year": 2005,
@@ -12605,7 +12628,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "general"
+      "sustainment"
     ],
     "language": "en",
     "year": 1993,
@@ -12958,7 +12981,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "echelons and formations"
     ],
     "year": 2023,
     "distribution_statement": "A",
@@ -13106,7 +13129,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "intelligence"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13216,7 +13239,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "terrain and navigation"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13422,6 +13445,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
+      "weapons and marksmanship",
       "fires"
     ],
     "year": null,
@@ -13440,6 +13464,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
+      "weapons and marksmanship",
       "fires"
     ],
     "year": null,
@@ -13476,7 +13501,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "fires"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13494,7 +13519,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "aviation"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13605,7 +13630,8 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "small unit tactics",
+      "command and control"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13642,7 +13668,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "protection and military police"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13679,7 +13705,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "personnel and support"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13751,7 +13777,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "engineering"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13805,7 +13831,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "engineering"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13823,7 +13849,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "engineering"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13862,7 +13888,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "engineering"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13953,7 +13979,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "training"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -13989,7 +14015,7 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "general"
+      "training"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -14223,7 +14249,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "general"
+      "sustainment"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -14241,7 +14267,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "general"
+      "sustainment"
     ],
     "year": 2016,
     "distribution_statement": "A",
@@ -14571,7 +14597,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "general"
+      "air defense"
     ],
     "year": 2021,
     "distribution_statement": "A",
@@ -14608,7 +14634,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "general"
+      "aviation"
     ],
     "year": 2022,
     "distribution_statement": "A",
@@ -14682,7 +14708,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "general"
+      "protection and military police"
     ],
     "year": 2026,
     "distribution_statement": "A",
@@ -14809,7 +14835,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "general"
+      "protection and military police"
     ],
     "year": 2017,
     "distribution_statement": "A",
@@ -14956,7 +14982,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "general"
+      "leadership"
     ],
     "year": 2024,
     "distribution_statement": "A",
@@ -15048,7 +15074,7 @@
     "doctrine_level": "doctrine",
     "language": "en",
     "topics": [
-      "general"
+      "stability and irregular warfare"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -15213,7 +15239,7 @@
     "doctrine_level": "doctrine",
     "language": "en",
     "topics": [
-      "general"
+      "leadership"
     ],
     "year": 2024,
     "distribution_statement": "A",

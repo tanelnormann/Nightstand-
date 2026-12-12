@@ -122,6 +122,8 @@ TOPICS = {
     "MCDP 8": ["information"],
     "MCWP 3-01": ["offensive operations", "defensive operations", "small unit tactics"],
     "MCWP 3-10": ["land operations", "maritime and amphibious"],
+    "MCTP 6-10A": ["leadership"],                                                # Sustaining the Transformation
+    "MCRP 3-30.7": ["small unit tactics", "command and control"],                 # Commander's Tactical Handbook
     "NAVMC 3500.131A": ["aviation", "unmanned systems", "training"],             # MQ-9A
     "NAVMC 3500.123B": ["command and control", "aviation", "training"],          # MACCS maintenance
     "NAVMC 3500.38D": ["terrain and navigation", "training"],                     # meteorology and oceanography

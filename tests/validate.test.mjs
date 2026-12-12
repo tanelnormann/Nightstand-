@@ -78,6 +78,15 @@ test("field rules", () => {
   fails([good({ language: "English" })], /ISO 639/);
 });
 
+test("topics come from scripts/topics.json", () => {
+  fails([good({ topics: ["infnatry"] })], /isn't in scripts\/topics.json/);
+});
+
+test("superseded_by only on entries that aren't current", () => {
+  assert.equal(validate([good({ status: "superseded", superseded_by: "FM 3-0.1" })]).code, 0);
+  fails([good({ superseded_by: "FM 3-0.1" })], /only for superseded or withdrawn/);
+});
+
 test("placeholders and unknown fields are warnings, not errors", () => {
   const r = validate([good({ source_url: "TO FILL IN", distribution_statement: "unknown", distrib: "A" })]);
   assert.equal(r.code, 0, r.out);

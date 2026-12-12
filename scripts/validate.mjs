@@ -16,9 +16,11 @@ const DISTRIBUTION = new Set(["A", "B", "C", "D", "E", "F", "public-domain", "pu
 const STATUS = new Set(["current", "superseded", "withdrawn"]);
 const CLASSIFIED = new Set(["CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"]);
 const PLACEHOLDER = "TO FILL IN";
+// The allowed topics. Add a new one to scripts/topics.json deliberately, not by typing it here.
+const TOPICS = new Set(JSON.parse(readFileSync(resolve(root, "scripts", "topics.json"), "utf8")));
 const FIELDS = new Set(["id", "title", "designation", "country", "branch", "doctrine_level", "topics", "language",
   "year", "distribution_statement", "status", "source_url", "pdf_url", "local_pdf", "also_published_as",
-  "classification", "copies"]);
+  "classification", "copies", "superseded_by"]);
 const isUrl = (v) => typeof v === "string" && /^https?:\/\/\S+$/.test(v);
 
 const errors = [];
@@ -69,6 +71,7 @@ data.forEach((m, i) => {
   if (!Array.isArray(m.topics) || m.topics.length === 0) err("topics must be a non-empty array");
   else if (!m.topics.every(isStr)) err("topics must contain only non-empty strings");
   else if (new Set(m.topics).size !== m.topics.length) err("topics must not repeat");
+  else for (const t of m.topics) if (!TOPICS.has(t)) err(`topic "${t}" isn't in scripts/topics.json (typo, or add it there)`);
 
   // year
   if (m.year !== null && !(Number.isInteger(m.year) && m.year >= 1800 && m.year <= 2100)) {
@@ -103,6 +106,12 @@ data.forEach((m, i) => {
 
   // status (optional; absent means current)
   if (m.status !== undefined && !STATUS.has(m.status)) err(`status must be one of: ${[...STATUS].join(", ")}`);
+  // superseded_by (optional): the designation of the publication that replaced this one, where a
+  // source confirms it. Only for entries that are no longer current.
+  if (m.superseded_by !== undefined) {
+    if (!isStr(m.superseded_by)) err("superseded_by must be a designation string");
+    else if ((m.status ?? "current") === "current") err("superseded_by is only for superseded or withdrawn entries");
+  }
 
   // source_url
   if (m.source_url === PLACEHOLDER) warn(`source_url is ${PLACEHOLDER}`);

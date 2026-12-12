@@ -57,6 +57,8 @@ def distribution(code):
     return m.group(1) if m else "unknown"
 
 
+# Topics chosen by hand where the title says little about the subject.
+TOPICS = {"ADP 1": ["land operations", "leadership"]}  # "The Army"
 OTHER_SERVICE = re.compile(r"\b(MCRP|MCWP|MCTP|NTTP|NTRP|AFTTP|AFMAN|CGTTP|USSOCOM)\b")
 MARKING = r"(U|C|S|TS|CUI|FOUO)(//?[A-Z ,]+)?"
 
@@ -113,7 +115,7 @@ def main(series, public_only=False, allow_shrink=False):
                 "country": "United States",
                 "branch": "Army",
                 "doctrine_level": LEVEL[s],
-                "topics": topics_for(title_clean),
+                "topics": TOPICS.get(number) or topics_for(title_clean),
                 "language": "en",
                 "year": int(m.group(3)) if m else None,
                 "distribution_statement": dist,

@@ -289,6 +289,14 @@ function aliasList(aliases) {
   return out;
 }
 
+// "Replaced by FM 3-05.70": a search link when the replacement is in the catalogue, else plain text.
+function replacedBy(designation) {
+  const code = strict(designation);
+  const listed = entries.some((e) => e._strict.includes(code));
+  return el("span", { class: "replaced" }, "Replaced by ",
+    listed ? el("a", { href: `?q=${encodeURIComponent(designation)}` }, designation) : designation);
+}
+
 function host(url) {
   try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; }
 }
@@ -311,6 +319,7 @@ function renderEntry(m) {
 
   const access = el("div", { class: "access" }, el("span", { class: "marking" }, marking(m)));
   if (m.status && m.status !== "current") access.append(el("span", { class: "lifecycle" }, cap(m.status)));
+  if (m.superseded_by) access.append(replacedBy(m.superseded_by));
   const pdf = pdfLink(m);
   if (pdf) access.append(pdf);
   if (isHttp(m.source_url) && m.source_url !== m.pdf_url) {

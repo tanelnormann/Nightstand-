@@ -27,12 +27,15 @@ ENTRIES = [
         "source_url": TODO, "local_pdf": None,
     },
     # Superseded and no longer in the Army's index; a public copy is linked by copies.py.
+    # FM 3-05.70 (May 2002) states that it supersedes FM 21-76, June 1992. Whether ATP 3-50.21
+    # (2018) in turn replaced FM 3-05.70 isn't confirmed, so the chain stops there.
     {
         "id": "us-army-fm-21-76-1992",
         "title": "Survival",
         "designation": "FM 21-76", "country": US, "branch": "Army", "doctrine_level": "training",
         "topics": ["survival and personnel recovery", "terrain and navigation", "special environments"],
         "language": "en", "year": 1992, "distribution_statement": "A", "status": "superseded",
+        "superseded_by": "FM 3-05.70",
         "source_url": TODO, "local_pdf": None,
     },
     # --- Ukraine -----------------------------------------------------------------------------

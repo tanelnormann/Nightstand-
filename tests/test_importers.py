@@ -71,6 +71,15 @@ class Topics(unittest.TestCase):
     def test_law_of_armed_conflict(self):
         self.assertEqual(topics_for("The Law of Land Warfare")[0], "law of armed conflict")
 
+    def test_rule_topics_are_all_allowed(self):
+        self.assertLessEqual({t for _, t in common.TOPIC_RULES}, set(common.TOPICS))
+
+    def test_new_rules(self):
+        self.assertEqual(topics_for("Pistol"), ["weapons and marksmanship"])
+        self.assertEqual(topics_for("Foreign Mine Handbook (Asia)"), ["explosive ordnance"])
+        self.assertNotIn("explosive ordnance", topics_for("Determine Requirements"))
+        self.assertNotIn("fires", topics_for("Observer/Controller Training Guide"))
+
     def test_unknown_title_is_general(self):
         self.assertEqual(topics_for("Zzz"), ["general"])
 
