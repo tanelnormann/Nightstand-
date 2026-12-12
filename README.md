@@ -160,5 +160,4 @@ Entries from the importers carry official source links and metadata. Two entries
 ## Possible next steps
 
 - Full-text search inside the PDFs: extract the text at build time into a search index (e.g. Pagefind or a pre-built Fuse index).
-- A `superseded_by` field to link old manuals to their replacements.
 - Import from a spreadsheet: a script that turns a CSV into `catalogue.json`, for bulk entry.
