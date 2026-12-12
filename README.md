@@ -52,6 +52,7 @@ Add an object to `catalogue.json`:
 | `year` | Integer or `null`. |
 | `distribution_statement` | One of `A` `B` `C` `D` `E` `F` `public-domain` `public-release` `restricted` `unknown`. Use `public-release` for documents officially published to the public that aren't public domain, e.g. Crown-copyright UK doctrine. |
 | `also_published_as` | Optional list of the same publication's designations in other services, e.g. `["MCRP 3-31.3", "NTTP 3-01.42"]`. Searchable. |
+| `classification` | Optional. The record's security classification when it isn't UNCLASSIFIED (`CUI`, `FOUO`, `CONFIDENTIAL`, `SECRET`, `TOP SECRET`, `CLASSIFIED`). Classified entries (CONFIDENTIAL and above) are title-only references: the site lists them apart from the main results, in small print, and they can never have a `local_pdf`. |
 | `status` | Optional: `current` (the default), `superseded` or `withdrawn`. |
 | `source_url` | An `http(s)` URL to the official source, or `"TO FILL IN"` (shown as a warning). |
 | `local_pdf` | `null`, or a path to a `.pdf` inside `pdfs/`. **Only allowed when `distribution_statement` is `A` or `public-domain`.** |
@@ -76,7 +77,7 @@ Most entries come from official sources through scripts in `scripts/importers/` 
 
 | Script | Source | What it imports |
 |---|---|---|
-| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active, unclassified ADP, FM and ATP, with the distribution code from each publication's record. Classified publications (CONFIDENTIAL and above) are always skipped. Add `--public-only` to also skip everything that isn't Distribution A. |
+| `armypubs.py` | [Army Publishing Directorate](https://armypubs.army.mil) | Every active ADP, FM and ATP, with the distribution code and security classification from each publication's record. Classified publications are kept as title-only records, because the Army lists their titles in its public index. Add `--public-only` to keep only Distribution A. |
 | `govuk.py` | [GOV.UK](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp) content API | UK JDPs and JDNs, and the UK editions of NATO AJPs. |
 | `curated.py` | Web search, by hand | US Marine Corps, Ukrainian and Ukraine-related publications. marines.mil and jcs.mil block automated requests, so these are maintained by hand, with notes on the evidence for each entry. |
 

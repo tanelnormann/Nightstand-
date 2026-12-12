@@ -14,6 +14,7 @@ const siteRoot = dirname(file);
 const REHOSTABLE = new Set(["A", "public-domain"]);
 const DISTRIBUTION = new Set(["A", "B", "C", "D", "E", "F", "public-domain", "public-release", "restricted", "unknown"]);
 const STATUS = new Set(["current", "superseded", "withdrawn"]);
+const CLASSIFIED = new Set(["CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"]);
 const PLACEHOLDER = "TO FILL IN";
 
 const errors = [];
@@ -77,6 +78,13 @@ data.forEach((m, i) => {
   // also_published_as (optional): the same publication's designation in other services
   if (m.also_published_as !== undefined && !(Array.isArray(m.also_published_as) && m.also_published_as.every(isStr))) {
     err("also_published_as must be an array of non-empty strings");
+  }
+
+  // classification (optional): the record's security classification when it isn't UNCLASSIFIED.
+  // Classified entries are title-only references and may never carry a local copy.
+  if (m.classification !== undefined) {
+    if (!isStr(m.classification)) err("classification must be a non-empty string");
+    else if (CLASSIFIED.has(m.classification) && m.local_pdf) err("classified entries may not have a local_pdf");
   }
 
   // status (optional; absent means current)

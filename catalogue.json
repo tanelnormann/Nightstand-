@@ -1524,7 +1524,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023381",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-2-01-3",
@@ -1577,7 +1578,27 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024509",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-atp-2-19-1-2",
+    "title": "Echelons Above Corps Intelligence Organizations Volume II: United States Army Intelligence and Security Command",
+    "designation": "ATP 2-19.1-2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence",
+      "echelons and formations"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "C",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032132",
+    "local_pdf": null,
+    "classification": "SECRET"
   },
   {
     "id": "us-army-atp-2-19-3",
@@ -1595,7 +1616,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026614",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-2-19-4",
@@ -1614,7 +1636,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022438",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-2-22-1-1",
@@ -1631,7 +1654,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031102",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-2-22-2-1",
@@ -1648,7 +1672,62 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105854",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "FOUO"
+  },
+  {
+    "id": "us-army-atp-2-22-2-2",
+    "title": "Counter Intelligence Volume II: Operations and Collection Activities",
+    "designation": "ATP 2-22.2-2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1001402",
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-atp-2-22-31",
+    "title": "Human Intelligence Military Source Operations Techniques",
+    "designation": "ATP 2-22.31",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2015,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105142",
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-atp-2-22-33",
+    "title": "2X Operations and Source Validation Techniques",
+    "designation": "ATP 2-22.33",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2016,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1000760",
+    "local_pdf": null,
+    "classification": "CLASSIFIED"
   },
   {
     "id": "us-army-atp-2-22-34",
@@ -1666,7 +1745,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021221",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "FOUO"
   },
   {
     "id": "us-army-atp-2-22-4",
@@ -1683,7 +1763,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024060",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-2-22-6",
@@ -1701,7 +1782,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028234",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-2-22-7",
@@ -1720,6 +1802,24 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031191",
     "local_pdf": null
+  },
+  {
+    "id": "us-army-atp-2-22-8",
+    "title": "Measurement and Signature Intelligence",
+    "designation": "ATP 2-22.8",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2014,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104299",
+    "local_pdf": null,
+    "classification": "SECRET"
   },
   {
     "id": "us-army-atp-2-22-85",
@@ -1762,7 +1862,26 @@
     "local_pdf": null,
     "also_published_as": [
       "MCRP 2-10A.3"
-    ]
+    ],
+    "classification": "CUI"
+  },
+  {
+    "id": "us-army-atp-2-22-9-2",
+    "title": "Open-Source Intelligence Volume II",
+    "designation": "ATP 2-22.9-2",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2019,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007536",
+    "local_pdf": null,
+    "classification": "SECRET"
   },
   {
     "id": "us-army-atp-2-33-4",
@@ -1800,6 +1919,25 @@
     "local_pdf": null
   },
   {
+    "id": "us-army-atp-2-91-9",
+    "title": "Intelligence Operations in a Cyberspace Electromagnetic Activities Environment",
+    "designation": "ATP 2-91.9",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence",
+      "communications and cyber"
+    ],
+    "language": "en",
+    "year": 2017,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1003041",
+    "local_pdf": null,
+    "classification": "TOP SECRET"
+  },
+  {
     "id": "us-army-atp-3-01-15",
     "title": "Multi-Service Tactics, Techniques, and Procedures for Air and Missile Defense",
     "designation": "ATP 3-01.15",
@@ -1822,7 +1960,8 @@
       "MCTP 10-10B",
       "NTTP 3-01.8",
       "AFTTP 3-2.31"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-01-16",
@@ -1885,7 +2024,8 @@
       "MCRP 3-31.3",
       "NTTP 3-01.42",
       "AFTTP 3-2.28"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-01-48",
@@ -1941,7 +2081,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=102893",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "FOUO"
   },
   {
     "id": "us-army-atp-3-01-64",
@@ -2271,7 +2412,8 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033158",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-04-6",
@@ -2432,6 +2574,25 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104586",
     "local_pdf": null
+  },
+  {
+    "id": "us-army-atp-3-05-71",
+    "title": "Army Special Operations Forces Resistance and Escape",
+    "designation": "ATP 3-05.71",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "special operations",
+      "survival and personnel recovery"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024106",
+    "local_pdf": null,
+    "classification": "CONFIDENTIAL"
   },
   {
     "id": "us-army-atp-3-06",
@@ -2699,7 +2860,8 @@
       "MCRP 3-31.6",
       "NTTP 3-09.2",
       "AFTTP 3-2.6"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-09-34",
@@ -2722,7 +2884,8 @@
       "MCRP 3-31.4",
       "NTTP 3-09.2.1",
       "AFTTP 3-2.59"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-09-42",
@@ -2856,7 +3019,8 @@
       "MCRP 10-10E.12",
       "NTTP 3-11.26",
       "AFTTP 3-2.60"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-11-36",
@@ -2878,7 +3042,8 @@
     "local_pdf": null,
     "also_published_as": [
       "MCRP 10-10E.1 | NTTP 3-11.34 | AFTTP 3-2.70"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-11-37",
@@ -2916,7 +3081,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034446",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-11-42",
@@ -3088,6 +3254,24 @@
     "local_pdf": null
   },
   {
+    "id": "us-army-atp-3-13-4",
+    "title": "Army Deception Activities Tactics, Techniques, and Procedures",
+    "designation": "ATP 3-13.4",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "information"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "B",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028667",
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
     "id": "us-army-atp-3-13-5",
     "title": "Soldier and Leader Engagement",
     "designation": "ATP 3-13.5",
@@ -3103,6 +3287,24 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024233",
     "local_pdf": null
+  },
+  {
+    "id": "us-army-atp-3-14-1",
+    "title": "Army Space Control Operations",
+    "designation": "ATP 3-14.1",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "space"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032287",
+    "local_pdf": null,
+    "classification": "SECRET"
   },
   {
     "id": "us-army-atp-3-14-3",
@@ -3176,7 +3378,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031263",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-18-10",
@@ -3194,7 +3397,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034387",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-18-11",
@@ -3266,6 +3470,60 @@
     "local_pdf": null
   },
   {
+    "id": "us-army-atp-3-18-16",
+    "title": "Preparation of the Environment",
+    "designation": "ATP 3-18.16",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "intelligence"
+    ],
+    "language": "en",
+    "year": 2018,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004230",
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-atp-3-18-20",
+    "title": "Advanced Special Operations Techniques",
+    "designation": "ATP 3-18.20",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024022",
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
+    "id": "us-army-atp-3-18-3",
+    "title": "Special Forces Direct Action Operations",
+    "designation": "ATP 3-18.3",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "special operations"
+    ],
+    "language": "en",
+    "year": 2021,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023382",
+    "local_pdf": null,
+    "classification": "CONFIDENTIAL"
+  },
+  {
     "id": "us-army-atp-3-18-4",
     "title": "Special Forces Special Reconnaissance",
     "designation": "ATP 3-18.4",
@@ -3282,6 +3540,26 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1023902",
     "local_pdf": null
+  },
+  {
+    "id": "us-army-atp-3-18-72",
+    "title": "Special Forces Personnel Recovery",
+    "designation": "ATP 3-18.72",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "special operations",
+      "personnel and support",
+      "survival and personnel recovery"
+    ],
+    "language": "en",
+    "year": 2024,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029168",
+    "local_pdf": null,
+    "classification": "SECRET"
   },
   {
     "id": "us-army-atp-3-20-15",
@@ -3710,7 +3988,8 @@
     "local_pdf": null,
     "also_published_as": [
       "MCRP 10-10.1C"
-    ]
+    ],
+    "classification": "FOUO"
   },
   {
     "id": "us-army-atp-3-34-22",
@@ -3958,7 +4237,8 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022593",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-37-34",
@@ -4012,7 +4292,8 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026179",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-39-12-1",
@@ -4046,7 +4327,8 @@
     "distribution_statement": "F",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028682",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-39-20",
@@ -4084,7 +4366,8 @@
     "local_pdf": null,
     "also_published_as": [
       "MCRP 10-10F.5 | NTTP 3-07.8 | AFTTP 3-2.7 | CGTTP 3-93.10"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-39-30",
@@ -4118,7 +4401,8 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024566",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-39-33",
@@ -4152,7 +4436,8 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024681",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-39-35",
@@ -4206,7 +4491,8 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025932",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-50-20",
@@ -4281,7 +4567,8 @@
       "MCRP 3-05.1",
       "NTTP 3-50.3",
       "AFTTP 3-2.26"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-52-1",
@@ -4386,6 +4673,24 @@
     "local_pdf": null
   },
   {
+    "id": "us-army-atp-3-53-5",
+    "title": "Psychological Operations Forces and Military Deception",
+    "designation": "ATP 3-53.5",
+    "country": "United States",
+    "branch": "Army",
+    "doctrine_level": "tactics/techniques",
+    "topics": [
+      "information"
+    ],
+    "language": "en",
+    "year": 2025,
+    "distribution_statement": "F",
+    "status": "current",
+    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030920",
+    "local_pdf": null,
+    "classification": "SECRET"
+  },
+  {
     "id": "us-army-atp-3-55-3",
     "title": "Multi-Service Tactics, Techniques, and Procedures for Intelligence, Surveillance, and Reconnaissance Optimization",
     "designation": "ATP 3-55.3",
@@ -4405,7 +4710,8 @@
     "local_pdf": null,
     "also_published_as": [
       "MCRP 2-10A.8 | NTTP 2-01.3 | AFTTP 3-2.88 | STTP 2-9001"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-55-4",
@@ -4446,7 +4752,8 @@
       "MCRP 2-10A.4",
       "NTTP 3-55.13",
       "AFTTP 3-2.2"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-57-10",
@@ -4612,7 +4919,8 @@
     "local_pdf": null,
     "also_published_as": [
       "MCRP 3-31.5 | NTTP 3-60.1 | AFTTP 3-2.3 | STTP 3-9001"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-60-2",
@@ -4655,7 +4963,8 @@
       "MCRP 10-10E.9",
       "NTTP 3-72.1",
       "AFTTP 3-2.65"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-75",
@@ -4690,7 +4999,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032899",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-90-1",
@@ -4765,7 +5075,8 @@
     "also_published_as": [
       "MCTP 3-34A",
       "MCWP 3-17.8"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-90-40",
@@ -4786,7 +5097,8 @@
     "local_pdf": null,
     "also_published_as": [
       "MCTP 10-10H | AFTTP 3-2.71"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-90-5",
@@ -4841,7 +5153,8 @@
     "local_pdf": null,
     "also_published_as": [
       "MCTP 3-34B"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-90-96",
@@ -5102,7 +5415,8 @@
       "MCRP 3-40F.7",
       "NTTP 4-01.6",
       "AFTTP 3-2.58"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-4-02-1",
@@ -5653,7 +5967,8 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030908",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-4-32-1",
@@ -6192,7 +6507,8 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033164",
-    "local_pdf": null
+    "local_pdf": null,
+    "classification": "CUI"
   },
   {
     "id": "us-army-atp-6-01-1",
@@ -7449,7 +7765,8 @@
       "NTTP 3-05.19",
       "AFTTP 3-2.73",
       "USSOCOM PUB 3-33"
-    ]
+    ],
+    "classification": "CUI"
   },
   {
     "id": "us-army-fm-6-22",

@@ -15,6 +15,21 @@ const OPEN = new Set(["A", "public-domain", "public-release"]);
 const REHOSTABLE = new Set(["A", "public-domain"]);
 const RESTRICTED = new Set(["B", "C", "D", "E", "F", "restricted"]);
 const LEVEL_LABEL = { "tactics/techniques": "tactics and techniques" };
+// Classified publications are title-only references, listed apart from the main results.
+const CLASSIFIED = new Set(["CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"]);
+const FUSE_OPTIONS = {
+  keys: [
+    { name: "designation", weight: 3 },
+    { name: "_designation_compact", weight: 3 },
+    { name: "also_published_as", weight: 2 },
+    { name: "title", weight: 2 },
+    { name: "topics", weight: 1 },
+  ],
+  useExtendedSearch: true,
+  threshold: 0.3,
+  ignoreLocation: true,
+  minMatchCharLength: 2,
+};
 
 // Everyday words -> the wording doctrine titles actually use.
 const SYNONYMS = {
@@ -47,8 +62,10 @@ const state = {
 };
 const expanded = new Set(); // facets the user expanded past FACET_PREVIEW
 
-let entries = [];
+let entries = []; // main catalogue
+let classified = []; // classified, title-only references
 let fuse;
+let fuseClassified;
 
 // ---------- URL state (shareable searches) ----------
 function readUrl() {
@@ -67,9 +84,9 @@ function writeUrl() {
 }
 
 // ---------- search ----------
-function searchHits() {
+function searchHits(list = entries, index = fuse) {
   const q = state.q.trim();
-  if (!q) return [...entries].sort(byNumber);
+  if (!q) return [...list].sort(byNumber);
 
   // Designation-like queries match the number exactly:
   //   with letters ("atp 3-21.8", "fm30", "JDN 1/23", "mcrp 3-31.3") by prefix,
@@ -82,10 +99,10 @@ function searchHits() {
     const sq = strict(q);
     for (const [form, query] of [["_strict", sq], ["_codes", cq]]) {
       const hit = (code) => (lettered ? code.startsWith(query) : code.replace(/^[a-z]+/, "").startsWith(query));
-      const exact = entries
+      const exact = list
         .filter((e) => e[form].some(hit))
         .sort((a, b) => a._designation_compact.length - b._designation_compact.length || byNumber(a, b));
-      if (exact.length) return exact;
+      if (exact.length) return Object.assign(exact, { exact: true });
     }
   }
 
@@ -98,7 +115,7 @@ function searchHits() {
     .filter(Boolean)
     .map((w) => SYNONYMS[w] ?? w);
   if (!words.length) return [];
-  return fuse.search(words.join(" ")).map((r) => r.item);
+  return index.search(words.join(" ")).map((r) => r.item);
 }
 
 function sorted(list) {
@@ -258,9 +275,29 @@ function renderEmpty() {
   );
 }
 
+function renderClassified(list) {
+  const box = $("#classified");
+  box.hidden = list.length === 0;
+  if (!list.length) return;
+  $("#classified-count").textContent = list.length.toLocaleString("en");
+  $("#classified-list").replaceChildren(...list.map((m) =>
+    el("li", {},
+      el("span", { class: "c-number" }, m.designation),
+      el("span", { class: "c-title" }, m.title),
+      el("span", { class: "c-level" }, cap(m.classification.toLowerCase())),
+      isHttp(m.source_url)
+        ? el("a", { href: m.source_url, target: "_blank", rel: "noopener noreferrer",
+            "aria-label": `Army record for ${m.designation} (opens in a new tab)` }, "Army record")
+        : el("span", {}, ""))
+  ));
+}
+
 function update() {
   writeUrl();
-  const hits = searchHits();
+  let hits = searchHits();
+  const classifiedHits = searchHits(classified, fuseClassified);
+  // A number that matches exactly in the classified list shouldn't fall back to fuzzy matches here.
+  if (classifiedHits.exact && !hits.exact) hits = [];
   const results = sorted(hits.filter((e) => passes(e)));
   renderFacets(hits);
 
@@ -273,6 +310,12 @@ function update() {
   const left = results.length - page.length;
   more.hidden = left <= 0;
   more.textContent = `Show ${Math.min(left, PAGE)} more (${left.toLocaleString("en")} left)`;
+
+  const classifiedShown = classifiedHits.filter((e) => passes(e));
+  renderClassified(classifiedShown);
+  if (!results.length && classifiedShown.length) {
+    $("#empty").replaceChildren(el("p", {}, "No unclassified publications match. The classified list below has the match."));
+  }
 
   const active = FACETS.reduce((n, [f]) => n + state.selected[f].size, 0);
   const q = state.q.trim();
@@ -308,7 +351,8 @@ function describeHoldings() {
   const named = countries.map((c) => (c === "NATO" ? c : `the ${c}`).replace("the Ukraine", "Ukraine"));
   const list = named.length > 1 ? `${named.slice(0, -1).join(", ")} and ${named.at(-1)}` : named[0];
   $("#holdings").textContent =
-    `${plural(entries.length, "doctrine publication")} from ${list}, each linked to its official source.`;
+    `${plural(entries.length, "doctrine publication")} from ${list}, each linked to its official source.` +
+    (classified.length ? ` Titles of ${classified.length} classified publications from the Army's public index are listed separately.` : "");
 }
 
 // ---------- boot ----------
@@ -324,24 +368,15 @@ async function init() {
     return;
   }
 
-  for (const e of entries) {
+  classified = entries.filter((e) => CLASSIFIED.has(e.classification));
+  entries = entries.filter((e) => !CLASSIFIED.has(e.classification));
+  for (const e of [...entries, ...classified]) {
     e._designation_compact = compact(e.designation);
     e._codes = [e.designation, ...(e.also_published_as ?? [])].map(compact);
     e._strict = [e.designation, ...(e.also_published_as ?? [])].map(strict);
   }
-  fuse = new Fuse(entries, {
-    keys: [
-      { name: "designation", weight: 3 },
-      { name: "_designation_compact", weight: 3 },
-      { name: "also_published_as", weight: 2 },
-      { name: "title", weight: 2 },
-      { name: "topics", weight: 1 },
-    ],
-    useExtendedSearch: true,
-    threshold: 0.3,
-    ignoreLocation: true,
-    minMatchCharLength: 2,
-  });
+  fuse = new Fuse(entries, FUSE_OPTIONS);
+  fuseClassified = new Fuse(classified, FUSE_OPTIONS);
   describeHoldings();
 
   const q = $("#q");

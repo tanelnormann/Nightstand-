@@ -6,8 +6,10 @@ distribution restriction code. Responses are cached in .cache/ (delete it to ref
 
     python3 scripts/importers/armypubs.py [--public-only] [ADP FM ATP]
 
-Classified publications (CONFIDENTIAL and above) are always skipped. --public-only also skips
-everything that isn't Distribution A.
+Classified publications (CONFIDENTIAL and above) are kept as title-only records with a
+`classification` field: their records are in the Army's public index, but the documents are not
+publicly available. The site lists them separately. --public-only skips everything that isn't
+Distribution A, which includes all classified publications.
 """
 
 import html
@@ -77,7 +79,7 @@ def main(series, public_only=False):
             detail = fetch(f"{BASE}Details_Printer.aspx?PUB_ID={pub_id}", f"armypubs/detail-{pub_id}.html")
             dist = distribution(field(detail, "Dist Restriction Code"))
             classification = field(detail, "Security Classification").upper()
-            if classification not in UNCLASSIFIED or (public_only and dist != "A"):
+            if public_only and dist != "A":
                 skipped.append(f"{number} ({classification or 'unknown'}, {dist})")
                 continue
             m = re.match(r"(\d{2})/(\d{2})/(\d{4})", date.strip())
@@ -99,6 +101,8 @@ def main(series, public_only=False):
             }
             if aliases:
                 entry["also_published_as"] = aliases
+            if classification and classification != "UNCLASSIFIED":
+                entry["classification"] = classification
             entries.append(entry)
             if n % 25 == 0:
                 print(f"  {s} {n}/{len(rows)}", flush=True)
