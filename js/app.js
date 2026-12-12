@@ -137,7 +137,9 @@ function searchHits(list = entries, index = fuse) {
 
   // A series name alone ("mcdp", "jdp", "atp") lists that series in number order.
   if (/^[a-z]{2,6}$/.test(cq)) {
-    const series = list.filter((e) => e._strict.some((code) => new RegExp(`^${cq}[-\\d]`).test(code))).sort(byNumber);
+    const re = new RegExp(`^${cq}[-\\d]`);
+    const own = (e) => (re.test(e._strict[0]) ? 0 : 1); // the series' own numbers before co-published ones
+    const series = list.filter((e) => e._strict.some((code) => re.test(code))).sort((a, b) => own(a) - own(b) || byNumber(a, b));
     if (series.length) return Object.assign(series, { exact: true });
   }
 

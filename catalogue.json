@@ -2688,7 +2688,10 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007587",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN18485-ATP_3-04.19-000-WEB-1.pdf",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCTP 13-10L"
+    ]
   },
   {
     "id": "us-army-atp-3-04-20",
@@ -3434,7 +3437,10 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034445",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN48133-ATP_3-11.37-000-WEB-1.pdf",
-    "local_pdf": null
+    "local_pdf": null,
+    "also_published_as": [
+      "MCRP 10-10E.7"
+    ]
   },
   {
     "id": "us-army-atp-3-11-37a",
@@ -4454,7 +4460,8 @@
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN37985-ATP_3-34.40-000-WEB-1.pdf",
     "local_pdf": null,
     "also_published_as": [
-      "MCTP 3-40D(MCWP 3-17.7)"
+      "MCTP 3-40D(MCWP 3-17.7)",
+      "MCTP 3-40D"
     ]
   },
   {
@@ -4537,7 +4544,8 @@
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ATP%203-34x81%20C1%20INCL%20FINAL%20WEB.pdf",
     "local_pdf": null,
     "also_published_as": [
-      "MCWP 3-17.4"
+      "MCWP 3-17.4",
+      "MCRP 3-34.3"
     ]
   },
   {
@@ -6215,7 +6223,8 @@
     "also_published_as": [
       "MCRP 4-11.1F",
       "NTTP 4-02.7",
-      "AFTTP 3-42.3"
+      "AFTTP 3-42.3",
+      "MCRP 3-40A.6"
     ]
   },
   {
@@ -6279,7 +6288,8 @@
     "also_published_as": [
       "MCRP 4-11.1B",
       "NTRP 4-02.21",
-      "AFMAN 44-161(I)"
+      "AFMAN 44-161(I)",
+      "MCRP 3-40A.2"
     ]
   },
   {
@@ -6350,7 +6360,8 @@
     "also_published_as": [
       "MCRP 4-11H",
       "NTTP 4-09.1",
-      "AFTTP 3-2.41"
+      "AFTTP 3-2.41",
+      "MCRP 3-40B.6"
     ]
   },
   {
@@ -7994,7 +8005,8 @@
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43742-FM_3-24-002-WEB-7.pdf",
     "local_pdf": null,
     "also_published_as": [
-      "MCWP 3-33.5"
+      "MCWP 3-33.5",
+      "MCWP 3-02"
     ]
   },
   {
@@ -12706,11 +12718,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "theory of war",
       "maneuver warfare"
     ],
-    "language": "en",
     "year": 1997,
     "distribution_statement": "A",
     "status": "current",
@@ -12725,11 +12737,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "operations",
       "maritime and amphibious"
     ],
-    "language": "en",
     "year": 2011,
     "distribution_statement": "A",
     "status": "current",
@@ -12744,10 +12756,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "strategy and campaigning"
     ],
-    "language": "en",
     "year": 1997,
     "distribution_statement": "A",
     "status": "current",
@@ -12762,10 +12774,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "strategy and campaigning"
     ],
-    "language": "en",
     "year": 1997,
     "distribution_statement": "A",
     "status": "current",
@@ -12780,11 +12792,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "maneuver warfare",
       "small unit tactics"
     ],
-    "language": "en",
     "year": 1997,
     "distribution_statement": "A",
     "status": "current",
@@ -12799,10 +12811,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "strategy and campaigning"
     ],
-    "language": "en",
     "year": 2020,
     "distribution_statement": "A",
     "status": "current",
@@ -12817,10 +12829,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "intelligence"
     ],
-    "language": "en",
     "year": 1997,
     "distribution_statement": "A",
     "status": "current",
@@ -12841,11 +12853,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "maritime and amphibious",
       "operations"
     ],
-    "language": "en",
     "year": 1998,
     "distribution_statement": "A",
     "status": "current",
@@ -12860,10 +12872,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "sustainment"
     ],
-    "language": "en",
     "year": 2023,
     "distribution_statement": "A",
     "status": "current",
@@ -12878,11 +12890,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
-    "topics": [
-      "planning and analysis",
-      "command and control"
-    ],
     "language": "en",
+    "topics": [
+      "planning and analysis"
+    ],
     "year": 1997,
     "distribution_statement": "A",
     "status": "current",
@@ -12897,10 +12908,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "command and control"
     ],
-    "language": "en",
     "year": 1996,
     "distribution_statement": "A",
     "status": "current",
@@ -12915,11 +12926,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "training",
       "leadership"
     ],
-    "language": "en",
     "year": 2020,
     "distribution_statement": "A",
     "status": "current",
@@ -12940,10 +12951,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "fundamental",
+    "language": "en",
     "topics": [
       "information"
     ],
-    "language": "en",
     "year": 2022,
     "distribution_statement": "A",
     "status": "current",
@@ -12964,52 +12975,71 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
-    "topics": [
-      "echelons and formations"
-    ],
     "language": "en",
+    "topics": [
+      "general"
+    ],
     "year": 2023,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900696/mcrp-1-101-formerly-mcrp-5-12d/",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900696/mcrp-1-101/",
     "pdf_url": null,
     "local_pdf": null
   },
   {
     "id": "usmc-mcrp-12-10a-1",
-    "title": "Small Unit Leader's Guide to Mountain Warfare Operations",
+    "title": "Small Unit Leader's Guide to Mountain Warfare",
     "designation": "MCRP 12-10A.1",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "special environments",
       "leadership"
     ],
-    "language": "en",
     "year": 2025,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900592/",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900592/mcrp-12-10a1-wch-1/",
     "pdf_url": null,
     "local_pdf": null
   },
   {
     "id": "usmc-mcrp-12-10a-2",
-    "title": "Mountain Leader's Guide to Winter Operations",
+    "title": "Winter Mountain Leader's Guide to Mountain Warfare",
     "designation": "MCRP 12-10A.2",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "special environments",
       "leadership"
     ],
-    "language": "en",
     "year": 2026,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900593/",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900593/mcrp-12-10a2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-12-10a-3",
+    "title": "Mountain Leader’s Guide to Mountain Warfare Operations",
+    "designation": "MCRP 12-10A.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "special environments",
+      "leadership"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1654358/mcrp-12-10a3/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13019,16 +13049,34 @@
     "designation": "MCRP 12-10B.1",
     "country": "United States",
     "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "urban operations"
-    ],
+    "doctrine_level": "reference",
     "language": "en",
+    "topics": [
+      "terrain and navigation"
+    ],
     "year": null,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/Portals/1/Publications/MCRP%2012-10B.1%20GN.pdf?ver=2020-02-12-121429-267",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900535/mcrp-12-10b1/",
     "pdf_url": "https://www.marines.mil/Portals/1/Publications/MCRP%2012-10B.1%20GN.pdf?ver=2020-02-12-121429-267",
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10-3",
+    "title": "Naval Amphibious Surf Manual",
+    "designation": "MCRP 2-10.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "maritime and amphibious"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3948684/mcrp-2-103/",
+    "pdf_url": null,
     "local_pdf": null
   },
   {
@@ -13038,15 +13086,106 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "intelligence",
       "communications and cyber"
     ],
-    "language": "en",
     "year": 2022,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899776/mcrp-2-10a1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10a-2",
+    "title": "Counterintelligence and Human Intelligence",
+    "designation": "MCRP 2-10A.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "intelligence"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4054055/mcrp-2-10a2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10a-5",
+    "title": "Remote Sensor Operations",
+    "designation": "MCRP 2-10A.5",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900503/mcrp-2-10a5/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10a-6",
+    "title": "Ground Reconnaissance Operations",
+    "designation": "MCRP 2-10A.6",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "reconnaissance"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900711/mcrp-2-10a6/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10a-7",
+    "title": "Reconnaissance Reports Guide",
+    "designation": "MCRP 2-10A.7",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "reconnaissance"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900504/mcrp-2-10a7/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10a-9",
+    "title": "Air Intelligence",
+    "designation": "MCRP 2-10A.9",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "intelligence",
+      "air operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2500854/mcrp-2-10a9/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13057,14 +13196,163 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "intelligence"
     ],
-    "language": "en",
     "year": 2023,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1654393/mcrp-2-10b1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10b-4",
+    "title": "Geospatial Intelligence",
+    "designation": "MCRP 2-10B.4",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "intelligence",
+      "terrain and navigation"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900520/mcrp-2-10b4/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-2-10b-6",
+    "title": "Meteorological and Oceanographic",
+    "designation": "MCRP 2-10B.6",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1485681/mcrp-2-10b6/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-01-1",
+    "title": "Rifle Marksmanship",
+    "designation": "MCRP 3-01.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4608585/mcrp-3-011-werratum/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-01-2",
+    "title": "Pistol Marksmanship",
+    "designation": "MCRP 3-01.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4608555/mcrp-3-012-werratum/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-01b-1",
+    "title": "Helicopter Rope Suspension Technique (HRST) Operations",
+    "designation": "MCRP 3-01B.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "aviation"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899845/mcrp-3-01b1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-03a-1",
+    "title": "Civil Affairs Tactics, Techniques, and Procedures",
+    "designation": "MCRP 3-03A.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "special operations",
+      "stability and irregular warfare"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4076374/mcrp-3-03a1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-03a-2",
+    "title": "MAGTF Civil-Military Operations Planning",
+    "designation": "MCRP 3-03A.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "planning and analysis",
+      "stability and irregular warfare",
+      "command and control"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1654458/mcrp-3-03a2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-10a-1",
+    "title": "Infantry Battalion Operations",
+    "designation": "MCRP 3-10A.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "infantry",
+      "echelons and formations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2325356/mcrp-3-10a1/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13074,16 +13362,35 @@
     "designation": "MCRP 3-10A.2",
     "country": "United States",
     "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
+    "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "infantry",
       "small unit tactics"
     ],
-    "language": "en",
     "year": 2024,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1780135/mcrp-3-10a2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-10a-3",
+    "title": "Marine Infantry Platoon",
+    "designation": "MCRP 3-10A.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "infantry",
+      "small unit tactics"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2500719/mcrp-3-10a3/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13094,11 +13401,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "weapons and marksmanship",
       "small unit tactics"
     ],
-    "language": "en",
     "year": 2020,
     "distribution_statement": "A",
     "status": "current",
@@ -13107,21 +13414,296 @@
     "local_pdf": null
   },
   {
+    "id": "usmc-mcrp-3-10c-1",
+    "title": "Amphibious Combat Vehicle Company",
+    "designation": "MCRP 3-10C.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "small unit tactics",
+      "maritime and amphibious"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4363515/mcrp-3-10c1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-10e-3",
+    "title": "Tactics, Techniques, and Procedures for the Field Artillery Cannon Battery",
+    "designation": "MCRP 3-10E.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "fires"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4608641/mcrp-3-10e3/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-10e-4",
+    "title": "Tactics, Techniques, and Procedures for the Field Artillery Manual Cannon Gunnery",
+    "designation": "MCRP 3-10E.4",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "fires"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900370/mcrp-3-10e4/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-10e-6",
+    "title": "Tactics, Techniques, and Procedures for Marine Artillery Sensor Operations",
+    "designation": "MCRP 3-10E.6",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "fires"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1712848/mcrp-3-10e6/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-10f-2",
+    "title": "Supporting Arms Observer, Spotter, and Controller",
+    "designation": "MCRP 3-10F.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899541/mcrp-3-10f2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-20-3",
+    "title": "Operational Support Airlift",
+    "designation": "MCRP 3-20.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899550/mcrp-3-203/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-20f-11",
+    "title": "Sector Air Defense Commander Handbook",
+    "designation": "MCRP 3-20F.11",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "air defense",
+      "defensive operations",
+      "air operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4608824/mcrp-3-20f11/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mcrp-3-20f-2",
-    "title": "Marine Air Command and Control System Handbook",
+    "title": "Marine Tactical Air Command Center Handbook",
     "designation": "MCRP 3-20F.2",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
-      "command and control",
       "air operations"
     ],
-    "language": "en",
     "year": 2015,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900531/",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900531/mcrp-3-20f2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-20f-3",
+    "title": "MAGTF Aviation Site Command Handbook",
+    "designation": "MCRP 3-20F.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "aviation"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900587/mcrp-3-20f3/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-20f-5",
+    "title": "Direct Air Support Center Handbook",
+    "designation": "MCRP 3-20F.5",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "air operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899547/mcrp-3-20f5/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-20f-7",
+    "title": "Marine Air Traffic Control Company",
+    "designation": "MCRP 3-20F.7",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "small unit tactics",
+      "air operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899548/mcrp-3-20f7/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-30-7",
+    "title": "Commander's Tactical Handbook",
+    "designation": "MCRP 3-30.7",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899844/mcrp-3-307/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-30-8",
+    "title": "Marine Expeditionary Force Information Group Operations",
+    "designation": "MCRP 3-30.8",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "information",
+      "maritime and amphibious"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3962405/mcrp-3-308/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-30c-1",
+    "title": "MAGTF Rear Area Security",
+    "designation": "MCRP 3-30C.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4518801/mcrp-3-30c1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-30d-1",
+    "title": "Religious Lay Leaders Handbook",
+    "designation": "MCRP 3-30D.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "leadership",
+      "personnel and support"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900626/mcrp-3-30d1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-30d-2",
+    "title": "Devotional Field Book",
+    "designation": "MCRP 3-30D.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899528/mcrp-3-30d2/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13132,14 +13714,396 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "communications and cyber"
     ],
-    "language": "en",
     "year": 2016,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899562/mcrp-3-32d1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40a-7",
+    "title": "Patient Movement",
+    "designation": "MCRP 3-40A.7",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1739363/mcrp-3-40a7/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40b-5",
+    "title": "Petroleum Operations",
+    "designation": "MCRP 3-40B.5",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1132614/mcrp-3-40b5/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40b-7",
+    "title": "Waste Management for Deployed Forces",
+    "designation": "MCRP 3-40B.7",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610197/mcrp-3-40b7/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40d-12",
+    "title": "Construction Estimating",
+    "designation": "MCRP 3-40D.12",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "engineering"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1132174/mcrp-3-40d12-w-ch-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40d-14",
+    "title": "Water Support Operations",
+    "designation": "MCRP 3-40D.14",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1130631/mcrp-3-40d14-w-ch-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40d-3",
+    "title": "Carpentry",
+    "designation": "MCRP 3-40D.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610235/mcrp-3-40d3/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40d-4",
+    "title": "Concrete and Masonry",
+    "designation": "MCRP 3-40D.4",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610257/mcrp-3-40d4/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40d-6",
+    "title": "Construction Project Management",
+    "designation": "MCRP 3-40D.6",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "engineering"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1132444/mcrp-3-40d6/",
+    "pdf_url": null,
+    "local_pdf": null,
+    "also_published_as": [
+      "NTRP 4-04.2.5"
+    ]
+  },
+  {
+    "id": "usmc-mcrp-3-40d-9",
+    "title": "Earthmoving Operations",
+    "designation": "MCRP 3-40D.9",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4567810/mcrp-3-40d9-wch-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40e-1",
+    "title": "Ground Equipment Battle Damage Assessment, Repair and Recovery",
+    "designation": "MCRP 3-40E.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "survival and personnel recovery"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2500821/mcrp-3-40e1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-3-40g-1",
+    "title": "Expeditionary Food Service",
+    "designation": "MCRP 3-40G.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "maritime and amphibious"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899524/mcrp-3-40g1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-6-10-1",
+    "title": "Spiritual Fitness Leader's Guide",
+    "designation": "MCRP 6-10.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "physical fitness",
+      "leadership"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3498695/mcrp-6-101/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20a-1",
+    "title": "Training Plan Design",
+    "designation": "MCRP 7-20A.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3322158/mcrp-7-20a1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20a-2",
+    "title": "Event and Exercise Design",
+    "designation": "MCRP 7-20A.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3322210/mcrp-7-20a2/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20a-3",
+    "title": "Simulation Training Guide",
+    "designation": "MCRP 7-20A.3",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3322412/mcrp-7-20a3/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20a-4",
+    "title": "Evaluations and Assessments",
+    "designation": "MCRP 7-20A.4",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3322503/mcrp-7-20a4/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20a-5",
+    "title": "Training Data Management",
+    "designation": "MCRP 7-20A.5",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3322512/mcrp-7-20a5/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20b-1",
+    "title": "Operational Training Ranges Required Capabilities",
+    "designation": "MCRP 7-20B.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1131213/mcrp-7-20b1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20b-5",
+    "title": "Marine Corps Water Survival",
+    "designation": "MCRP 7-20B.5",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "survival and personnel recovery"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1320966/mcrp-7-20b5/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20c-1",
+    "title": "Marine Corps Physical Fitness",
+    "designation": "MCRP 7-20C.1",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "physical fitness"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4155205/mcrp-7-20c1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcrp-7-20c-2",
+    "title": "Marine Corps Social Fitness",
+    "designation": "MCRP 7-20C.2",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "reference",
+    "language": "en",
+    "topics": [
+      "physical fitness"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4673047/mcrp-7-20c2/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13150,10 +14114,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "weapons and marksmanship"
     ],
-    "language": "en",
     "year": 2012,
     "distribution_statement": "A",
     "status": "current",
@@ -13168,10 +14132,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "reference",
+    "language": "en",
     "topics": [
       "weapons and marksmanship"
     ],
-    "language": "en",
     "year": 2003,
     "distribution_statement": "A",
     "status": "current",
@@ -13180,20 +14144,110 @@
     "local_pdf": null
   },
   {
+    "id": "usmc-mctp-10-10d",
+    "title": "Explosive Ordnance Disposal",
+    "designation": "MCTP 10-10D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "explosive ordnance"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1131978/mctp-10-10d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-10-10f",
+    "title": "Military Police Operations",
+    "designation": "MCTP 10-10F",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "protection and military police"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1131845/mctp-10-10f/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-10-10g",
+    "title": "Multi-Service Tactics, Techniques, and Procedures for Emergency Management",
+    "designation": "MCTP 10-10G",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "joint and multinational"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2995279/mctp-10-10g/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-11-10b",
+    "title": "The Commander's Handbook on the Law of Naval Operations",
+    "designation": "MCTP 11-10B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "maritime and amphibious"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900555/mctp-11-10b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mctp-12-10a",
-    "title": "Mountain Warfare Operations",
+    "title": "Mountain Warfare",
     "designation": "MCTP 12-10A",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "special environments"
     ],
-    "language": "en",
     "year": 2024,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900702/mctp-12-10a-formerly-mcwp-3-351/",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900702/mctp-12-10a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-13-10b",
+    "title": "Combat Cargo Operations Handbook",
+    "designation": "MCTP 13-10B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900619/mctp-13-10b/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13204,10 +14258,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "general"
     ],
-    "language": "en",
     "year": 2016,
     "distribution_statement": "A",
     "status": "current",
@@ -13222,10 +14276,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "maritime and amphibious"
     ],
-    "language": "en",
     "year": 2007,
     "distribution_statement": "A",
     "status": "current",
@@ -13240,10 +14294,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "intelligence"
     ],
-    "language": "en",
     "year": 2004,
     "distribution_statement": "A",
     "status": "current",
@@ -13258,28 +14312,29 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "intelligence"
     ],
-    "language": "en",
     "year": 2016,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899571/",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899571/mctp-2-10b/",
     "pdf_url": null,
     "local_pdf": null
   },
   {
     "id": "usmc-mctp-2-10c",
-    "title": "MAGTF Intelligence Dissemination",
+    "title": "Marine Air-Ground Task Force Intelligence Dissemination",
     "designation": "MCTP 2-10C",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
-    "topics": [
-      "intelligence"
-    ],
     "language": "en",
+    "topics": [
+      "intelligence",
+      "air operations"
+    ],
     "year": null,
     "distribution_statement": "A",
     "status": "current",
@@ -13294,10 +14349,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "reconnaissance"
     ],
-    "language": "en",
     "year": 2020,
     "distribution_statement": "A",
     "status": "current",
@@ -13312,11 +14367,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "aviation",
       "air operations"
     ],
-    "language": "en",
     "year": 2019,
     "distribution_statement": "A",
     "status": "current",
@@ -13331,14 +14386,14 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "weapons and marksmanship"
     ],
-    "language": "en",
     "year": 2022,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900523/",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900523/mctp-3-01c/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13349,11 +14404,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "fires",
       "weapons and marksmanship"
     ],
-    "language": "en",
     "year": 2019,
     "distribution_statement": "A",
     "status": "current",
@@ -13368,11 +14423,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "stability and irregular warfare",
       "air operations"
     ],
-    "language": "en",
     "year": 2023,
     "distribution_statement": "A",
     "status": "current",
@@ -13387,14 +14442,87 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "joint and multinational"
     ],
-    "language": "en",
     "year": 2015,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1676185/mctp-3-03c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-03d",
+    "title": "Security Cooperation",
+    "designation": "MCTP 3-03D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "joint and multinational"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2402745/mctp-3-03d/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-10a",
+    "title": "Infantry Regiment Operations",
+    "designation": "MCTP 3-10A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "infantry"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4610315/mctp-3-10a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-10c",
+    "title": "Employment of Assault Amphibious Vehicles",
+    "designation": "MCTP 3-10C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "maritime and amphibious"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899538/mctp-3-10c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-10d",
+    "title": "Employment of Light Armored Reconnaissance Units",
+    "designation": "MCTP 3-10D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "armor",
+      "reconnaissance"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900329/mctp-3-10d/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13405,10 +14533,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "fires"
     ],
-    "language": "en",
     "year": 2007,
     "distribution_statement": "A",
     "status": "current",
@@ -13423,15 +14551,15 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "aviation",
       "sustainment"
     ],
-    "language": "en",
     "year": 2012,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900169/mctp-3-20a-formerly-mcwp-3-212",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900169/mctp-3-20a/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13442,10 +14570,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "aviation"
     ],
-    "language": "en",
     "year": 2021,
     "distribution_statement": "A",
     "status": "current",
@@ -13460,14 +14588,33 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "general"
     ],
-    "language": "en",
     "year": 2021,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3390555/mctp-3-20c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-20d",
+    "title": "Offensive Air Support",
+    "designation": "MCTP 3-20D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "offensive operations",
+      "air operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899545/mctp-3-20d/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13478,10 +14625,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "general"
     ],
-    "language": "en",
     "year": 2022,
     "distribution_statement": "A",
     "status": "current",
@@ -13496,11 +14643,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "reconnaissance",
       "air operations"
     ],
-    "language": "en",
     "year": 2007,
     "distribution_statement": "A",
     "status": "current",
@@ -13509,20 +14656,75 @@
     "local_pdf": null
   },
   {
+    "id": "usmc-mctp-3-30a",
+    "title": "Command and Staff Action",
+    "designation": "MCTP 3-30A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "command and control"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2325814/mctp-3-30a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-30b",
+    "title": "Information Knowledge Management",
+    "designation": "MCTP 3-30B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "command and control",
+      "information"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899561/mctp-3-30b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mctp-3-30c",
-    "title": "Rear Area Operations",
+    "title": "Rear Operations",
     "designation": "MCTP 3-30C",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "general"
     ],
-    "language": "en",
     "year": 2026,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4518912/mctp-3-30c/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-30d",
+    "title": "Religious Ministry in the United States Marine Corps",
+    "designation": "MCTP 3-30D",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "personnel and support"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1503866/mctp-3-30d/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13533,10 +14735,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "medical"
     ],
-    "language": "en",
     "year": 2011,
     "distribution_statement": "A",
     "status": "current",
@@ -13545,16 +14747,89 @@
     "local_pdf": null
   },
   {
+    "id": "usmc-mctp-3-30f",
+    "title": "Marine Corps Public Affairs",
+    "designation": "MCTP 3-30F",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "information"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899553/mctp-3-30f/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-30g",
+    "title": "Marine Corps Manpower and Personnel Administration",
+    "designation": "MCTP 3-30G",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "personnel and support"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2081041/mctp-3-30g/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-31b",
+    "title": "Marine Air-Ground Task Force Targeting",
+    "designation": "MCTP 3-31B",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "fires",
+      "air operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4183800/mctp-3-31b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-32a",
+    "title": "Marine Air Ground Task Force Combat Camera",
+    "designation": "MCTP 3-32A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "air operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900403/mctp-3-32a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mctp-3-32b",
-    "title": "Operations Security",
+    "title": "Operations Security (OPSEC)",
     "designation": "MCTP 3-32B",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "general"
     ],
-    "language": "en",
     "year": 2017,
     "distribution_statement": "A",
     "status": "current",
@@ -13572,10 +14847,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "information"
     ],
-    "language": "en",
     "year": 2024,
     "distribution_statement": "A",
     "status": "current",
@@ -13585,15 +14860,15 @@
   },
   {
     "id": "usmc-mctp-3-40a",
-    "title": "Health Service Support Operations",
+    "title": "Health Service Support",
     "designation": "MCTP 3-40A",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "medical"
     ],
-    "language": "en",
     "year": 2025,
     "distribution_statement": "A",
     "status": "current",
@@ -13608,14 +14883,32 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "sustainment"
     ],
-    "language": "en",
     "year": 2025,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899787/mctp-3-40b/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-40c",
+    "title": "Operational-Level Logistics",
+    "designation": "MCTP 3-40C",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1129173/mctp-3-40c/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13626,14 +14919,32 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "sustainment"
     ],
-    "language": "en",
     "year": 2020,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2076116/mctp-3-40e/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-3-40f",
+    "title": "Distribution and Transportation Operations",
+    "designation": "MCTP 3-40F",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899565/mctp-3-40f/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13644,10 +14955,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "sustainment"
     ],
-    "language": "en",
     "year": 2019,
     "distribution_statement": "A",
     "status": "current",
@@ -13662,14 +14973,50 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "tactics/techniques",
+    "language": "en",
     "topics": [
       "general"
     ],
-    "language": "en",
     "year": 2024,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899773/mctp-6-10a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mctp-7-20a",
+    "title": "Unit Training Guide",
+    "designation": "MCTP 7-20A",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "tactics/techniques",
+    "language": "en",
+    "topics": [
+      "training"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3322468/mctp-7-20a/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-11-10",
+    "title": "Marine Corps Legal Support",
+    "designation": "MCWP 11-10",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "language": "en",
+    "topics": [
+      "personnel and support"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1640430/mcwp-11-10/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13680,10 +15027,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "doctrine",
+    "language": "en",
     "topics": [
       "intelligence"
     ],
-    "language": "en",
     "year": 2021,
     "distribution_statement": "A",
     "status": "current",
@@ -13697,13 +15044,13 @@
     "designation": "MCWP 3-01",
     "country": "United States",
     "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
+    "doctrine_level": "doctrine",
+    "language": "en",
     "topics": [
       "offensive operations",
       "defensive operations",
       "small unit tactics"
     ],
-    "language": "en",
     "year": 2025,
     "distribution_statement": "A",
     "status": "current",
@@ -13712,21 +15059,57 @@
     "local_pdf": null
   },
   {
+    "id": "usmc-mcwp-3-03",
+    "title": "Stabilization Activities",
+    "designation": "MCWP 3-03",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "language": "en",
+    "topics": [
+      "general"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1130699/mcwp-3-03/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-3-05",
+    "title": "Marine Corps Special Operations",
+    "designation": "MCWP 3-05",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "language": "en",
+    "topics": [
+      "special operations"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1237619/mcwp-3-05/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
     "id": "usmc-mcwp-3-10",
-    "title": "MAGTF Ground Operations",
+    "title": "Ground Combat Operations",
     "designation": "MCWP 3-10",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "doctrine",
+    "language": "en",
     "topics": [
       "land operations",
       "maritime and amphibious"
     ],
-    "language": "en",
     "year": 2008,
     "distribution_statement": "A",
     "status": "current",
-    "source_url": "https://www.marines.mil/portals/1/Publications/MCWP%203-10.pdf?ver=2018-09-20-112713-937",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899778/mcwp-3-10/",
     "pdf_url": "https://www.marines.mil/portals/1/Publications/MCWP%203-10.pdf?ver=2018-09-20-112713-937",
     "local_pdf": null
   },
@@ -13737,10 +15120,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "doctrine",
+    "language": "en",
     "topics": [
       "aviation"
     ],
-    "language": "en",
     "year": 2008,
     "distribution_statement": "A",
     "status": "current",
@@ -13750,19 +15133,74 @@
   },
   {
     "id": "usmc-mcwp-3-30",
-    "title": "MAGTF Command and Control",
+    "title": "Marine Air-Ground Task Force Command and Control",
     "designation": "MCWP 3-30",
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "doctrine",
-    "topics": [
-      "command and control"
-    ],
     "language": "en",
+    "topics": [
+      "command and control",
+      "air operations"
+    ],
     "year": 2023,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3580467/mcwp-3-30/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-3-31",
+    "title": "MAGTF Fires and Effects",
+    "designation": "MCWP 3-31",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "language": "en",
+    "topics": [
+      "fires"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900549/mcwp-3-31/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-3-34",
+    "title": "Engineering Operations",
+    "designation": "MCWP 3-34",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "language": "en",
+    "topics": [
+      "engineering"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900720/mcwp-3-34-wch-1/",
+    "pdf_url": null,
+    "local_pdf": null
+  },
+  {
+    "id": "usmc-mcwp-3-40",
+    "title": "Marine Corps Logistics",
+    "designation": "MCWP 3-40",
+    "country": "United States",
+    "branch": "Marine Corps",
+    "doctrine_level": "doctrine",
+    "language": "en",
+    "topics": [
+      "sustainment"
+    ],
+    "year": null,
+    "distribution_statement": "A",
+    "status": "current",
+    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1114634/mcwp-3-40/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13773,12 +15211,11 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "doctrine",
+    "language": "en",
     "topics": [
       "planning and analysis",
-      "echelons and formations",
       "command and control"
     ],
-    "language": "en",
     "year": 2020,
     "distribution_statement": "A",
     "status": "current",
@@ -13793,10 +15230,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "doctrine",
+    "language": "en",
     "topics": [
       "general"
     ],
-    "language": "en",
     "year": 2024,
     "distribution_statement": "A",
     "status": "current",
@@ -13811,11 +15248,10 @@
     "country": "United States",
     "branch": "Marine Corps",
     "doctrine_level": "doctrine",
-    "topics": [
-      "information",
-      "echelons and formations"
-    ],
     "language": "en",
+    "topics": [
+      "information"
+    ],
     "year": 2024,
     "distribution_statement": "A",
     "status": "current",
