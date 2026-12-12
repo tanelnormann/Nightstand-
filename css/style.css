@@ -221,6 +221,8 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .35
 .entry[data-mark="unknown"] .marking { color: var(--muted); }
 .lifecycle { font-weight: 700; font-size: .8125rem; color: var(--amber); }
 .access a { font-weight: 600; overflow-wrap: anywhere; }
+.access a.pdf { font-weight: 700; }
+.access a.pdf-login, .classified a.pdf-login { font-weight: 600; color: var(--muted); }
 .access .missing { color: var(--muted); }
 
 .empty { padding: 2rem 0; max-width: 36rem; }
@@ -242,12 +244,13 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .35
 .classified p { margin: .3rem 0 .6rem; max-width: 46rem; }
 .classified ol { list-style: none; margin: 0; padding: 0; }
 .classified li {
-  display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) 6.5rem 6rem; gap: .2rem 1rem; align-items: baseline;
+  display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) 6.5rem 10rem; gap: .2rem 1rem; align-items: baseline;
   padding: .3rem 0; border-top: 1px dotted var(--rule);
 }
 .c-number { font-stretch: 72%; font-weight: 700; font-size: .9375rem; color: var(--ink); font-variant-numeric: tabular-nums; }
 .c-level { font-weight: 600; }
 .classified a { color: var(--muted); }
+.c-links { display: flex; gap: .75rem; }
 .classified a:hover { color: var(--ink); }
 
 /* ---------- footer ---------- */

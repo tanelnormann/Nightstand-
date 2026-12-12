@@ -94,6 +94,11 @@ data.forEach((m, i) => {
   if (m.source_url === PLACEHOLDER) warn(`source_url is ${PLACEHOLDER}`);
   else if (!isStr(m.source_url) || !/^https?:\/\//.test(m.source_url)) err("source_url must be an http(s) URL");
 
+  // pdf_url (optional): the publisher's own PDF. May sit behind the publisher's login.
+  if (m.pdf_url !== undefined && m.pdf_url !== null && !(isStr(m.pdf_url) && /^https?:\/\//.test(m.pdf_url))) {
+    err("pdf_url must be an http(s) URL or null");
+  }
+
   // local_pdf: the re-hosting rule
   if (m.local_pdf !== undefined && m.local_pdf !== null) {
     if (!isStr(m.local_pdf)) err("local_pdf must be a path string or null");

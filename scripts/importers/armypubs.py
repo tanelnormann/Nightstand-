@@ -15,6 +15,7 @@ Distribution A, which includes all classified publications.
 import html
 import re
 import sys
+import urllib.parse
 
 from common import fetch, slug, title_case, topics_for, upsert
 
@@ -34,6 +35,16 @@ def field(page, label):
         if line.rstrip(":").strip().lower() == label.lower() and i + 1 < len(lines):
             return lines[i + 1]
     return ""
+
+
+def pdf_link(detail):
+    """The publication's own PDF, from the "Unit Of Issue(s)" cell of its record.
+    Distribution A files are public; B-F and classified files redirect to the Army's login."""
+    m = re.search(r'id="MainContent_uoicontainer">(.*?)</div>', detail, re.S)
+    for href, text in re.findall(r"href='([^']+)'[^>]*>([^<]+)</a>", m.group(1) if m else ""):
+        if text.strip().upper() == "PDF" and href.lower().endswith(".pdf"):
+            return urllib.parse.urljoin(BASE, href).replace(" ", "%20")
+    return None
 
 
 def distribution(code):
@@ -97,6 +108,7 @@ def main(series, public_only=False):
                 "distribution_statement": dist,
                 "status": "current",
                 "source_url": f"{BASE}Details.aspx?PUB_ID={pub_id}",
+                "pdf_url": pdf_link(detail),
                 "local_pdf": None,
             }
             if aliases:

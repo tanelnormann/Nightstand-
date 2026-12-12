@@ -241,12 +241,14 @@ function renderEntry(m) {
 
   const access = el("div", { class: "access" }, el("span", { class: "marking" }, marking(m.distribution_statement)));
   if (m.status && m.status !== "current") access.append(el("span", { class: "lifecycle" }, cap(m.status)));
-  if (isHttp(m.source_url)) {
+  const pdf = pdfLink(m);
+  if (pdf) access.append(pdf);
+  if (isHttp(m.source_url) && m.source_url !== m.pdf_url) {
     access.append(el("a", {
       href: m.source_url, target: "_blank", rel: "noopener noreferrer",
       "aria-label": `${m.designation} on ${host(m.source_url)} (opens in a new tab)`,
     }, host(m.source_url)));
-  } else {
+  } else if (!isHttp(m.source_url)) {
     access.append(el("span", { class: "missing" }, "No source link yet"));
   }
   // Re-hosted copies are only linked for public-release documents, whatever the data says.
@@ -275,6 +277,22 @@ function renderEmpty() {
   );
 }
 
+// The publisher's own PDF. Restricted and classified files sit behind the publisher's login
+// (armypubs redirects them to Army single sign-on), so the link says so.
+function gated(m) {
+  return RESTRICTED.has(m.distribution_statement) || CLASSIFIED.has(m.classification);
+}
+function pdfLink(m) {
+  if (!isHttp(m.pdf_url)) return null;
+  const login = gated(m);
+  const same = m.pdf_url === m.source_url; // the source page is the PDF itself: one link, named by site
+  return el("a", {
+    class: login ? "pdf pdf-login" : "pdf",
+    href: m.pdf_url, target: "_blank", rel: "noopener noreferrer",
+    "aria-label": `${m.designation} PDF${login ? ", Army login required" : ""} (opens in a new tab)`,
+  }, login ? "PDF, Army login" : same ? `PDF on ${host(m.pdf_url)}` : "PDF");
+}
+
 function renderClassified(list) {
   const box = $("#classified");
   box.hidden = list.length === 0;
@@ -285,10 +303,12 @@ function renderClassified(list) {
       el("span", { class: "c-number" }, m.designation),
       el("span", { class: "c-title" }, m.title),
       el("span", { class: "c-level" }, cap(m.classification.toLowerCase())),
-      isHttp(m.source_url)
-        ? el("a", { href: m.source_url, target: "_blank", rel: "noopener noreferrer",
-            "aria-label": `Army record for ${m.designation} (opens in a new tab)` }, "Army record")
-        : el("span", {}, ""))
+      el("span", { class: "c-links" },
+        isHttp(m.source_url)
+          ? el("a", { href: m.source_url, target: "_blank", rel: "noopener noreferrer",
+              "aria-label": `Army record for ${m.designation} (opens in a new tab)` }, "Record")
+          : null,
+        pdfLink(m)))
   ));
 }
 

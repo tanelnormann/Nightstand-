@@ -69,6 +69,16 @@ def year_of(doc):
     return int(ts[:4]) if ts[:4].isdigit() else None
 
 
+def pdf_of(doc):
+    """The main document's PDF: the first PDF attachment that isn't a summary or a transcript."""
+    for a in doc.get("details", {}).get("attachments", []):
+        title = a.get("title", "").strip().lower()
+        if a.get("content_type") == "application/pdf" and not title.startswith(
+                ("executive summary", "bite", "doctrine bitesize", "video", "audio", "summary")):
+            return a.get("url")
+    return None
+
+
 def level_of(series, designation):
     if series == "JDN":
         return "doctrine note"
@@ -103,6 +113,7 @@ def entry(doc, country, series):
         "distribution_statement": "public-release",
         "status": "withdrawn" if withdrawn else "current",
         "source_url": "https://www.gov.uk" + doc["base_path"],
+        "pdf_url": pdf_of(doc),
         "local_pdf": None,
     }
 
