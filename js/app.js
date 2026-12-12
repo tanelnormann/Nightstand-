@@ -56,10 +56,13 @@ const SERIES = {
   TC: "Training Circular",
   JSP: "Joint Service Publication",
   JCN: "Joint Concept Note",
+  OE: "Ohutuseeskiri: Estonian Defence Forces safety regulation",
   // Publications without a series number are shelved under their publisher.
   DCDC: "Development, Concepts and Doctrine Centre",
   CALL: "Center for Army Lessons Learned",
   USAWC: "US Army War College",
+  EKV: "Eesti Kaitsevägi (Estonian Defence Forces)",
+  NBS: "Nacionālie bruņotie spēki (Latvian National Armed Forces)",
 };
 const prefixOf = (designation) => designation.match(/^[A-Za-z]+/)?.[0].toUpperCase() ?? "";
 const seriesOf = (designation) => SERIES[prefixOf(designation)] ?? null;
@@ -632,9 +635,9 @@ function clearAll() {
 
 function describeHoldings() {
   const countries = [...new Set(entries.map((e) => e.country))];
-  const order = ["United States", "United Kingdom", "NATO", "Ukraine"];
+  const order = ["United States", "United Kingdom", "NATO", "Estonia", "Latvia", "Ukraine"];
   countries.sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
-  const named = countries.map((c) => (c === "NATO" ? c : `the ${c}`).replace("the Ukraine", "Ukraine"));
+  const named = countries.map((c) => (c.startsWith("United ") ? `the ${c}` : c));
   const list = named.length > 1 ? `${named.slice(0, -1).join(", ")} and ${named.at(-1)}` : named[0];
   $("#holdings").textContent =
     `${plural(entries.length, "publication")} from ${list}, linked to official sources.` +

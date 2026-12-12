@@ -6,6 +6,7 @@ cd "$(dirname "$0")/importers"
 python3 armypubs.py "$@"
 python3 govuk.py
 python3 curated.py
+python3 mil_ee.py     # Estonian Defence Forces regulations
 python3 mcpel.py      # after armypubs.py: adds Marine Corps numbers to Army entries
 python3 copies.py     # last: attaches public copies to whatever entries exist
 cd ../..

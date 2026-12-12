@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Hand-curated entries for sources that can't be scraped (jcs.mil blocks automated requests;
-Ukrainian material has no single index). Marine Corps doctrine comes from mcpel.py.
+Ukrainian and Latvian material has no single index). Marine Corps doctrine comes from mcpel.py.
 
 Every entry here was found via web search on 2026-12-11/12; its source_url is the URL the search
 returned. Fields not confirmed by a source are left null, "unknown" or "TO FILL IN" rather than
@@ -100,6 +100,32 @@ ENTRIES = [
         "distribution_statement": "public-release", "status": "current",
         "source_url": "https://publications.armywarcollege.edu/News/Display/Article/3890256/a-long-hard-year-russia-ukraine-war-lessons-learned-2023/",
         "pdf_url": None, "local_pdf": None,
+    },
+    # --- Latvia: PDFs on the National Armed Forces site (mil.lv), read 2026-12-12 -----------------
+    # No series numbers, so both are shelved under the site's owner, the NBS (National Armed Forces).
+    # Written by Vitālijs Rakstiņš with civil initiatives and the Latvian Hunters' Association, for
+    # citizens who won't serve; it points would-be resisters to the National Guard (Zemessardze).
+    # No date in the text; the year is the PDF's creation date.
+    {
+        "id": "lv-pretosanas-rokasgramata-2",
+        "title": "Resistance Handbook 2.0: Non-Violent Civil Resistance (Pretošanās rokasgrāmata 2.0)",
+        "designation": "NBS", "country": "Latvia", "branch": "Joint",
+        "doctrine_level": "reference", "topics": ["homeland and resilience", "Russia-Ukraine war"],
+        "language": "lv", "year": 2026, "distribution_statement": "public-release", "status": "current",
+        "source_url": "https://www.mil.lv/sites/mil/files/document/Preto%C5%A1an%C4%81s%20rokasgr%C4%81mata_.pdf",
+        "pdf_url": "https://www.mil.lv/sites/mil/files/document/Preto%C5%A1an%C4%81s%20rokasgr%C4%81mata_.pdf",
+        "local_pdf": None,
+    },
+    # Title page: "Kapelāna rokasgrāmata, NBS Kapelānu dienests, Rīga, 2012" (the file name says 2011).
+    {
+        "id": "lv-nbs-kapelana-rokasgramata-2012",
+        "title": "Chaplain's Handbook (Kapelāna rokasgrāmata)",
+        "designation": "NBS", "country": "Latvia", "branch": "Joint",
+        "doctrine_level": "reference", "topics": ["personnel and support"],
+        "language": "lv", "year": 2012, "distribution_statement": "public-release", "status": "current",
+        "source_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
+        "pdf_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
+        "local_pdf": None,
     },
 ]
 

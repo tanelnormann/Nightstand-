@@ -1,5 +1,844 @@
 [
   {
+    "id": "ee-kv-demineerimismeeskonna-kord",
+    "title": "Procedure for Calling Out an Explosive Ordnance Disposal Team (Demineerimismeeskonna väljakutsumise kord)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "explosive ordnance"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/10/Demineerimismeeskonna_v_ljakutsumise_kord.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-distsiplinaarmaarustik",
+    "title": "Disciplinary Regulations (Kaitseväe distsiplinaarmäärustik)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "personnel and support"
+    ],
+    "language": "et",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2024/09/Kaitsevae-distsiplinaarmaarustik.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-eesti-vene-sodurisonastik",
+    "title": "Estonian–Russian Soldier's Dictionary (Eesti-vene sõdurisõnastik)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "regional guides",
+      "threat and adversary"
+    ],
+    "language": "et",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2023/06/Lyhike_eesti-vene_s6duris6nastik_interaktiivne.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-kehaliste-voimete-kontrolltest",
+    "title": "Physical Fitness Test (Kehaliste võimete kontrolltest)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "training",
+    "topics": [
+      "physical fitness"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/09/20250911_A_KVJ_kk_36_Kehaliste_voimete_kontrolltest_ja_normatiivid.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-keskkonnakasiraamat",
+    "title": "Environmental Handbook (Kaitseväe keskkonnakäsiraamat)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "engineering"
+    ],
+    "language": "et",
+    "year": 2020,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2020/01/Kaitsev%C3%A4e-keskkonnak%C3%A4siraamat-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-kvkt-normatiivid",
+    "title": "Physical Fitness Test Standards (Kehaliste võimete kontrolltesti normatiivid)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "training",
+    "topics": [
+      "physical fitness"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/09/20250911_A_KVJ_kk_36_Kehaliste_voimete_kontrolltesti_KVKT_normatiivid.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-l84a3",
+    "title": "L84A3 Screening Smoke Hand Grenade: Instructions for Use (Kattesuitsu käsigranaat L84A3 kasutusjuhend)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/05/Kattesuitsukasigranaat_L84A3_kasutusjuhend.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-laskevaljaoppe-eeskiri",
+    "title": "Marksmanship Training Regulation (Laskeväljaõppe eeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "training",
+    "topics": [
+      "weapons and marksmanship",
+      "training"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/04/Laskevaljaoppe-eeskiri-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-nst",
+    "title": "NST Screening and Signal Smoke Hand Grenade: Instructions for Use (Kattsesuitsu- ja signaalsuitsu käsigranaat NST kasutusjuhend)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/05/Signaalsuitsukasigranaat_NST_kasutusjuhend.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-1-1",
+    "title": "General Safety Regulation for Military Training (Sõjaväelise väljaõppe ohutuse üldeeskiri)",
+    "designation": "OE 1.1",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "training",
+      "protection and military police"
+    ],
+    "language": "et",
+    "year": 2026,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/10/20261001_Avalik_KV_0.1-3.1_26_145_Sojavaelise_valjaoppe_ohutuse_uldeeskiri_OE-1.1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-1-2",
+    "title": "Preventing Hearing Damage (Kuulmiskahjustuste vältimine)",
+    "designation": "OE 1.2",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "medical"
+    ],
+    "language": "et",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2021/03/OE_1.2_kuulmiskahjustuste_valtimine.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-1-3",
+    "title": "Preventing Eye Injuries (Silmakahjustuste vältimine)",
+    "designation": "OE 1.3",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "medical"
+    ],
+    "language": "et",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2021/03/OE_1.3_silmakahjustuste_valtimine.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-1-4",
+    "title": "Safety Regulation for Class I and II Unmanned Aircraft (I ja II kategooria mehitamata õhusõiduki kasutamise ohutuseeskiri)",
+    "designation": "OE 1.4",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "unmanned systems"
+    ],
+    "language": "et",
+    "year": 2026,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/01/OE_1.4_Mehitamata_ohusoiduki_OE-_1_.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-10-1",
+    "title": "Safety Regulation for Communications Equipment in Thunderstorms (Sideseadmetega äikese korral tegutsemise ohutuseeskiri)",
+    "designation": "OE 10.1",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "communications and cyber"
+    ],
+    "language": "et",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2021/01/OE_10.1_sideseadmetega_tegutsemine.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-10-2",
+    "title": "Safety Regulation for Portable Electrical Installations (Teisaldatava elektripaigaldise käitlemise ohutuseeskiri)",
+    "designation": "OE 10.2",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "engineering"
+    ],
+    "language": "et",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2021/01/OE_10.2_teisaldatav_elektripaigaldis.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-1",
+    "title": "Safety Regulation for Weapon Handling and Organising Firing Exercises (Relvakäsitsemise ja laskeharjutuse korraldamise ohutuseeskiri)",
+    "designation": "OE 2.1",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/09/20230202_KVPS_J7_OE_2.1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-2",
+    "title": "Safety Regulation for Anti-Tank Firing Exercises (Tankitõrje laskeharjutuste ohutuseeskiri)",
+    "designation": "OE 2.2",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2023/06/OE_2.2_tankitorje_laskeharjutuste_ohutuseeskiri.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-3",
+    "title": "Safety Regulation for Air Defence Weapon Firing Exercises (Õhutõrjerelva laskeharjutuste ohutuseeskiri)",
+    "designation": "OE 2.3",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "air defense",
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/05/OE-2.3-Ohutorjerelva-laskeharjutuste-ohutuseeskiri.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-4",
+    "title": "Safety Regulation for Indirect Fire Weapon Firing Exercises (Kaudtulerelvade laskeharjutuste ohutuseeskiri)",
+    "designation": "OE 2.4",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "fires"
+    ],
+    "language": "et",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2024/12/Kaudtulerelvade-laskeharjutuste-ohutuseeskiri-OE-2.4.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-5",
+    "title": "Safety Regulation for the CV9035EE Infantry Fighting Vehicle Weapon Systems (Jalaväelahingumasina CV9035EE relvasüsteemide kasutamise ohutuseeskiri)",
+    "designation": "OE 2.5",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "armor",
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/04/20250130_ESTDIV_JVI_OE_2.5.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-6",
+    "title": "Hand Grenade Safety Regulation (Käsigranaadi ohutuseeskiri)",
+    "designation": "OE 2.6",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/05/OE-2.6-Kasigranaadi-ohutuseeskiri.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-7",
+    "title": "Safety Regulation for Handling Training Munitions and Aids (Õppevara käsitsemise ohutuseeskiri)",
+    "designation": "OE 2.7",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship",
+      "training"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/09/20220411_KVPS_J7_OE_2.7.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-8",
+    "title": "Safety Regulation for 40 mm Grenade Launcher Firing Exercises (40 mm granaadiheitja laskeharjutuste ohutuseeskiri)",
+    "designation": "OE 2.8",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/05/OE-2.8_uus.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-2-9",
+    "title": "Safety Regulation for Firing Exercises with Aerial Attack and Loitering Munitions (Õhuründemoona ja varitseva õhuründemoona laskeharjutuste ohutuseeskiri)",
+    "designation": "OE 2.9",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "unmanned systems",
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2026,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/01/OE_2.9_Vorm_Laskmise_OE.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-5-1",
+    "title": "Water Crossing Safety Regulation (Veekogu ületamise ohutuseeskiri)",
+    "designation": "OE 5.1",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "engineering"
+    ],
+    "language": "et",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2024/12/Veekogu-uletamise-OE-5.1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-5-3",
+    "title": "Safety Regulation for Demolition and Demining Work (Lõhke- ja demineerimistöö ohutuseeskiri)",
+    "designation": "OE 5.3",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "explosive ordnance",
+      "engineering"
+    ],
+    "language": "et",
+    "year": 2026,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/11/20261120_A_ESTDIV_LOHKE-_JA_DEMINEERIMISTOO_OHUTUSEESKIRI_OE_5.3-1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-5-4",
+    "title": "Safety Regulation for CBRN Weapon Simulators (Keemia-, bio-, radioloogilise ja tuumarelva imitatsioonivahendite kasutamise ohutuseeskiri)",
+    "designation": "OE 5.4",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "CBRN"
+    ],
+    "language": "et",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2024/12/OE-5.4-Keemia-bio-radioloogilise-ja-tuumarelva-imitatsioonivahendite-kasutamise-oe-5.4.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-8-1",
+    "title": "General Safety Regulation for Tracked Vehicles (Roomikmasinate üldine ohutuseeskiri)",
+    "designation": "OE 8.1",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "armor",
+      "sustainment"
+    ],
+    "language": "et",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2023/08/Roomikmasinate_yldine_ohutuseeskiri_OE8.1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-8-2",
+    "title": "Safety Regulation for Driving Wheeled Armoured Vehicles (Ratassoomukiga liiklemise ohutuseeskiri)",
+    "designation": "OE 8.2",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "et",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2024/12/Ratassoomukiga-liiklemise-OE-8.2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-8-3",
+    "title": "Safety Regulation for Land Vehicle Use (Maismaasõiduki kasutamise ohutuseeskiri)",
+    "designation": "OE 8.3",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "et",
+    "year": 2021,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/08/20210929_TVJ_LogK_Maismaas6iduki_kasutamise_ohutuseeskiri-OE-8.3.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-8-4",
+    "title": "Safety Regulation for Lifting Equipment (Tõsteseadmete kasutamise ohutuseeskiri)",
+    "designation": "OE 8.4",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "et",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2023/02/OE_8.4_T6steseadmetega_t88tamiseks.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-8-5",
+    "title": "Field Kitchen Safety Regulation (Väliköögi ohutuseeskiri)",
+    "designation": "OE 8.5",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "sustainment"
+    ],
+    "language": "et",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2023/09/Valikoogi-ohutusjuhend09.23.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-9-1",
+    "title": "Safety Regulation for Captivity and Interrogation Exercises (Vangistus- ja ülekuulamisharjutuse ohutuseeskiri)",
+    "designation": "OE 9.1",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "survival and personnel recovery",
+      "training"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/03/Vangistus-ja-ulekuulamisharjutuse-ohutuseeskiri-OE-9.1.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-9-2",
+    "title": "Safety Regulation for Using Natural Water and Wild Plants, and Killing and Skinning Animals (Loodusliku vee, metsikute taimede kasutamise ja loomade tapmis- ning nahastamisharjutuse ohutuseeskiri)",
+    "designation": "OE 9.2",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "survival and personnel recovery"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/03/Loodusliku-vee-metsikute-taimede-kasutamise-ja-loomade-tapmis-ning-nahastamisharjutuse-ohutuseeskiri-OE-9.2.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oe-9-3",
+    "title": "Safety Regulation for Spirit Stoves and Mess Tins (Piirituspõleti ja kateloki kasutamise ohutuseeskiri)",
+    "designation": "OE 9.3",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "survival and personnel recovery"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/12/OE-9.3_Piirituspoleti-ja-kateloki-kasutamise-OE_9.3.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-opikogemuste-eeskiri",
+    "title": "Lessons Learned Regulation (Kaitseväe õpikogemuste eeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "planning and analysis"
+    ],
+    "language": "et",
+    "year": 2020,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2020/11/20200406_A_KVJ_kk_102_KV_opikogemuste_eeskiri.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-oppuste-korraldamise-eeskiri",
+    "title": "Regulation on Planning and Conducting Exercises (Õppuste korraldamise eeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/04/Oppuste-korraldamise-eeskiri.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-rdg-2",
+    "title": "RDG-2 Signal Smoke Hand Grenade: Instructions for Use (Signaalsuitsu käsigranaat RDG-2 kasutusjuhend)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "weapons and marksmanship"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2025/05/Signaalsuitsukasigranaat_RDG-2_kasutusjuhend.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-rivieeskiri",
+    "title": "Drill Regulations (Kaitseväe rivieeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "ceremonial and drill"
+    ],
+    "language": "et",
+    "year": 2020,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2020/01/Kaitsev%C3%A4e-rivieeskiri.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-sisemaarustik",
+    "title": "Internal Service Regulations (Kaitseväe sisemäärustik)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "personnel and support"
+    ],
+    "language": "et",
+    "year": 2024,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2024/09/KV-sisemaarustik-terviktekst.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-spordi-eeskiri",
+    "title": "Sports Regulation (Kaitseväe spordi eeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "training",
+    "topics": [
+      "physical fitness"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/09/20250911_A_KVJ_kk_36_Kaitsevae_spordi_eeskiri.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-valihugieeni-eeskiri",
+    "title": "Field Hygiene Regulation (Kaitseväe välihügieeni eeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "medical"
+    ],
+    "language": "et",
+    "year": 2023,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/ohutus-ja-tookeskkond/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2023/06/Kaitsevae-valihugieeni-juhend.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-valjaoppe-eeskiri",
+    "title": "Military Training Regulation (Sõjaväelise väljaõppe eeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "training",
+    "topics": [
+      "training"
+    ],
+    "language": "et",
+    "year": 2025,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2026/10/Sojavaelise-valjaoppe-eeskiri-18.09.2025.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "ee-kv-vormikandmiseeskiri",
+    "title": "Uniform Regulations (Kaitseväe vormikandmiseeskiri)",
+    "designation": "EKV",
+    "country": "Estonia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "ceremonial and drill"
+    ],
+    "language": "et",
+    "year": 2022,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://mil.ee/kaitsevagi/uldinfo/oigusaktid-ja-eeskirjad/kaitsevaeteenistuse-alused/",
+    "pdf_url": "https://mil.ee/wp-content/uploads/2022/09/20220616_A_KVV_Vormikandmiseeskiri_.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "lv-nbs-kapelana-rokasgramata-2012",
+    "title": "Chaplain's Handbook (Kapelāna rokasgrāmata)",
+    "designation": "NBS",
+    "country": "Latvia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "personnel and support"
+    ],
+    "language": "lv",
+    "year": 2012,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
+    "pdf_url": "https://www.mil.lv/sites/mil/files/document/NBS_Kapelana_rokasgramata_2011.pdf",
+    "local_pdf": null
+  },
+  {
+    "id": "lv-pretosanas-rokasgramata-2",
+    "title": "Resistance Handbook 2.0: Non-Violent Civil Resistance (Pretošanās rokasgrāmata 2.0)",
+    "designation": "NBS",
+    "country": "Latvia",
+    "branch": "Joint",
+    "doctrine_level": "reference",
+    "topics": [
+      "homeland and resilience",
+      "Russia-Ukraine war"
+    ],
+    "language": "lv",
+    "year": 2026,
+    "distribution_statement": "public-release",
+    "status": "current",
+    "source_url": "https://www.mil.lv/sites/mil/files/document/Preto%C5%A1an%C4%81s%20rokasgr%C4%81mata_.pdf",
+    "pdf_url": "https://www.mil.lv/sites/mil/files/document/Preto%C5%A1an%C4%81s%20rokasgr%C4%81mata_.pdf",
+    "local_pdf": null
+  },
+  {
     "id": "nato-ajp-01",
     "title": "Allied Joint Doctrine",
     "designation": "AJP-01 Edition F",
