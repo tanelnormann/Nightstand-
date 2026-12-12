@@ -24,12 +24,34 @@ const FUSE_OPTIONS = {
     { name: "also_published_as", weight: 2 },
     { name: "title", weight: 2 },
     { name: "topics", weight: 1 },
+    { name: "_series", weight: 0.5 },
   ],
   useExtendedSearch: true,
   threshold: 0.3,
   ignoreLocation: true,
   minMatchCharLength: 2,
 };
+
+// What each designation prefix stands for. Unknown prefixes (e.g. Ukrainian VP) are shown as they are.
+const SERIES = {
+  ADP: "Army Doctrine Publication",
+  ATP: "Army Techniques Publication",
+  FM: "Field Manual",
+  JP: "Joint Publication",
+  MCDP: "Marine Corps Doctrinal Publication",
+  MCWP: "Marine Corps Warfighting Publication",
+  MCTP: "Marine Corps Tactical Publication",
+  MCRP: "Marine Corps Reference Publication",
+  JDP: "Joint Doctrine Publication",
+  JDN: "Joint Doctrine Note",
+  AJP: "Allied Joint Publication",
+  AFTTP: "Air Force Tactics, Techniques, and Procedures",
+  AFMAN: "Air Force Manual",
+  NTTP: "Navy Tactics, Techniques, and Procedures",
+  NTRP: "Navy Tactical Reference Publication",
+  CGTTP: "Coast Guard Tactics, Techniques, and Procedures",
+};
+const seriesOf = (designation) => SERIES[designation.match(/^[A-Z]+/)?.[0]] ?? null;
 
 // Everyday words -> the wording doctrine titles actually use.
 const SYNONYMS = {
@@ -220,9 +242,22 @@ function marking(dist) {
 }
 
 function shelfmark(designation) {
-  // "AJP-3.2 Edition B" -> "AJP-3.2" with the edition set small underneath.
+  // "AJP-3.2 Edition B" -> "AJP-3.2", with the series name and edition set small underneath.
   const m = designation.match(/^(.*?)\s+(Edition\s+\S+)$/);
-  return m ? [m[1], el("small", {}, m[2])] : [designation];
+  const series = seriesOf(designation);
+  const note = [series, m?.[2]].filter(Boolean).join(", ");
+  return [m ? m[1] : designation, note && el("small", { class: "series" }, note)];
+}
+
+// "MCTP 3-34A" with its series name on hover.
+function aliasList(aliases) {
+  const out = [];
+  aliases.forEach((a, i) => {
+    if (i) out.push(", ");
+    const series = seriesOf(a);
+    out.push(series ? el("abbr", { title: `${series} ${a.replace(/^[A-Z]+\s*/, "")}` }, a) : a);
+  });
+  return out;
 }
 
 function host(url) {
@@ -270,7 +305,7 @@ function renderEntry(m) {
     el("div", { class: "body" },
       el("h3", {}, m.title),
       el("p", { class: "meta" }, meta),
-      m.also_published_as?.length && el("p", { class: "aliases" }, `Also published as ${m.also_published_as.join(", ")}`),
+      m.also_published_as?.length && el("p", { class: "aliases" }, "Also published as ", ...aliasList(m.also_published_as)),
       topics),
     access);
 }
@@ -411,6 +446,7 @@ async function init() {
   entries = entries.filter((e) => !CLASSIFIED.has(e.classification));
   for (const e of [...entries, ...classified]) {
     e._designation_compact = compact(e.designation);
+    e._series = [e.designation, ...(e.also_published_as ?? [])].map(seriesOf).filter(Boolean);
     e._codes = [e.designation, ...(e.also_published_as ?? [])].map(compact);
     e._strict = [e.designation, ...(e.also_published_as ?? [])].map(strict);
   }
