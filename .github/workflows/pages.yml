@@ -30,11 +30,30 @@ jobs:
         with:
           path: _site
 
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Importer and script tests (Python)
+        run: python3 -m unittest discover -s tests -v
+      - name: Validator tests
+        run: node --test tests/validate.test.mjs
+      - name: Browser tests
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npx playwright test
+
   deploy:
-    # Only deploy from main, and only if validation passed. A separate job, so the artifact is
+    # Only deploy from main, and only if validation and the tests passed. A separate job, so the artifact is
     # listed by the time deploy-pages looks for it.
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: build
+    needs: [build, test]
     runs-on: ubuntu-latest
     permissions:
       pages: write

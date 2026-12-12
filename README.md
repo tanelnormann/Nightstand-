@@ -104,6 +104,16 @@ Topics are assigned automatically from keywords in each title (`TOPIC_RULES` in 
 - **Ukraine**: Ukrainian doctrine is published in Ukrainian, and some of it is classified. Only one official Ukrainian manual in English was found (VP 3-00(116)120). Official English publications *about* the war (NATO DEEP, US Army CALL and T2COM, the Army War College) are tagged `Russia-Ukraine war`.
 - **UK years** are the year the current edition was posted on GOV.UK, taken from the page's change history. They can differ from the date printed on the document.
 
+## Tests
+
+```bash
+python3 -m unittest discover -s tests       # importers, link checker, change summary (offline)
+node --test tests/validate.test.mjs          # the validator, against broken sample catalogues
+npm ci && npx playwright test                # the site in a browser (desktop and mobile)
+```
+
+The browser tests serve the folder with `python3 -m http.server` themselves. Their expected numbers come from `catalogue.json`, so adding publications doesn't break them. On GitHub they run for every pull request and every push, and a failure blocks the deploy. `package.json` exists only for the test runner; the site itself still has no build step or dependencies.
+
 ## Weekly refresh and link check
 
 `.github/workflows/refresh.yml` runs every Monday at 04:17 UTC, and on demand from the **Actions** tab (**Weekly refresh → Run workflow**). It has two jobs:
@@ -132,9 +142,10 @@ scripts/importers/       importers that build catalogue.json (Python 3, standard
 scripts/refresh.sh       runs every importer in order, then the validator
 scripts/diff_catalogue.py  summarises changes between two catalogue versions
 scripts/check_links.py   checks every link in the catalogue
+tests/                   unit, validator and browser tests (see Tests)
 vendor/fuse/             Fuse.js 7.5.0, full build (Apache-2.0)
 vendor/fonts/            Archivo and Big Shoulders Stencil variable fonts, Latin subsets (SIL Open Font License)
-.github/workflows/       validate and deploy (pages.yml); weekly refresh and link check (refresh.yml)
+.github/workflows/       validate, test and deploy (pages.yml); weekly refresh and link check (refresh.yml)
 ```
 
 ## Status of the data

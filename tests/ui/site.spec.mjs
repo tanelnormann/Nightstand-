@@ -1,0 +1,212 @@
+// Browser tests for the catalogue page. Expected numbers are worked out from catalogue.json, so
+// adding publications doesn't break them.
+import { test, expect } from "@playwright/test";
+import { readFileSync } from "node:fs";
+
+const CLASSIFIED = new Set(["CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"]);
+const all = JSON.parse(readFileSync(new URL("../../catalogue.json", import.meta.url), "utf8"));
+const main = all.filter((e) => !CLASSIFIED.has(e.classification));
+const classified = all.filter((e) => CLASSIFIED.has(e.classification));
+const count = (pred) => main.filter(pred).length;
+const fmt = (n) => n.toLocaleString("en");
+
+// Every test fails on a JavaScript error or a failed request.
+test.beforeEach(async ({ page }) => {
+  const problems = [];
+  page.on("pageerror", (e) => problems.push(e.message));
+  page.on("console", (m) => m.type() === "error" && problems.push(m.text()));
+  page.on("response", (r) => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`));
+  test.info().problems = problems;
+});
+test.afterEach(async () => {
+  expect(test.info().problems, "console errors or failed requests").toEqual([]);
+});
+
+async function open(page, query = "") {
+  await page.goto(query ? `?${query}` : "./");
+  await expect(page.locator("#status")).not.toHaveText(/Loading/);
+}
+const status = (page) => page.locator("#status");
+const numbers = (page) => page.locator("#results .shelfmark").evaluateAll((els) => els.map((e) => e.childNodes[0].textContent));
+
+test.describe("loading", () => {
+  test("shows the holdings and the first page", async ({ page }) => {
+    await open(page);
+    await expect(page.locator("#holdings")).toContainText(`${fmt(main.length)} publications`);
+    await expect(page.locator("#holdings")).toContainText(`${classified.length} classified`);
+    await expect(status(page)).toContainText(`${fmt(main.length)} publications`);
+    await expect(page.locator("#results > li")).toHaveCount(Math.min(50, main.length));
+  });
+
+  test("never links a login-only Army PDF or a classified document", async ({ page }) => {
+    await open(page, "sort=number");
+    const more = page.locator("#more");
+    while (await more.isVisible()) await more.click();
+    await expect(page.locator("#results > li")).toHaveCount(main.length);
+    const hrefs = await page.locator("a[href]").evaluateAll((as) => as.map((a) => a.href));
+    expect(hrefs.filter((h) => /\/DR_pubs\/DR_[b-f]\//i.test(h))).toEqual([]);
+    const classifiedLinks = await page.locator("#classified a").evaluateAll((as) => as.map((a) => a.href));
+    expect(classifiedLinks.filter((h) => !/armypubs\.army\.mil\/ProductMaps\/PubForm\/Details\.aspx/.test(h))).toEqual([]);
+  });
+});
+
+test.describe("search", () => {
+  test("a full designation finds that publication first", async ({ page }) => {
+    await open(page, "q=ATP+3-21.8");
+    expect((await numbers(page))[0]).toBe("ATP 3-21.8");
+  });
+
+  test("a number alone matches exactly, not a near miss", async ({ page }) => {
+    await open(page, "q=3-21.8");
+    const found = await numbers(page);
+    expect(found).toContain("ATP 3-21.8");
+    expect(found).not.toContain("ATP 3-2.18");
+  });
+
+  test("punctuation can be left out", async ({ page }) => {
+    await open(page, "q=fm30");
+    expect((await numbers(page))[0]).toBe("FM 3-0");
+  });
+
+  test("another service's number finds the shared manual", async ({ page }) => {
+    const shared = main.find((e) => e.also_published_as?.length);
+    await open(page, `q=${encodeURIComponent(shared.also_published_as[0])}`);
+    expect(await numbers(page)).toContain(shared.designation.replace(/\s+Edition\s+\S+$/, ""));
+  });
+
+  for (const series of ["MCDP", "CALL", "NAVMC", "TC"]) {
+    test(`"${series.toLowerCase()}" lists the whole ${series} series in number order`, async ({ page }) => {
+      const own = count((e) => e.designation.toUpperCase().startsWith(series));
+      await open(page, `q=${series.toLowerCase()}`);
+      const text = await status(page).textContent();
+      expect(Number(text.match(/^[\d,]+/)[0].replace(/,/g, ""))).toBeGreaterThanOrEqual(own);
+      const first = (await numbers(page))[0];
+      expect(first.toUpperCase().startsWith(series)).toBe(true);
+    });
+  }
+
+  test("short words match as typed: nato finds NATO publications, not 'nation'", async ({ page }) => {
+    const nato = count((e) => e.country === "NATO");
+    await open(page, "q=nato");
+    const n = Number((await status(page).textContent()).match(/^[\d,]+/)[0].replace(/,/g, ""));
+    expect(n).toBeGreaterThanOrEqual(nato);
+    expect(n).toBeLessThan(nato + 10);
+  });
+
+  test("everyday words map to doctrine wording", async ({ page }) => {
+    await open(page, "q=drone");
+    await expect(page.locator("#results > li").first()).toBeVisible();
+    await open(page, "q=eod");
+    await expect(page.locator("#results h3").first()).toContainText(/Explosive Ordnance/i);
+  });
+
+  test("no match explains what to try", async ({ page }) => {
+    await open(page, "q=xyzzyq");
+    await expect(status(page)).toHaveText("No matches");
+    await expect(page.locator("#empty")).toContainText("Check the spelling");
+  });
+
+  test("a classified-only match says so instead of fuzzy guesses", async ({ page }) => {
+    test.skip(!classified.length, "no classified titles in the catalogue");
+    const c = classified.find((e) => !main.some((m) => m.designation.startsWith(e.designation)));
+    await open(page, `q=${encodeURIComponent(c.designation)}`);
+    await expect(page.locator("#classified")).toBeVisible();
+    await expect(page.locator("#empty")).toContainText("classified list below");
+  });
+
+  test("Enter searches at once and moves to the results; Escape clears", async ({ page }) => {
+    await open(page);
+    await page.locator("#q").pressSequentially("ranger");
+    await page.keyboard.press("Enter");
+    // Read at once, without auto-waiting: Enter must not wait for the typing pause.
+    expect(await status(page).textContent()).toContain("matching “ranger”");
+    await expect(page.locator("#results")).toBeFocused();
+    expect(new URL(page.url()).searchParams.get("q")).toBe("ranger");
+    await page.locator("#q").focus();
+    await page.keyboard.press("Escape");
+    await expect(page.locator("#q")).toHaveValue("");
+    await expect(status(page)).toContainText(`${fmt(main.length)} publications`);
+  });
+
+  test('"/" jumps to the search box', async ({ page }) => {
+    await open(page);
+    await page.locator("h1").click();
+    await page.keyboard.press("/");
+    await expect(page.locator("#q")).toBeFocused();
+  });
+});
+
+test.describe("filters", () => {
+  test("a branch filter shows exactly that branch and keeps keyboard focus", async ({ page }) => {
+    const n = count((e) => e.branch === "Marine Corps");
+    await open(page);
+    const box = page.locator('#facets input[data-field="branch"][data-value="Marine Corps"]');
+    await box.focus();
+    await page.keyboard.press("Space");
+    await expect(status(page)).toContainText(`${fmt(n)} publications, 1 filter on`);
+    await expect(page.locator('#facets input[data-field="branch"][data-value="Marine Corps"]')).toBeFocused();
+    expect(new URL(page.url()).searchParams.get("branch")).toBe("Marine Corps");
+  });
+
+  test("filters in the address bar are restored", async ({ page }) => {
+    const n = count((e) => e.country === "United Kingdom" && e.topics.includes("operations"));
+    await open(page, "country=United+Kingdom&topics=operations");
+    await expect(status(page)).toContainText(`${fmt(n)} publication`);
+    await expect(page.locator('#facets input[data-value="United Kingdom"]')).toBeChecked();
+  });
+
+  test("a topic chip filters by that topic; Clear all resets", async ({ page }) => {
+    await open(page, "q=ATP+3-21.8");
+    await page.locator("#results .topics button", { hasText: "infantry" }).first().click();
+    await expect(page.locator('#facets input[data-field="topics"][data-value="infantry"]')).toBeChecked();
+    await page.locator("#clear").click();
+    await expect(status(page)).toContainText(`${fmt(main.length)} publications`);
+    await expect(page.locator("#q")).toBeFocused();
+  });
+
+  test('"Show all" expands a long facet', async ({ page }) => {
+    await open(page);
+    await page.locator('#facets button[data-field="topics"]').click();
+    expect(await page.locator('#facets input[data-field="topics"]').count()).toBeGreaterThan(8);
+  });
+
+  test("paging adds 50 more and focuses the first new entry", async ({ page }) => {
+    test.skip(main.length <= 50, "only one page");
+    await open(page);
+    await page.locator("#more").click();
+    await expect(page.locator("#results > li")).toHaveCount(Math.min(100, main.length));
+    await expect(page.locator("#results > li").nth(50)).toBeFocused();
+  });
+});
+
+test.describe("entries", () => {
+  test("restricted entries show their marking and no publisher PDF", async ({ page }) => {
+    const e = main.find((m) => m.distribution_statement === "C" && m.classification === "CUI");
+    await open(page, `q=${encodeURIComponent(e.designation)}`);
+    const entry = page.locator(`#results li#${e.id}`);
+    await expect(entry.locator(".marking")).toHaveText("Distribution C, restricted, CUI");
+    await expect(entry.locator("a.pdf")).toHaveCount(0);
+  });
+
+  test("open Army entries link the official PDF", async ({ page }) => {
+    const e = main.find((m) => m.distribution_statement === "A" && m.pdf_url?.includes("armypubs"));
+    await open(page, `q=${encodeURIComponent(e.designation)}`);
+    await expect(page.locator(`#results li#${e.id} a.pdf`)).toHaveAttribute("href", e.pdf_url);
+  });
+
+  test("public copies say when they're another edition", async ({ page }) => {
+    const e = main.find((m) => m.copies?.some((c) => c.year && c.year !== m.year));
+    test.skip(!e, "no older-edition copies in the catalogue");
+    await open(page, `q=${encodeURIComponent(e.designation)}`);
+    await expect(page.locator(`#results li#${e.id} .copies`)).toContainText("edition");
+  });
+});
+
+test("@mobile fits the screen and opens the filters", async ({ page }) => {
+  await open(page, "q=mcwp");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await expect(page.locator("#filters")).toBeHidden();
+  await page.locator("#toggle-filters").click();
+  await expect(page.locator("#filters")).toBeVisible();
+  await expect(page.locator("#toggle-filters")).toHaveAttribute("aria-expanded", "true");
+});
