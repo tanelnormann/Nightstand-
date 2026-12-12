@@ -17,9 +17,9 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150     # the first mirror run uploads ~3.8 GB
     permissions:
-      contents: write        # push the refresh/weekly branch
+      contents: write        # push the refresh/weekly branch, upload to the army-pdfs release
       pull-requests: write   # open or update its pull request
     steps:
       - uses: actions/checkout@v7
@@ -32,13 +32,23 @@ jobs:
       - name: Re-import and validate
         run: scripts/refresh.sh
 
+      # Copy open (Distribution A) Army PDFs to the army-pdfs release, for readers outside the US:
+      # the Defense Department's DNS doesn't answer many foreign networks. Then link the copies.
+      - name: Mirror open Army PDFs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/mirror_pdfs.py
+          (cd scripts/importers && python3 mirror.py)
+          node scripts/validate.mjs
+
       - name: Summarise changes
         id: diff
         run: |
           git show HEAD:catalogue.json > "$RUNNER_TEMP/old.json"
           python3 scripts/diff_catalogue.py "$RUNNER_TEMP/old.json" catalogue.json > "$RUNNER_TEMP/body.md"
           cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
-          if git diff --quiet -- catalogue.json; then
+          if git diff --quiet -- catalogue.json scripts/importers/data/mirror.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -50,7 +60,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           {
-            echo "Weekly re-import from the Army Publishing Directorate and GOV.UK. Validation passed."
+            echo "Weekly re-import from the Army Publishing Directorate and GOV.UK, and the PDF mirror update. Validation passed."
             echo
             cat "$RUNNER_TEMP/body.md"
             echo
@@ -59,7 +69,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c refresh/weekly
-          git add catalogue.json
+          git add catalogue.json scripts/importers/data/mirror.json
           git commit -m "Weekly catalogue refresh $(date -u +%F)"
           git push --force origin refresh/weekly
           if [ "$(gh pr view refresh/weekly --json state -q .state 2>/dev/null)" = "OPEN" ]; then

@@ -353,6 +353,8 @@ function renderEntry(m) {
   if (m.superseded_by) access.append(replacedBy(m.superseded_by));
   const pdf = pdfLink(m);
   if (pdf) access.append(pdf);
+  const mirror = mirrorLink(m);
+  if (mirror) access.append(mirror);
   if (isHttp(m.source_url) && m.source_url !== m.pdf_url) {
     access.append(el("a", {
       class: "source", href: m.source_url, target: "_blank", rel: "noopener noreferrer",
@@ -464,6 +466,18 @@ function pdfLink(m) {
   }, same ? `PDF on ${host(m.pdf_url)}` : "PDF");
 }
 
+// The same official file, copied to this project's GitHub release, for readers who can't reach the
+// publisher (armypubs.army.mil doesn't resolve on many networks outside the US). Re-hosting, so
+// only for documents approved for public release, whatever the data says.
+function mirrorLink(m) {
+  if (!isHttp(m.mirror_url) || !REHOSTABLE.has(m.distribution_statement) || gated(m)) return null;
+  return el("a", {
+    class: "mirror", href: m.mirror_url,
+    title: "The same file, copied to GitHub, for when the publisher's site can't be reached",
+    "aria-label": `${m.designation} PDF, copy on GitHub (downloads)`,
+  }, "Mirror");
+}
+
 // Unofficial copies on public archives, saying when the copy is a different edition.
 function copyLinks(m) {
   const list = (m.copies ?? []).filter((c) => isHttp(c.url));
@@ -548,7 +562,7 @@ const CSV_COLUMNS = [
   ["doctrine_level", "Level"], ["year", "Year"], ["distribution_statement", "Distribution"],
   ["classification", "Control marking"], ["status", "Status"], ["superseded_by", "Replaced by"],
   ["topics", "Topics"], ["also_published_as", "Also published as"], ["source_url", "Source"],
-  ["pdf_url", "Official PDF"], ["copies", "Public copies"],
+  ["pdf_url", "Official PDF"], ["mirror_url", "Mirror"], ["copies", "Public copies"],
 ];
 function csvCell(v) {
   let s = Array.isArray(v) ? v.map((x) => (typeof x === "object" ? x.url : x)).join("; ") : v == null ? "" : String(v);

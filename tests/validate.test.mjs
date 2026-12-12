@@ -87,6 +87,15 @@ test("superseded_by only on entries that aren't current", () => {
   fails([good({ superseded_by: "FM 3-0.1" })], /only for superseded or withdrawn/);
 });
 
+test("mirror copies only for open documents, only on GitHub releases", () => {
+  const mirror = "https://github.com/o/r/releases/download/army-pdfs/x.pdf";
+  const pdf = "https://armypubs.army.mil/epubs/DR_pubs/DR_a/x.pdf";
+  assert.equal(validate([good({ pdf_url: pdf, mirror_url: mirror })]).code, 0);
+  fails([good({ distribution_statement: "C", mirror_url: mirror })], /mirror_url is only allowed/);
+  fails([good({ pdf_url: pdf, mirror_url: "https://example.org/x.pdf" })], /GitHub release download URL/);
+  fails([good({ mirror_url: mirror })], /needs the pdf_url/);
+});
+
 test("placeholders and unknown fields are warnings, not errors", () => {
   const r = validate([good({ source_url: "TO FILL IN", distribution_statement: "unknown", distrib: "A" })]);
   assert.equal(r.code, 0, r.out);

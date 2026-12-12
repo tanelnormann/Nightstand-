@@ -318,6 +318,7 @@ fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: .4r
   transition: background-color .12s;
 }
 .access a.pdf:hover { background: var(--brass); color: var(--od-deep); }
+.access a.mirror { font-size: .8125rem; font-weight: 600; color: var(--bone); }
 .access a.source { color: var(--sage); }
 .access a.source:hover { color: var(--brass); }
 .copies { display: flex; flex-direction: column; gap: .15rem; padding-left: .6rem; border-left: 2px dashed var(--brass); }

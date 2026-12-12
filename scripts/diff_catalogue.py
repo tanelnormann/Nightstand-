@@ -46,10 +46,13 @@ def main(old_path, new_path):
     added = [label(new[i]) for i in sorted(new.keys() - old.keys(), key=lambda i: new[i]["designation"])]
     removed = [label(old[i]) for i in sorted(old.keys() - new.keys(), key=lambda i: old[i]["designation"])]
     # A new edition usually shows up as a changed year (and a new PDF), so list those first.
-    editions, changed = [], []
+    editions, changed, mirrored = [], [], 0
     for i in sorted(old.keys() & new.keys(), key=lambda i: new[i]["designation"]):
         a, b = old[i], new[i]
         if a == b:
+            continue
+        if {k for k in a.keys() | b.keys() if a.get(k) != b.get(k)} == {"mirror_url"}:
+            mirrored += 1  # only the mirror link changed: counted, not listed
             continue
         diffs = [f"{f}: {show(a.get(f))} → {show(b.get(f))}" for f in FIELDS if a.get(f) != b.get(f)]
         if any(a.get(k) != b.get(k) for k in (a.keys() | b.keys()) - set(FIELDS)):
@@ -57,9 +60,10 @@ def main(old_path, new_path):
         row = f"{label(b)}: " + "; ".join(diffs)
         (editions if a.get("year") != b.get("year") else changed).append(row)
 
-    total = len(added) + len(removed) + len(editions) + len(changed)
+    total = len(added) + len(removed) + len(editions) + len(changed) + mirrored
     lines = [f"{len(new)} entries ({len(new) - len(old):+d}). "
-             f"{len(added)} added, {len(removed)} removed, {len(editions) + len(changed)} changed.", ""]
+             f"{len(added)} added, {len(removed)} removed, {len(editions) + len(changed)} changed."
+             + (f" Mirror link added, changed or removed on {mirrored} more." if mirrored else ""), ""]
     if not total:
         lines.append("No changes.")
     lines += section("Added", added)
