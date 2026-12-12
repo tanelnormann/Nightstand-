@@ -12,7 +12,6 @@ import common  # noqa: E402
 from armypubs import distribution, split_title  # noqa: E402
 from common import title_case, topics_for  # noqa: E402
 from mcpel import base, level_of, navmc_included, topics_of  # noqa: E402
-from mirror import apply as apply_mirror  # noqa: E402
 
 
 class TitleCase(unittest.TestCase):
@@ -103,18 +102,6 @@ class MarineCorps(unittest.TestCase):
 
     def test_aircraft_manuals_are_aviation_and_training(self):
         self.assertEqual(topics_of("NAVMC 3500.53D", "KC-130J Training and Readiness Manual"), ["aviation", "training"])
-
-
-class MirrorLinks(unittest.TestCase):
-    def test_links_only_open_entries_and_drops_stale_ones(self):
-        m = {"https://a/x.pdf": "https://github.com/o/r/releases/download/t/x.pdf"}
-        data = [{"distribution_statement": "A", "pdf_url": "https://a/x.pdf"},
-                {"distribution_statement": "C", "pdf_url": "https://a/x.pdf"},
-                {"distribution_statement": "A", "pdf_url": "https://a/old.pdf", "mirror_url": "https://stale"}]
-        self.assertEqual(apply_mirror(data, m), 1)
-        self.assertEqual(data[0]["mirror_url"], m["https://a/x.pdf"])
-        self.assertNotIn("mirror_url", data[1])
-        self.assertNotIn("mirror_url", data[2])
 
 
 class Upsert(unittest.TestCase):

@@ -17,7 +17,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import check_links  # noqa: E402
 import diff_catalogue  # noqa: E402
-import mirror_pdfs  # noqa: E402
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -39,20 +38,6 @@ class Handler(BaseHTTPRequestHandler):
             self.send(405 if self.command == "HEAD" else 200, "text/html")
         elif path == "/botcheck.pdf":                     # Cloudflare in front of irp.fas.org
             self.send(202, "text/html; charset=UTF-8")
-        elif path == "/real.pdf":
-            self.send_response(200)
-            self.send_header("Content-Type", "application/pdf")
-            self.end_headers()
-            if self.command == "GET":
-                self.wfile.write(b"%PDF-1.7 fake")
-            return
-        elif path == "/fake.pdf":                         # says PDF, isn't one
-            self.send_response(200)
-            self.send_header("Content-Type", "application/pdf")
-            self.end_headers()
-            if self.command == "GET":
-                self.wfile.write(b"<html>error</html>")
-            return
         elif path == "/blocked":
             self.send(403, "text/html")
         else:
@@ -122,48 +107,6 @@ class LinkChecker(unittest.TestCase):
         self.assertEqual(run(["/restricted.pdf"])[0], 1)
 
 
-class Mirror(unittest.TestCase):
-    """The PDF mirror copies only open Army PDFs, and only real ones."""
-
-    @classmethod
-    def setUpClass(cls):
-        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
-        cls.base = f"http://127.0.0.1:{cls.server.server_port}"
-        threading.Thread(target=cls.server.serve_forever, daemon=True).start()
-
-    @classmethod
-    def tearDownClass(cls):
-        cls.server.shutdown()
-        cls.server.server_close()
-
-    def test_only_distribution_a_in_the_public_folder(self):
-        a = "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN1-ATP_3-0-000-WEB-1.pdf"
-        c = "https://armypubs.army.mil/epubs/DR_pubs/DR_c/ARN2-ATP_3-1-000-WEB-1.pdf"
-        data = [
-            {"distribution_statement": "A", "pdf_url": a},
-            {"distribution_statement": "C", "pdf_url": c},                  # restricted
-            {"distribution_statement": "A", "pdf_url": c},                  # mislabelled, wrong folder
-            {"distribution_statement": "A", "pdf_url": "https://example.org/x.pdf"},
-            {"distribution_statement": "A", "pdf_url": None},
-        ]
-        self.assertEqual(mirror_pdfs.wanted(data), {a: "ARN1-ATP_3-0-000-WEB-1.pdf"})
-
-    def test_asset_names(self):
-        self.assertEqual(mirror_pdfs.asset_name("https://x/DR_a/ARN1%20TC 3-04 (1).pdf"), "ARN1-TC-3-04-1-.pdf")
-
-    def test_download_checks_the_file(self):
-        with tempfile.TemporaryDirectory() as d:
-            dest = Path(d) / "x.pdf"
-            mirror_pdfs.download(self.base + "/real.pdf", dest)
-            self.assertTrue(dest.read_bytes().startswith(b"%PDF-"))
-            with self.assertRaises(ValueError):
-                mirror_pdfs.download(self.base + "/fake.pdf", dest)        # PDF header missing
-            with self.assertRaises(ValueError):
-                mirror_pdfs.download(self.base + "/soft404.pdf", dest)     # HTML page
-            with self.assertRaises(Exception):
-                mirror_pdfs.download(self.base + "/restricted.pdf", dest)  # redirect to sign-on: refused
-
-
 class DiffCatalogue(unittest.TestCase):
     def summary(self, old, new):
         with tempfile.TemporaryDirectory() as d:
@@ -185,11 +128,6 @@ class DiffCatalogue(unittest.TestCase):
         self.assertIn("### Removed (no longer active at the source) (1)", out)
         self.assertIn("year: 2020 → 2025", out)               # listed as a likely new edition
         self.assertIn("status: none → withdrawn", out)
-
-    def test_mirror_only_changes_are_counted_not_listed(self):
-        out = self.summary([self.e("a")], [self.e("a", mirror_url="https://github.com/x/y/releases/download/t/a.pdf")])
-        self.assertIn("Mirror link added, changed or removed on 1 more", out)
-        self.assertNotIn("### Other changes", out)
 
     def test_no_changes(self):
         self.assertIn("No changes.", self.summary([self.e("a")], [self.e("a")]))

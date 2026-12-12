@@ -20,7 +20,7 @@ const PLACEHOLDER = "TO FILL IN";
 const TOPICS = new Set(JSON.parse(readFileSync(resolve(root, "scripts", "topics.json"), "utf8")));
 const FIELDS = new Set(["id", "title", "designation", "country", "branch", "doctrine_level", "topics", "language",
   "year", "distribution_statement", "status", "source_url", "pdf_url", "local_pdf", "also_published_as",
-  "classification", "copies", "superseded_by", "mirror_url"]);
+  "classification", "copies", "superseded_by"]);
 const isUrl = (v) => typeof v === "string" && /^https?:\/\/\S+$/.test(v);
 
 const errors = [];
@@ -130,18 +130,6 @@ data.forEach((m, i) => {
       c && isUrl(c.url) && (c.year === null || Number.isInteger(c.year)));
     if (!ok) err("copies must be an array of {url: http(s) URL, year: integer or null}");
     if (CLASSIFIED.has(m.classification)) err("classified entries may not list copies");
-  }
-
-  // mirror_url (optional): a copy of the official PDF in this project's GitHub release, for readers
-  // who can't reach the publisher. Re-hosting, so the same rule as local_pdf applies.
-  if (m.mirror_url !== undefined) {
-    if (!isUrl(m.mirror_url) || !/^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//.test(m.mirror_url)) {
-      err("mirror_url must be a GitHub release download URL");
-    } else if (!REHOSTABLE.has(m.distribution_statement)) {
-      err(`mirror_url is only allowed for distribution ${[...REHOSTABLE].join(" / ")} (got "${m.distribution_statement}")`);
-    } else if (!isUrl(m.pdf_url)) {
-      err("mirror_url needs the pdf_url it copies");
-    }
   }
 
   // local_pdf: the re-hosting rule

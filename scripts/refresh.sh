@@ -7,7 +7,6 @@ python3 armypubs.py "$@"
 python3 govuk.py
 python3 curated.py
 python3 mcpel.py      # after armypubs.py: adds Marine Corps numbers to Army entries
-python3 copies.py     # attaches public copies to whatever entries exist
-python3 mirror.py     # last: links the GitHub copies of open Army PDFs (data/mirror.json)
+python3 copies.py     # last: attaches public copies to whatever entries exist
 cd ../..
 node scripts/validate.mjs

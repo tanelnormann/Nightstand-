@@ -282,21 +282,6 @@ test.describe("reading list, links, years, export", () => {
   });
 });
 
-test("the Mirror link shows only on open documents, whatever the data says", async ({ page }) => {
-  const open_ = main.find((m) => m.distribution_statement === "A" && m.pdf_url?.includes("armypubs"));
-  const restricted = main.find((m) => m.distribution_statement === "C");
-  const mirror = "https://github.com/o/r/releases/download/army-pdfs/x.pdf";
-  await page.route("**/catalogue.json", (route) => route.fulfill({
-    contentType: "application/json",
-    body: JSON.stringify(all.map((e) => ([open_.id, restricted.id].includes(e.id) ? { ...e, mirror_url: mirror } : e))),
-  }));
-  await open(page, `q=${encodeURIComponent(open_.designation)}`);
-  await expect(page.locator(`#results li#${open_.id} a.mirror`)).toHaveAttribute("href", mirror);
-  await open(page, `q=${encodeURIComponent(restricted.designation)}`);
-  await expect(page.locator(`#results li#${restricted.id}`)).toBeVisible();
-  await expect(page.locator(`#results li#${restricted.id} a.mirror`)).toHaveCount(0);
-});
-
 test("@mobile fits the screen and opens the filters", async ({ page }) => {
   await open(page, "q=mcwp");
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);

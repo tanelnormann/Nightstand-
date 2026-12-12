@@ -61,7 +61,6 @@ Add the entry to `ENTRIES` in `scripts/importers/curated.py` and run it (`python
 | `status` | Optional: `current` (the default), `superseded` or `withdrawn`. |
 | `superseded_by` | Optional, only on superseded or withdrawn entries: the designation of the publication that replaced it, e.g. `"FM 3-05.70"`, where a source confirms it. The site shows "Replaced by …", linked when the replacement is in the catalogue. |
 | `source_url` | An `http(s)` URL to the official source, or `"TO FILL IN"` (shown as a warning). |
-| `mirror_url` | Set by the scripts, not by hand: a copy of the official PDF in this repository's `army-pdfs` GitHub release, for readers who can't reach the publisher. Only for `A` or `public-domain`; the validator rejects anything else. |
 | `pdf_url` | Optional. `null`, or an `http(s)` URL to the PDF **on the official publisher's site that anyone can open**. Army PDFs marked B–F or classified redirect to a military login, so they're left out (the validator rejects them). |
 | `copies` | Optional list of unofficial copies on established public archives, `[{"url": "...", "year": 2017}]`. `year` is the copy's edition year (`null` if unchecked); the site flags copies of a different edition. Never on classified entries. |
 | `local_pdf` | `null`, or a path to a `.pdf` inside `pdfs/`. **Only allowed when `distribution_statement` is `A` or `public-domain`.** |
@@ -120,23 +119,11 @@ npm ci && npx playwright test                # the site in a browser (desktop an
 
 The browser tests serve the folder with `python3 -m http.server` themselves. Their expected numbers come from `catalogue.json`, so adding publications doesn't break them. On GitHub they run for every pull request and every push, and a failure blocks the deploy. `package.json` exists only for the test runner; the site itself still has no build step or dependencies.
 
-## PDF mirror for readers outside the US
-
-armypubs.army.mil doesn't load on many networks outside the US: the Defense Department's DNS doesn't answer lookups from them, and browsers show `DNS_PROBE_FINISHED_NXDOMAIN`. (Looking it up through Cloudflare's 1.1.1.1 does work, so readers can also fix it for themselves with Chrome's **Use secure DNS** setting.)
-
-So the open Army PDFs are copied to the `army-pdfs` release of this repository, and the site shows **Mirror** next to **PDF**. Distribution A means "approved for public release; distribution is unlimited", so they may be republished. Nothing else is copied:
-- the catalogue entry must be Distribution A;
-- the file must sit in the Army's public `DR_a` folder;
-- a download that redirects anywhere (restricted files redirect to Army sign-on) is refused;
-- the file must really be a PDF.
-
-`scripts/mirror_pdfs.py` does the copying during the weekly refresh, on GitHub's servers, which can reach armypubs. It uploads new editions, deletes copies of replaced ones, and records what's in the release in `scripts/importers/data/mirror.json`. `scripts/importers/mirror.py` then adds `mirror_url` to those entries only, so a mirror link never points at a file that isn't there. About 380 files, 3.8 GB. Marine Corps PDFs aren't mirrored: marines.mil refuses automated downloads.
-
 ## Weekly refresh and link check
 
 `.github/workflows/refresh.yml` runs every Monday at 04:17 UTC, and on demand from the **Actions** tab (**Weekly refresh → Run workflow**). It has two jobs:
 
-- **refresh** re-runs `scripts/refresh.sh` against the live sources and updates the PDF mirror (above). If `catalogue.json` changed, it opens a pull request from the `refresh/weekly` branch, or updates the one already open, with a summary of what changed: added and removed publications, new years (usually a new edition), and other field changes (`scripts/diff_catalogue.py`). Merging deploys the site; closing skips that week. The Marine Corps data isn't refreshed, because marines.mil refuses automated requests: save the listing page again now and then (see `mcpel.py` above).
+- **refresh** re-runs `scripts/refresh.sh` against the live sources. If `catalogue.json` changed, it opens a pull request from the `refresh/weekly` branch, or updates the one already open, with a summary of what changed: added and removed publications, new years (usually a new edition), and other field changes (`scripts/diff_catalogue.py`). Merging deploys the site; closing skips that week. The Marine Corps data isn't refreshed, because marines.mil refuses automated requests: save the listing page again now and then (see `mcpel.py` above).
 - **links** checks every source page, publisher PDF and public copy (`scripts/check_links.py`). It fails, and GitHub emails you, when a link is gone (404/410, or an HTML page where a PDF should be) or now redirects to a login. Answers that usually mean bot blocking or a passing outage (403, 5xx, timeouts) are listed in the run summary without failing it. marines.mil and jcs.mil are skipped.
 
 One-time setup: in **Settings → Actions → General → Workflow permissions**, tick **Allow GitHub Actions to create and approve pull requests**. Without it the job pushes the branch and stops with a link to open the pull request by hand. Pull requests opened by the workflow don't trigger the validation workflow (a GitHub rule), but the refresh job has already validated the catalogue before opening it.
@@ -160,7 +147,6 @@ scripts/importers/       importers that build catalogue.json (Python 3, standard
 scripts/refresh.sh       runs every importer in order, then the validator
 scripts/diff_catalogue.py  summarises changes between two catalogue versions
 scripts/check_links.py   checks every link in the catalogue
-scripts/mirror_pdfs.py   copies the open Army PDFs to the army-pdfs release (runs on GitHub)
 tests/                   unit, validator and browser tests (see Tests)
 vendor/fuse/             Fuse.js 7.5.0, full build (Apache-2.0)
 vendor/fonts/            Archivo and Big Shoulders Stencil variable fonts, Latin subsets (SIL Open Font License)
