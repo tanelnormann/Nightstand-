@@ -93,3 +93,7 @@ test("placeholders and unknown fields are warnings, not errors", () => {
   assert.match(r.out, /source_url is TO FILL IN/);
   assert.match(r.out, /unknown field "distrib"/);
 });
+
+test("an id listed in scripts/excluded.json is an error", () => {
+  fails([good({ id: "us-army-fm-3-04", designation: "FM 3-04", title: "Army Aviation" })], /excluded\.json/);
+});

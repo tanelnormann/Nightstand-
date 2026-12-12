@@ -396,45 +396,6 @@
     "local_pdf": null
   },
   {
-    "id": "nato-ajp-3-3",
-    "title": "Allied Joint Doctrine for Air and Space Operations",
-    "designation": "AJP-3.3 Edition C",
-    "country": "NATO",
-    "branch": "Joint",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "joint and multinational",
-      "space",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2017,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-air-and-space-operations-ajp-33b",
-    "pdf_url": "https://assets.publishing.service.gov.uk/media/698ef9fb7da91680ad7f4389/AJP_3_3_EdC_V1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "nato-ajp-3-3-5",
-    "title": "Allied Joint Doctrine for Airspace Control",
-    "designation": "AJP-3.3.5 Edition C",
-    "country": "NATO",
-    "branch": "Joint",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "aviation",
-      "joint and multinational"
-    ],
-    "language": "en",
-    "year": 2017,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-airspace-control-ajp-335b",
-    "pdf_url": "https://assets.publishing.service.gov.uk/media/65eb0ff562ff489bab87b366/AJP_3_3_5_EdC_Airspace.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "nato-ajp-3-7",
     "title": "Allied Joint Doctrine for Recovery of Personnel in a Hostile Environment",
     "designation": "AJP-3.7 Edition B",
@@ -851,24 +812,6 @@
     "local_pdf": null
   },
   {
-    "id": "uk-jdn-1-20",
-    "title": "Air Manoeuvre",
-    "designation": "JDN 1/20",
-    "country": "United Kingdom",
-    "branch": "Joint",
-    "doctrine_level": "doctrine note",
-    "topics": [
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2020,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.gov.uk/government/publications/air-manoeuvre-jdn-120",
-    "pdf_url": "https://assets.publishing.service.gov.uk/media/5ef4bf17d3bf7f713849f3d7/20200616-doctrine_uk_air_manoeuvre_jdn_1_20.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "uk-jdn-1-23",
     "title": "Intelligence, Surveillance and Reconnaissance",
     "designation": "JDN 1/23",
@@ -976,24 +919,6 @@
     "status": "current",
     "source_url": "https://www.gov.uk/government/publications/uk-land-power-jdp-0-20",
     "pdf_url": "https://assets.publishing.service.gov.uk/media/6523da4aaea2d000132199d4/20231008-JDP_0_20_UK_Land_Power.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "uk-jdp-0-30",
-    "title": "UK Air Power",
-    "designation": "JDP 0-30",
-    "country": "United Kingdom",
-    "branch": "Joint",
-    "doctrine_level": "fundamental",
-    "topics": [
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "public-release",
-    "status": "current",
-    "source_url": "https://www.gov.uk/government/publications/uk-air-power-jdp-0-30",
-    "pdf_url": "https://assets.publishing.service.gov.uk/media/636baad0d3bf7f1649c4e36d/UK_Air_Power_JDP_0_30.pdf",
     "local_pdf": null
   },
   {
@@ -2255,8 +2180,7 @@
     "doctrine_level": "tactics/techniques",
     "topics": [
       "joint and multinational",
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2023,
@@ -2282,8 +2206,7 @@
     "topics": [
       "air defense",
       "intelligence",
-      "defensive operations",
-      "air operations"
+      "defensive operations"
     ],
     "language": "en",
     "year": 2016,
@@ -2313,32 +2236,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-01-4",
-    "title": "Multi-Service Tactics Techniques and Procedures for Joint Suppression of Enemy Air Defense (J-SEAD)",
-    "designation": "ATP 3-01.4",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "air defense",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025101",
-    "pdf_url": null,
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-31.3",
-      "NTTP 3-01.42",
-      "AFTTP 3-2.28"
-    ],
-    "classification": "CUI"
-  },
-  {
     "id": "us-army-atp-3-01-48",
     "title": "Sentinel Techniques",
     "designation": "ATP 3-01.48",
@@ -2364,9 +2261,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "aviation",
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2013,
@@ -2426,8 +2321,7 @@
     "topics": [
       "air defense",
       "fires",
-      "echelons and formations",
-      "air operations"
+      "echelons and formations"
     ],
     "language": "en",
     "year": 2016,
@@ -2445,8 +2339,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2016,
@@ -2464,7 +2357,6 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "aviation",
       "unmanned systems"
     ],
     "language": "en",
@@ -2539,8 +2431,7 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2016,
@@ -2548,80 +2439,6 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106355",
     "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-1",
-    "title": "Aviation Tactical Employment",
-    "designation": "ATP 3-04.1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2020,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1009144",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-119",
-    "title": "Aviation Security and Support Battalion Operations",
-    "designation": "ATP 3-04.119",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation",
-      "echelons and formations"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024346",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN34497-ATP_3-04.119-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-13",
-    "title": "Helicopter and Small Aircraft Battle Damage Assessment, Repair, and Recovery",
-    "designation": "ATP 3-04.13",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation",
-      "survival and personnel recovery"
-    ],
-    "language": "en",
-    "year": 2021,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024095",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN34174-ATP_3-04.13-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-16",
-    "title": "Airfield Operations",
-    "designation": "ATP 3-04.16",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2023,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027656",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN39332-ATP_3-04.16-000-WEB-1.pdf",
     "local_pdf": null
   },
   {
@@ -2640,147 +2457,6 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1004645",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN32371-ATP_3-04.17-001-WEB-3.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-18",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Air Operations in Maritime Surface Warfare",
-    "designation": "ATP 3-04.18",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "maritime and amphibious",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028562",
-    "pdf_url": null,
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-20.2",
-      "NTTP 3-20.8",
-      "AFTTP 3-2.74"
-    ]
-  },
-  {
-    "id": "us-army-atp-3-04-19",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Shipboard Helicopter and Tiltrotor Aircraft Operations",
-    "designation": "ATP 3-04.19",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007587",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN18485-ATP_3-04.19-000-WEB-1.pdf",
-    "local_pdf": null,
-    "also_published_as": [
-      "MCTP 13-10L"
-    ]
-  },
-  {
-    "id": "us-army-atp-3-04-20",
-    "title": "Army Fixed-Wing Operations",
-    "designation": "ATP 3-04.20",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2021,
-    "distribution_statement": "B",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022302",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-23",
-    "title": "Army Aviation Platoons",
-    "designation": "ATP 3-04.23",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation",
-      "small unit tactics"
-    ],
-    "language": "en",
-    "year": 2021,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1022175",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-5",
-    "title": "Fundamentals of Aviation Combat Survivability",
-    "designation": "ATP 3-04.5",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation",
-      "engineering"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033158",
-    "pdf_url": null,
-    "local_pdf": null,
-    "classification": "CUI"
-  },
-  {
-    "id": "us-army-atp-3-04-6",
-    "title": "Air Traffic Services Operations",
-    "designation": "ATP 3-04.6",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024301",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN35738-ATP_3-04.6-001-WEB-2.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-04-7",
-    "title": "Army Aviation Maintenance",
-    "designation": "ATP 3-04.7",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation",
-      "sustainment"
-    ],
-    "language": "en",
-    "year": 2020,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1021219",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN31028-ATP_3-04.7-000-WEB-1.pdf",
     "local_pdf": null
   },
   {
@@ -2954,31 +2630,6 @@
     "local_pdf": null,
     "also_published_as": [
       "MCTP 12-10B"
-    ]
-  },
-  {
-    "id": "us-army-atp-3-06-1",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Aviation Urban Operations",
-    "designation": "ATP 3-06.1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "aviation",
-      "urban operations"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024524",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN34839-ATP_3-06.1-000-WEB-1.pdf",
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-20.4",
-      "NTTP 3-01.04",
-      "AFTTP 3-2.29"
     ]
   },
   {
@@ -3732,30 +3383,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-17-2",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Airfield Opening",
-    "designation": "ATP 3-17.2",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028444",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40286-ATP_3-17.2-000-WEB-2.pdf",
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-20B.1",
-      "NTTP 3-02.18",
-      "AFTTP 3-2.68"
-    ]
-  },
-  {
     "id": "us-army-atp-3-18-1",
     "title": "Special Forces Unconventional Warfare",
     "designation": "ATP 3-18.1",
@@ -3770,26 +3397,6 @@
     "distribution_statement": "C",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1031263",
-    "pdf_url": null,
-    "local_pdf": null,
-    "classification": "CUI"
-  },
-  {
-    "id": "us-army-atp-3-18-10",
-    "title": "Special Forces Air Operations",
-    "designation": "ATP 3-18.10",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "special operations",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "C",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1034387",
     "pdf_url": null,
     "local_pdf": null,
     "classification": "CUI"
@@ -5042,79 +4649,6 @@
     ]
   },
   {
-    "id": "us-army-atp-3-52-1",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Airspace Control",
-    "designation": "ATP 3-52.1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2023,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027197",
-    "pdf_url": null,
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-20F.4",
-      "NTTP 3-56.4",
-      "AFTTP 3-2.78"
-    ]
-  },
-  {
-    "id": "us-army-atp-3-52-2",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for the Theater Air-Ground System",
-    "designation": "ATP 3-52.2",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "echelons and formations",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029597",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN41789-ATP_3-52.2-000-WEB-2.pdf",
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-20.1",
-      "NTTP 3-56.2",
-      "AFTTP 3-2.17"
-    ]
-  },
-  {
-    "id": "us-army-atp-3-52-4",
-    "title": "Acc Multi-Service Tactics, Techniques, and Procedures for Air Control Communication",
-    "designation": "ATP 3-52.4",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1029963",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44804-ATP_3-52.4-001-WEB-3.pdf",
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 3-20F.10",
-      "NTTP 6-02.9",
-      "AFTTP 3-2.8"
-    ]
-  },
-  {
     "id": "us-army-atp-3-53",
     "title": "The Psychological Operations Branch and Unit Activities",
     "designation": "ATP 3-53",
@@ -5213,31 +4747,6 @@
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=106284",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43768-ATP_3-55.4-001-WEB-3.pdf",
     "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-55-6",
-    "title": "Multi-Service Tactics, Techniques, and Procedures for Air-To-Surface Radar System Employment",
-    "designation": "ATP 3-55.6",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2023,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027669",
-    "pdf_url": null,
-    "local_pdf": null,
-    "also_published_as": [
-      "MCRP 2-10A.4",
-      "NTTP 3-55.13",
-      "AFTTP 3-2.2"
-    ],
-    "classification": "CUI"
   },
   {
     "id": "us-army-atp-3-57-10",
@@ -5491,26 +5000,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-atp-3-76",
-    "title": "Special Operations Aviation",
-    "designation": "ATP 3-76",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "aviation",
-      "special operations"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "C",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032899",
-    "pdf_url": null,
-    "local_pdf": null,
-    "classification": "CUI"
-  },
-  {
     "id": "us-army-atp-3-90-1",
     "title": "Armor and Mechanized Infantry Company Team",
     "designation": "ATP 3-90.1",
@@ -5646,7 +5135,6 @@
     "branch": "Army",
     "doctrine_level": "tactics/techniques",
     "topics": [
-      "aviation",
       "unmanned systems"
     ],
     "language": "en",
@@ -5779,28 +5267,6 @@
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=104729",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/atp3_91.pdf",
     "local_pdf": null
-  },
-  {
-    "id": "us-army-atp-3-91-1",
-    "title": "The Joint Air Ground Integration Center",
-    "designation": "ATP 3-91.1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "joint and multinational",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006756",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN16449_ATP%203-91x1%20FINAL%20WEB.pdf",
-    "local_pdf": null,
-    "also_published_as": [
-      "AFTTP 3-2.86"
-    ]
   },
   {
     "id": "us-army-atp-3-92",
@@ -6775,24 +6241,6 @@
     ]
   },
   {
-    "id": "us-army-atp-4-48",
-    "title": "Aerial Delivery",
-    "designation": "ATP 4-48",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "tactics/techniques",
-    "topics": [
-      "sustainment"
-    ],
-    "language": "en",
-    "year": 2023,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027468",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN39062-ATP_4-48-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-atp-4-70",
     "title": "Assistant Secretary of the Army for Acquisition, Logistics, and Technology Forward Support to Team Operations",
     "designation": "ATP 4-70",
@@ -7693,8 +7141,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2025,
@@ -7715,8 +7162,7 @@
       "planning and analysis",
       "air defense",
       "fires",
-      "command and control",
-      "air operations"
+      "command and control"
     ],
     "language": "en",
     "year": 2019,
@@ -7734,8 +7180,7 @@
     "branch": "Army",
     "doctrine_level": "doctrine",
     "topics": [
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2022,
@@ -7743,24 +7188,6 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1025245",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN35838-FM_3-01.44-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-fm-3-04",
-    "title": "Army Aviation",
-    "designation": "FM 3-04",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030760",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43343-FM_3-04-000-WEB-1.pdf",
     "local_pdf": null
   },
   {
@@ -8075,24 +7502,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-fm-3-52",
-    "title": "Airspace",
-    "designation": "FM 3-52",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033612",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47294-FM_3-52-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-fm-3-55",
     "title": "Information Collection",
     "designation": "FM 3-55",
@@ -8310,26 +7719,6 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026266",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN37194-FM_3-98-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-fm-3-99",
-    "title": "Airborne and Air Assault Operations",
-    "designation": "FM 3-99",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "doctrine",
-    "topics": [
-      "aviation",
-      "airborne",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2015,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105021",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44799-FM_3-99-001-WEB-4.pdf",
     "local_pdf": null
   },
   {
@@ -9194,24 +8583,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-tc-21-24",
-    "title": "Tower and Aircraft Rappelling",
-    "designation": "TC 21-24",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2025,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030583",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43088-TC_21-24-000-WEB-2.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-tc-21-3",
     "title": "Soldier`s Handbook for Individual Operations and Survival in Cold-Weather Areas",
     "designation": "TC 21-3",
@@ -9472,25 +8843,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-tc-25-6-10",
-    "title": "Tactical Engagement Simulation Instructor`s Training Guide for Aviation Miles Systems",
-    "designation": "TC 25-6-10",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "language": "en",
-    "year": 1992,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=70178",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "us-army-tc-25-6-7",
     "title": "Tactical Engagement Simulation Instructor`s Training Guide for Exercise Observer-Controllers",
     "designation": "TC 25-6-7",
@@ -9593,8 +8945,7 @@
     "doctrine_level": "training",
     "topics": [
       "weapons and marksmanship",
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "language": "en",
     "year": 2025,
@@ -9614,10 +8965,8 @@
     "doctrine_level": "training",
     "topics": [
       "weapons and marksmanship",
-      "aviation",
       "air defense",
-      "echelons and formations",
-      "air operations"
+      "echelons and formations"
     ],
     "language": "en",
     "year": 2021,
@@ -9673,7 +9022,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "aviation"
+      "air defense"
     ],
     "language": "en",
     "year": 2017,
@@ -9713,8 +9062,7 @@
     "topics": [
       "weapons and marksmanship",
       "air defense",
-      "fires",
-      "air operations"
+      "fires"
     ],
     "language": "en",
     "year": 2020,
@@ -9751,7 +9099,6 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "aviation",
       "unmanned systems",
       "training"
     ],
@@ -9760,218 +9107,6 @@
     "distribution_statement": "D",
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033163",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-1-4",
-    "title": "Fundamentals of Flight",
-    "designation": "TC 3-04.1-4",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032705",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46145-TC_3-04.1-4-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-1-6",
-    "title": "Aeromedical Training for Flight Personnel",
-    "designation": "TC 3-04.1-6",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation",
-      "training",
-      "personnel and support"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033547",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47213-TC_3-04.1-6-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-10",
-    "title": "Aviation Life Support Maintenance",
-    "designation": "TC 3-04.10",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation",
-      "sustainment"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1006113",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN14626_TC%203-04x10%20FINAL%20WEB.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-11",
-    "title": "Commander's Aviation Training and Standardization Program",
-    "designation": "TC 3-04.11",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1024699",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN35119-TC_3-04.11-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-12",
-    "title": "Aviation Mission Planning Forms",
-    "designation": "TC 3-04.12",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "planning and analysis",
-      "aviation",
-      "command and control"
-    ],
-    "language": "en",
-    "year": 2022,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1026164",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN37063-TC_3-04.12-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-15",
-    "title": "Air Traffic Control Facility Operations, Training, Maintenance, and Standardization",
-    "designation": "TC 3-04.15",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "sustainment",
-      "training",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007896",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19335_TC%203-04x15%20FINAL%20WEB.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-2",
-    "title": "Aviation Combat Tactics and Survivability",
-    "designation": "TC 3-04.2",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation",
-      "engineering"
-    ],
-    "language": "en",
-    "year": 2019,
-    "distribution_statement": "E",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1008306",
-    "pdf_url": null,
-    "local_pdf": null,
-    "classification": "SECRET"
-  },
-  {
-    "id": "us-army-tc-3-04-3",
-    "title": "Aviation Gunnery",
-    "designation": "TC 3-04.3",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "weapons and marksmanship",
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2023,
-    "distribution_statement": "C",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027223",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-5",
-    "title": "Instrument Flight for Army Aviators",
-    "designation": "TC 3-04.5",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1030212",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42594-TC_3-04.5-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-71",
-    "title": "Commander's Aviation Maintenance Training Program",
-    "designation": "TC 3-04.71",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation",
-      "sustainment",
-      "training"
-    ],
-    "language": "en",
-    "year": 2024,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1028680",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40589-TC_3-04.71-000-WEB-1.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-04-9",
-    "title": "Commander`s Aviation Mission Survivability Program",
-    "designation": "TC 3-04.9",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "aviation",
-      "engineering"
-    ],
-    "language": "en",
-    "year": 2023,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1027430",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -10516,24 +9651,6 @@
     "status": "current",
     "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007342",
     "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19574_TC_3-20.40-Incl_C1_FINAL_WEB.pdf",
-    "local_pdf": null
-  },
-  {
-    "id": "us-army-tc-3-21-220",
-    "title": "Static Line Parachuting Techniques and Training (TC 3-21.220/Navair As-400tc-Trn-010)",
-    "designation": "TC 3-21.220",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "training"
-    ],
-    "language": "en",
-    "year": 2026,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1033149",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46656-TC_3-21.220-000-WEB-1.pdf",
     "local_pdf": null
   },
   {
@@ -11195,26 +10312,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-tc-3-91-1",
-    "title": "Training the Joint Air Ground Integration Center",
-    "designation": "TC 3-91.1",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "training",
-      "joint and multinational",
-      "air operations"
-    ],
-    "language": "en",
-    "year": 2020,
-    "distribution_statement": "D",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020851",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "us-army-tc-3-97-61",
     "title": "Military Mountaineering",
     "designation": "TC 3-97.61",
@@ -11667,24 +10764,6 @@
     "local_pdf": null
   },
   {
-    "id": "us-army-tc-5-340",
-    "title": "Air Base Damage Repair (Pavement Repair)",
-    "designation": "TC 5-340",
-    "country": "United States",
-    "branch": "Army",
-    "doctrine_level": "training",
-    "topics": [
-      "air operations"
-    ],
-    "language": "en",
-    "year": 1988,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=65108",
-    "pdf_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc5_340.pdf",
-    "local_pdf": null
-  },
-  {
     "id": "us-army-tc-53-03-1",
     "title": "Tactical Psychological Operations Detachments and Teams Guide",
     "designation": "TC 53-03.1",
@@ -11806,8 +10885,7 @@
     "branch": "Army",
     "doctrine_level": "training",
     "topics": [
-      "sustainment",
-      "air operations"
+      "sustainment"
     ],
     "language": "en",
     "year": 2008,
@@ -13175,25 +12253,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-mcrp-2-10a-9",
-    "title": "Air Intelligence",
-    "designation": "MCRP 2-10A.9",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "intelligence",
-      "air operations"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2500854/mcrp-2-10a9/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-mcrp-2-10b-1",
     "title": "Intelligence Preparation of the Battlespace",
     "designation": "MCRP 2-10B.1",
@@ -13281,24 +12340,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4608555/mcrp-3-012-werratum/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mcrp-3-01b-1",
-    "title": "Helicopter Rope Suspension Technique (HRST) Operations",
-    "designation": "MCRP 3-01B.1",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "aviation"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899845/mcrp-3-01b1/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -13511,24 +12552,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-mcrp-3-20-3",
-    "title": "Operational Support Airlift",
-    "designation": "MCRP 3-20.3",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "aviation"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899550/mcrp-3-203/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-mcrp-3-20f-11",
     "title": "Sector Air Defense Commander Handbook",
     "designation": "MCRP 3-20F.11",
@@ -13537,87 +12560,12 @@
     "doctrine_level": "reference",
     "language": "en",
     "topics": [
-      "air defense",
-      "air operations"
+      "air defense"
     ],
     "year": null,
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4608824/mcrp-3-20f11/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mcrp-3-20f-2",
-    "title": "Marine Tactical Air Command Center Handbook",
-    "designation": "MCRP 3-20F.2",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "command and control",
-      "air operations"
-    ],
-    "year": 2015,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900531/mcrp-3-20f2/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mcrp-3-20f-3",
-    "title": "MAGTF Aviation Site Command Handbook",
-    "designation": "MCRP 3-20F.3",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "aviation"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900587/mcrp-3-20f3/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mcrp-3-20f-5",
-    "title": "Direct Air Support Center Handbook",
-    "designation": "MCRP 3-20F.5",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "air operations"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899547/mcrp-3-20f5/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mcrp-3-20f-7",
-    "title": "Marine Air Traffic Control Company",
-    "designation": "MCRP 3-20F.7",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "small unit tactics",
-      "air operations"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899548/mcrp-3-20f7/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -14339,8 +13287,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "intelligence",
-      "air operations"
+      "intelligence"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -14364,25 +13311,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899780/mctp-3-01a/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mctp-3-01b",
-    "title": "Air Assault Operations",
-    "designation": "MCTP 3-01B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "air operations"
-    ],
-    "year": 2019,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1791144/mctp-3-01b/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -14432,8 +13360,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "stability and irregular warfare",
-      "air operations"
+      "stability and irregular warfare"
     ],
     "year": 2023,
     "distribution_statement": "A",
@@ -14552,43 +13479,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-mctp-3-20a",
-    "title": "Aviation Logistics",
-    "designation": "MCTP 3-20A",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "sustainment"
-    ],
-    "year": 2012,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900169/mctp-3-20a/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mctp-3-20b",
-    "title": "Aviation Ground Support",
-    "designation": "MCTP 3-20B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "aviation"
-    ],
-    "year": 2021,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1676585/mctp-3-20b/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-mctp-3-20c",
     "title": "Antiair Warfare",
     "designation": "MCTP 3-20C",
@@ -14603,62 +13493,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3390555/mctp-3-20c/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mctp-3-20d",
-    "title": "Offensive Air Support",
-    "designation": "MCTP 3-20D",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "offensive operations",
-      "air operations"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899545/mctp-3-20d/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mctp-3-20e",
-    "title": "Assault Support",
-    "designation": "MCTP 3-20E",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "aviation"
-    ],
-    "year": 2022,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899546/mctp-3-20e/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-mctp-3-20g",
-    "title": "Air Reconnaissance",
-    "designation": "MCTP 3-20G",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "tactics/techniques",
-    "language": "en",
-    "topics": [
-      "reconnaissance",
-      "air operations"
-    ],
-    "year": 2007,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899549/mctp-3-20g/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -14798,8 +13632,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "fires",
-      "air operations"
+      "fires"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -14817,7 +13650,7 @@
     "doctrine_level": "tactics/techniques",
     "language": "en",
     "topics": [
-      "air operations"
+      "information"
     ],
     "year": null,
     "distribution_statement": "A",
@@ -15121,24 +13954,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-mcwp-3-20",
-    "title": "Aviation Operations",
-    "designation": "MCWP 3-20",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "doctrine",
-    "language": "en",
-    "topics": [
-      "aviation"
-    ],
-    "year": 2008,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899781/mcwp-3-20/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-mcwp-3-30",
     "title": "Marine Air-Ground Task Force Command and Control",
     "designation": "MCWP 3-30",
@@ -15147,8 +13962,7 @@
     "doctrine_level": "doctrine",
     "language": "en",
     "topics": [
-      "command and control",
-      "air operations"
+      "command and control"
     ],
     "year": 2023,
     "distribution_statement": "A",
@@ -15526,183 +14340,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-navmc-3500-113",
-    "title": "Expeditionary Airfield Systems Technician Training and Readiness Manual",
-    "designation": "NAVMC 3500.113",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "engineering",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900303/navmc-3500113/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-115",
-    "title": "Expeditionary Airfield/Emergency Services Officer Training and Readiness Manual",
-    "designation": "NAVMC 3500.115",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "protection and military police",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900463/navmc-3500115/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-118b",
-    "title": "F-35B/C Training and Readiness Manual",
-    "designation": "NAVMC 3500.118B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2973702/navmc-3500118b/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-119b",
-    "title": "Tactical Air Operations Center Training and Readiness Manual",
-    "designation": "NAVMC 3500.119B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "air operations",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2868933/navmc-3500119b/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-123b",
-    "title": "MACCS MX T&R Manual",
-    "designation": "NAVMC 3500.123B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "command and control",
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4472570/navmc-3500123b/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-127",
-    "title": "CMV-22B Training and Readiness Manual",
-    "designation": "NAVMC 3500.127",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1729313/navmc-3500127/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-128a",
-    "title": "Marine Air Command and Control Systems Maintenance Training and Readiness Manual",
-    "designation": "NAVMC 3500.128A",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "sustainment",
-      "command and control",
-      "air operations",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2473643/navmc-3500128a/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-130",
-    "title": "C-40A Training and Readiness Manual",
-    "designation": "NAVMC 3500.130",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2669618/navmc-3500130/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-131a",
-    "title": "MQ-9A T&R Manual",
-    "designation": "NAVMC 3500.131A",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "unmanned systems",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4472582/navmc-3500131a-wch-1/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-navmc-3500-132",
     "title": "Marine Corps Military Occupational Specialties Manual Program Guidance",
     "designation": "NAVMC 3500.132",
@@ -15871,63 +14508,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-navmc-3500-50e",
-    "title": "FA-18 Training and Readiness Program Manual",
-    "designation": "NAVMC 3500.50E",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2985618/navmc-350050e/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-51d",
-    "title": "AV-8B Training and Readiness Manual",
-    "designation": "NAVMC 3500.51D",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899712/navmc-350051d/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-53d",
-    "title": "KC-130J Training and Readiness Manual",
-    "designation": "NAVMC 3500.53D",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899714/navmc-350053d/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-navmc-3500-54e",
     "title": "Command and Control Training and Readiness Manual",
     "designation": "NAVMC 3500.54E",
@@ -15975,7 +14555,6 @@
     "language": "en",
     "topics": [
       "air defense",
-      "air operations",
       "training"
     ],
     "year": null,
@@ -16081,47 +14660,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-navmc-3500-73",
-    "title": "Tactical Air Command Center (TACC) Maintenance Training and Readiness (T&R) Manual",
-    "designation": "NAVMC 3500.73",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "command and control",
-      "sustainment",
-      "air operations",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899727/navmc-350073/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-81",
-    "title": "Tactical Air Command Center (Current Operations) T&R Manual",
-    "designation": "NAVMC 3500.81",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "command and control",
-      "air operations",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899730/navmc-350081/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-navmc-3500-82b",
     "title": "Legal Services Training and Readiness Manual",
     "designation": "NAVMC 3500.82B",
@@ -16141,25 +14679,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-navmc-3500-83b",
-    "title": "F-5F/N Training and Readiness Manual",
-    "designation": "NAVMC 3500.83B",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1808406/navmc-350083b/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-navmc-3500-84b",
     "title": "Health Services Support Training and Readiness Manual",
     "designation": "NAVMC 3500.84B",
@@ -16175,63 +14694,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2161981/navmc-350084b-wch-2/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-92a",
-    "title": "UC-35C/C Training and Readiness Manual",
-    "designation": "NAVMC 3500.92A",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1808304/navmc-350092a/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-93a",
-    "title": "UC-20G Training and Readiness Manual",
-    "designation": "NAVMC 3500.93A",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/900448/navmc-350093a/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-3500-94c",
-    "title": "Marine Air Traffic Control Training and Readiness Manual",
-    "designation": "NAVMC 3500.94C",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "air operations",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/2473578/navmc-350094c/",
     "pdf_url": null,
     "local_pdf": null
   },
@@ -16386,25 +14848,6 @@
     "local_pdf": null
   },
   {
-    "id": "usmc-navmc-4400-177c",
-    "title": "Marine Corps Aviation Supply Desk-Top Procedures",
-    "designation": "NAVMC 4400.177C",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "reference",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "sustainment"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/3161630/navmc-4400177c/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
     "id": "usmc-navmc-4700-1",
     "title": "Advanced Manufacturing Ground Sustainment Manual",
     "designation": "NAVMC 4700.1",
@@ -16419,47 +14862,6 @@
     "distribution_statement": "A",
     "status": "current",
     "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/4668561/navmc-47001/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-4790-02",
-    "title": "RQ-7B Shadow Unmanned Aircraft Systems Maintenance Training and Readiness Manual",
-    "designation": "NAVMC 4790.02",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "unmanned systems",
-      "sustainment",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899747/navmc-479002/",
-    "pdf_url": null,
-    "local_pdf": null
-  },
-  {
-    "id": "usmc-navmc-4790-1d",
-    "title": "Aviation Maintenance and Supply Training and Readiness Program",
-    "designation": "NAVMC 4790.1D",
-    "country": "United States",
-    "branch": "Marine Corps",
-    "doctrine_level": "training",
-    "language": "en",
-    "topics": [
-      "aviation",
-      "sustainment",
-      "training"
-    ],
-    "year": null,
-    "distribution_statement": "A",
-    "status": "current",
-    "source_url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/1789145/navmc-47901d/",
     "pdf_url": null,
     "local_pdf": null
   },

@@ -90,7 +90,6 @@ TOPIC_RULES = [
     (r"gunnery|firing tables|kill chain|conduct of fire|gun theory|gun tube|cannon|shotgun|claymore|javelin|\btow\b|pistol|grenade",
      "weapons and marksmanship"),
     (r"\bmines?\b|minefield", "explosive ordnance"),
-    (r"\bflight\b|aviator|airlift|assault support", "aviation"),
     (r"antiair", "air defense"),
     (r"carpentry|concrete|masonry|earthmoving|waste management|welding|machine tools|shop mathematics", "engineering"),
     (r"embarkation|cargo|preservation and packing|ordnance materiel|vehicle operator", "sustainment"),
@@ -123,7 +122,6 @@ TOPIC_RULES = [
     (r"obscuration|smoke", "CBRN"),
     (r"deep operations|tactical enabling|passage of lines|relief in place", "operations"),
     (r"military government|transitional governance|civil knowledge|civil reconnaissance", "stability and irregular warfare"),
-    (r"fixed-wing|rotary-wing|aeromedical", "aviation"),
     (r"source validation|preparation of the environment|biometric|exploitation", "intelligence"),
     (r"brevity codes|tactical radio|satellite communications", "communications and cyber"),
     (r"diving|port opening|harbor", "maritime and amphibious"),
@@ -134,9 +132,8 @@ TOPIC_RULES = [
     (r"\bstryker\b", "stryker"),
     (r"\bcavalry|reconnaissance|scout", "reconnaissance"),
     (r"\bsecurity operations|security force", "security operations"),
-    (r"\baviation|aircraft|helicopter|air assault|airfield|airspace", "aviation"),
     (r"\bunmanned|uas\b|drone|counter-uas|c-uas", "unmanned systems"),
-    (r"\bair (and missile )?defense|\bamd\b|missile defense|shorad", "air defense"),
+    (r"\bair (and missile )?defense|\bamd\b|missile defense|shorad|aircraft recognition", "air defense"),
     (r"\bfield artillery|fire support|\bfires\b|targeting|mortar|artillery", "fires"),
     (r"\bengineer|mobility|countermobility|survivability|breach|obstacle|explosive hazard|bridging|construction", "engineering"),
     (r"\bexplosive ordnance|\beod\b|\bied\b|unexploded", "explosive ordnance"),
@@ -145,14 +142,13 @@ TOPIC_RULES = [
     (r"\bsustainment|logistic|supply|maintenance|ammunition|petroleum|fuel|transportation|distribution|contracting|financial|property|movement", "sustainment"),
     (r"\bmedical|health|casualty|medevac|casevac|surgical|dental|veterinary|combat and operational stress|behavioral|preventive medicine", "medical"),
     (r"\bsignal|communications|network|spectrum|electromagnetic|electronic warfare|\bcyber|cyberspace", "communications and cyber"),
-    (r"\binformation\b|psychological|\bmiso\b|public affairs|deception|influence", "information"),
+    (r"\binformation\b|psychological|\bmiso\b|public affairs|deception|influence|combat camera", "information"),
     (r"\bspecial operations|special forces|\bsof\b|ranger|unconventional|foreign internal defense|civil affairs|security force assistance", "special operations"),
     (r"\bstability|counterinsurgency|insurgenc|peace operations|civil-military|civil affairs|humanitarian|irregular", "stability and irregular warfare"),
     (r"\burban\b", "urban operations"),
     (r"\bsniper|marksman|small arms|\bweapons\b(?! of mass)|machine gun|mortar|rifle", "weapons and marksmanship"),
     (r"\bmilitary police|detention|police operations|law enforcement|corrections|criminal|protection\b|antiterrorism|physical security", "protection and military police"),
     (r"\bmountain|cold region|cold weather|desert|jungle|arctic|northern", "special environments"),
-    (r"\bairborne|parachute|sling load|rigging", "airborne"),
     (r"\bdivision|corps\b|brigade|battalion|theater|army service component|echelon", "echelons and formations"),
     (r"\bplatoon|squad|company|team\b|crew", "small unit tactics"),
     (r"\bcommand and control|mission command|command post|planning|orders|operations process|staff|military decision", "command and control"),
@@ -165,7 +161,6 @@ TOPIC_RULES = [
     (r"^operations$|multidomain|large-scale combat", "operations"),
     (r"\bmaritime|naval|amphibi(ous|an)|littoral|expeditionary (strike|force|advanced base)", "maritime and amphibious"),
     (r"\bspace\b|satellite", "space"),
-    (r"\bair power|air operations|\bair\b", "air operations"),
     (r"\bland power|land operations", "land operations"),
     (r"terminology|symbols|primer|doctrine development|^(uk |allied |army )?(joint |defence )?(operations )?doctrine$", "doctrine and terminology"),
     (r"\bdetainee|enemy prisoner|captured", "detainee operations"),
@@ -205,13 +200,21 @@ def save(data):
     CATALOGUE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+# Publications left out on purpose (scripts/excluded.json): never written to the catalogue.
+EXCLUDED = set(json.loads((ROOT / "scripts" / "excluded.json").read_text(encoding="utf-8"))["ids"])
+
+
 def upsert(entries, drop_ids=(), owns=None):
     """Insert or replace entries by id in catalogue.json.
 
     Other entries are kept, except ids in drop_ids and, if `owns` is given, entries the importer
     owns (owns(entry) is true) that it did not produce this time, e.g. publications that left the
-    source or are now filtered out."""
-    data = load()
+    source or are now filtered out. Ids in scripts/excluded.json are never kept."""
+    skipped = [e for e in entries if e["id"] in EXCLUDED]
+    if skipped:
+        print(f"left out {len(skipped)} entries listed in scripts/excluded.json", flush=True)
+    entries = [e for e in entries if e["id"] not in EXCLUDED]
+    data = [e for e in load() if e["id"] not in EXCLUDED]
     new_ids = {e["id"] for e in entries}
     removed = [e["id"] for e in data if owns and owns(e) and e["id"] not in new_ids]
     if removed:

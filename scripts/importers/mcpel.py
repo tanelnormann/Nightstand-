@@ -98,7 +98,6 @@ FULL_TITLE = {
     "NAVMC 1553.1A": "Marine Corps Instructional Systems Design/Systems Approach to Training and Education Handbook",
     "NAVMC 3500.10D": "Military Police Investigations and Corrections Training and Readiness Manual",
     "NAVMC 3500.128A": "Marine Air Command and Control Systems Maintenance Training and Readiness Manual",
-    "NAVMC 3500.115": "Expeditionary Airfield/Emergency Services Officer Training and Readiness Manual",
     "NAVMC 3500.73": "Tactical Air Command Center (TACC) Maintenance Training and Readiness (T&R) Manual",
     "NAVMC 4790.02": "RQ-7B Shadow Unmanned Aircraft Systems Maintenance Training and Readiness Manual",
     "NAVMC 4000.8": "U.S. Marine Corps Forces (MARFOR) Logistics for Deployed Forces Handbook",
@@ -124,8 +123,6 @@ TOPICS = {
     "MCWP 3-10": ["land operations", "maritime and amphibious"],
     "MCTP 6-10A": ["leadership"],                                                # Sustaining the Transformation
     "MCRP 3-30.7": ["small unit tactics", "command and control"],                 # Commander's Tactical Handbook
-    "NAVMC 3500.131A": ["aviation", "unmanned systems", "training"],             # MQ-9A
-    "NAVMC 3500.123B": ["command and control", "aviation", "training"],          # MACCS maintenance
     "NAVMC 3500.38D": ["terrain and navigation", "training"],                     # meteorology and oceanography
     "NAVMC 5351.1": ["medical", "leadership"],                                   # operational stress control
     "NAVMC 1200.1M": ["personnel and support"], "NAVMC 3500.132": ["personnel and support"],
@@ -133,8 +130,6 @@ TOPICS = {
     "NAVMC 4855.1": ["sustainment"],
     "NAVMC 2563": ["leadership"],
     "NAVMC 2933": ["physical fitness", "training"],
-    "NAVMC 3500.113": ["aviation", "engineering", "training"],                   # expeditionary airfield systems
-    "NAVMC 3500.115": ["aviation", "protection and military police", "training"],  # airfield fire and rescue
     "NAVMC 2722": ["regional guides"], "NAVMC 2727": ["regional guides", "joint and multinational"],
 }
 TR = re.compile(r"\b(training and readiness|T&R)\b", re.I)
@@ -161,8 +156,6 @@ def topics_of(designation, title):
     # A T&R manual's subject is what it trains: "AV-8B", "Food Service".
     subject = re.sub(r"\s*(Training and Readiness|T&R)( \(T&R\))?( Program)?( Manual)?", "", subject)
     found = [t for t in topics_for(subject) if t != "general"]
-    if re.search(r"\b[A-Z]{1,3}-\d", subject) and "aviation" not in found:  # aircraft: KC-130J, F-35B/C
-        found.insert(0, "aviation")
     if TR.search(title) and "training" not in found:
         found.append("training")
     return found or ["general"]

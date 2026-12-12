@@ -18,6 +18,8 @@ const CLASSIFIED = new Set(["CONFIDENTIAL", "SECRET", "TOP SECRET", "CLASSIFIED"
 const PLACEHOLDER = "TO FILL IN";
 // The allowed topics. Add a new one to scripts/topics.json deliberately, not by typing it here.
 const TOPICS = new Set(JSON.parse(readFileSync(resolve(root, "scripts", "topics.json"), "utf8")));
+// Publications left out on purpose. The importers skip them; this catches a hand edit.
+const EXCLUDED = new Set(Object.keys(JSON.parse(readFileSync(resolve(root, "scripts", "excluded.json"), "utf8")).ids));
 const FIELDS = new Set(["id", "title", "designation", "country", "branch", "doctrine_level", "topics", "language",
   "year", "distribution_statement", "status", "source_url", "pdf_url", "local_pdf", "also_published_as",
   "classification", "copies", "superseded_by"]);
@@ -56,6 +58,7 @@ data.forEach((m, i) => {
   else if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(m.id)) err(`id "${m.id}" must be lowercase-kebab-case`);
   else if (ids.has(m.id)) err(`duplicate id "${m.id}"`);
   else ids.add(m.id);
+  if (EXCLUDED.has(m.id)) err("is listed in scripts/excluded.json (left out on purpose)");
 
   // required strings
   for (const k of ["title", "designation", "country", "branch", "doctrine_level", "language"]) {

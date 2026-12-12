@@ -80,6 +80,10 @@ class Topics(unittest.TestCase):
         self.assertNotIn("explosive ordnance", topics_for("Determine Requirements"))
         self.assertNotIn("fires", topics_for("Observer/Controller Training Guide"))
 
+    def test_marine_air_ground_task_force_is_not_an_air_topic(self):
+        self.assertEqual(topics_for("Marine Air-Ground Task Force Targeting"), ["fires"])
+        self.assertEqual(topics_for("Visual Aircraft Recognition"), ["air defense"])
+
     def test_unknown_title_is_general(self):
         self.assertEqual(topics_for("Zzz"), ["general"])
 
@@ -100,8 +104,8 @@ class MarineCorps(unittest.TestCase):
         self.assertEqual(level_of("NAVMC 3500.53D", "KC-130J Training and Readiness Manual"), "training")
         self.assertEqual(level_of("NAVMC 4000.8", "Logistics Handbook"), "reference")
 
-    def test_aircraft_manuals_are_aviation_and_training(self):
-        self.assertEqual(topics_of("NAVMC 3500.53D", "KC-130J Training and Readiness Manual"), ["aviation", "training"])
+    def test_trr_manuals_get_training(self):
+        self.assertEqual(topics_of("NAVMC 3500.35D", "Food Service Training and Readiness Manual"), ["sustainment", "training"])
 
 
 class Upsert(unittest.TestCase):
@@ -125,6 +129,12 @@ class Upsert(unittest.TestCase):
         self.assertEqual(set(data), {"a", "b"})            # mine-old removed, b untouched
         self.assertEqual(data["a"]["title"], "new")
         self.assertEqual(data["a"]["copies"], [{"url": "https://x", "year": None}])  # copies kept
+
+    def test_never_writes_excluded_ids(self):
+        excluded = next(iter(common.EXCLUDED))
+        common.save([self.entry(excluded), self.entry("a")])   # e.g. a hand edit
+        common.upsert([self.entry(excluded, title="re-imported"), self.entry("b")])
+        self.assertEqual({e["id"] for e in common.load()}, {"a", "b"})
 
     def test_output_is_sorted_and_stable(self):
         common.save([])
